@@ -28,6 +28,7 @@ const MAX_EVENTS_PER_DAY = 500;
 const MAX_BODY = 8192;
 
 const ALLOWED_EVENTS = new Set([
+  // original seven
   "server_start",
   "player_join",
   "player_leave",
@@ -35,7 +36,106 @@ const ALLOWED_EVENTS = new Set([
   "player_kill",
   "chat",
   "tame",
+  // 2026-09-25: the companion mod binds 15 ARK delegates and emits these.
+  // Anything not listed here is silently dropped by handleBridgeEvent.
+  "player_spawn",   // OnStartNewPlayer
+  "char_spawn",     // OnShooterCharacterSpawned
+  "whisper",        // OnServerDirectMessage
+  "notify",         // OnServerNotification
+  "tribe_create",   // OnAddNewTribe
+  "tribe_remove",   // OnRemoveTribe
+  "tribe_leave",    // OnRemovePlayerFromTribe
+  "cryo",           // OnPostCryoDino
+  "uncryo",         // OnPostUnCryoDino
+  "cryo_try",       // OnTryCryoDino  (includes failures + reason)
+  "note",           // OnExplorerNoteUnlocked
+  "dino_upload",    // OnDinoUploaded
+  "dino_download",  // OnDinoDownloaded
+  "world_save",     // OnSerializeForSaveFile — heartbeat, no payload
 ]);
+
+// The mod names some fields differently from the canonical shape stored
+// below, and sends extras with no canonical home (teamId, loc, noteIndex,
+// start/ok flags...). Alias the obvious ones and keep the rest under `data`
+// rather than throwing them away.
+const FIELD_ALIASES = {
+  message: "text",
+  reason: "text",
+  from: "player",
+  dino: "target",
+  tamed: "target",
+  playerDataId: "playerId",
+};
+
+const CANONICAL_FIELDS = new Set([
+  "type", "event", "at", "server", "map",
+  "playerId", "player", "tribe", "target", "text",
+]);
+
+function normaliseFields(e) {
+  const out = {};
+  const extra = {};
+  for (const [k, v] of Object.entries(e)) {
+    const key = FIELD_ALIASES[k] || k;
+    if (CANONICAL_FIELDS.has(key)) {
+      if (out[key] === undefined) out[key] = v;
+    } else {
+      extra[k] = String(v).slice(0, 120);
+    }
+  }
+  return { out, extra };
+}
+
+// ---------------------------------------------------------------- Discord
+// Relays a readable line per event to a Discord channel webhook. No-ops
+// unless DISCORD_WEBHOOK_URL is set as a Worker secret, so this is safe to
+// deploy before the webhook exists.
+//
+// Player names and chat text are attacker-controlled, so mentions are
+// disabled outright and markdown/@ are neutralised before sending.
+const DISCORD_TYPES = new Set([
+  "chat", "player_join", "player_leave", "player_death", "player_kill",
+  "tame", "tribe_create", "server_start",
+]);
+
+function safe(s) {
+  return String(s || "").replace(/[@`*_~|\\]/g, "").slice(0, 160);
+}
+
+function discordLine(e) {
+  const who = safe(e.player) || "someone";
+  switch (e.type) {
+    case "chat":          return `💬 **${who}**: ${safe(e.text)}`;
+    case "player_join":   return `➡️ **${who}** joined`;
+    case "player_leave":  return `⬅️ **${who}** left`;
+    case "player_death":  return `💀 **${who}** died`;
+    case "player_kill":   return `⚔️ **${who}** killed ${safe(e.target) || "someone"}`;
+    case "tame":          return `🦖 **${who}** tamed ${safe(e.target) || "a dino"}`;
+    case "tribe_create":  return `🏳️ **${who}** founded tribe ${safe(e.tribe)}`;
+    case "server_start":  return `🟢 ${safe(e.server) || "A server"} came up`;
+    default:              return null;
+  }
+}
+
+async function relayToDiscord(env, events) {
+  const url = env.DISCORD_WEBHOOK_URL;
+  if (!url) return { sent: 0, reason: "no webhook configured" };
+  const lines = events.filter((e) => DISCORD_TYPES.has(e.type)).map(discordLine).filter(Boolean);
+  if (!lines.length) return { sent: 0, reason: "nothing relayable" };
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        content: lines.slice(0, 10).join("\n").slice(0, 1900),
+        allowed_mentions: { parse: [] },
+      }),
+    });
+    return { sent: res.ok ? lines.length : 0, status: res.status };
+  } catch (err) {
+    return { sent: 0, reason: String(err).slice(0, 120) };
+  }
+}
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -140,7 +240,8 @@ export async function handleBridgeEvent(request, env) {
   const incoming = Array.isArray(body.events) ? body.events : [body];
   const now = new Date().toISOString();
   const clean = [];
-  for (const e of incoming.slice(0, 100)) {
+  for (const raw of incoming.slice(0, 100)) {
+    const { out: e, extra } = normaliseFields(raw);
     const type = String(e.type || e.event || "").slice(0, 32);
     if (!ALLOWED_EVENTS.has(type)) continue;
     clean.push({
@@ -153,6 +254,7 @@ export async function handleBridgeEvent(request, env) {
       tribe: String(e.tribe || "").slice(0, 64) || null,
       target: String(e.target || "").slice(0, 96) || null,
       text: String(e.text || "").slice(0, 300) || null,
+      data: Object.keys(extra).length ? extra : null,
     });
   }
   if (!clean.length) return json({ ok: true, stored: 0, note: "no recognised events" });
@@ -177,6 +279,10 @@ export async function handleBridgeEvent(request, env) {
     }
     await env.STORE.put(TOTALS_KEY, JSON.stringify(totals));
   }
+
+  // Fan out to Discord. No-ops until DISCORD_WEBHOOK_URL is set, and a
+  // failure here must never fail the POST the game server is waiting on.
+  const discord = await relayToDiscord(env, clean);
   // Echo the day's totals so a probe can confirm what the game sent without
   // needing an admin session.
   let dayTotal = 0;
@@ -196,7 +302,7 @@ export async function handleBridgeEvent(request, env) {
       }
     }
   }
-  return json({ ok: true, stored: clean.length, authed: key.authed, dayTotal, byType, lastFromGame, lastEvent, lastByType });
+  return json({ ok: true, stored: clean.length, authed: key.authed, discord, dayTotal, byType, lastFromGame, lastEvent, lastByType });
 }
 
 export async function handleBridgeLog(env) {

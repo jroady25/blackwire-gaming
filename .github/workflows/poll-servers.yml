@@ -35,6 +35,11 @@ jobs:
     steps:
       - name: Check out this repo
         uses: actions/checkout@v4
+        with:
+          # The newest main, not the commit that queued this run: a run that
+          # waited in the concurrency queue would otherwise start from an old
+          # status.json and clash with the run that finished just before it.
+          ref: main
 
       - name: Build config.json from repo secrets
         working-directory: backend
@@ -75,6 +80,8 @@ jobs:
             git commit -m "Update live server status"
             # Rebase onto whatever's newest on main before pushing, in case
             # another run (or a manual push) landed a commit in between.
-            git pull --rebase origin main
+            # If both changed status.json, keep this run's copy (it is the newest
+            # poll). In a rebase, "theirs" is the commit being replayed = ours.
+            git pull --rebase -X theirs origin main
             git push
           fi

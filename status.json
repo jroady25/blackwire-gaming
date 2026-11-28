@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T23:50:39Z",
+  "generated_at": "2026-11-28T23:51:59Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
@@ -14,7 +14,6 @@
           "players": [
             "Aphrodite",
             "Arigatu1",
-            "gordito6826",
             "El_gordito pr"
           ]
         },
@@ -217,16 +216,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Valguero - PVP - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Scorched Earth - PVE - (v98.23)",
           "online": true,
           "players_current": 0,
@@ -315,6 +304,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Valguero - PVP - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "names_hidden": true
         }
       ]
     },

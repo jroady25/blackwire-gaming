@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:51:56Z",
+  "generated_at": "2026-11-28T18:57:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "DriftNalg"
+            "DriftNalg",
+            "ThatMcHaggis"
           ]
         },
         {
@@ -154,12 +155,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Weasel"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.23)",

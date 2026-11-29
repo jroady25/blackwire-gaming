@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:31:48Z",
+  "generated_at": "2026-11-29T19:36:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,16 +48,18 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "neutrinopc",
             "own-loch4",
             "vikings10932",
-            "Lexx"
+            "Lexx",
+            "Whiteninja090",
+            "Kenny_killer9911"
           ]
         },
         {
@@ -93,11 +95,11 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 2,
           "names_hidden": true
         },
         {
@@ -269,7 +271,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -285,14 +287,12 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Kenny_killer9911"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",

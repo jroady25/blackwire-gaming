@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:52:00Z",
+  "generated_at": "2026-11-29T00:56:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -161,12 +161,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "lllll_SANT_lllll"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.23)",
@@ -261,7 +263,7 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
@@ -271,13 +273,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
-            "gordito6826",
             "El_gordito pr",
             "Deviousanjel"
           ]

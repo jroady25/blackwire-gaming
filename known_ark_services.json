@@ -105,6 +105,10 @@
       "name": "BlackWire - The Island - PVE - (v98.23)"
     },
     {
+      "service_id": "19377800",
+      "name": "BlackWire - The Center - PVE - (v98.23)"
+    },
+    {
       "service_id": "19426823",
       "name": "BlackWire - Genesis 1 - PVE - (v98.23)"
     },
@@ -115,18 +119,14 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v98.23)"
-    },
-    {
-      "service_id": "19377800",
-      "name": "BlackWire - The Center - PVE - (v98.23)"
     }
   ],
   "dragonwilds": {
-    "offset": 26580783,
+    "offset": 26583771,
     "online": {},
     "last_accept": "daa7456504cea5aa",
     "pending_name": null,
-    "log_size": 26580783,
+    "log_size": 26583771,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

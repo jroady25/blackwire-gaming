@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:51:50Z",
+  "generated_at": "2026-11-29T22:56:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "EXDaydreamer"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.23)",
@@ -48,14 +50,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Whiteninja090",
-            "EXDaydreamer"
+            "Whiteninja090"
           ]
         },
         {
@@ -144,9 +145,9 @@
             "Rainbow Washingt...",
             "123",
             "Buster??",
-            "arty8r",
             "Mr max",
-            "yuichiro"
+            "yuichiro",
+            "arty8r"
           ]
         },
         {

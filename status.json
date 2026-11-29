@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:21:59Z",
+  "generated_at": "2026-11-29T00:26:48Z",
   "servers": {
     "ark": {
       "servers": [
@@ -14,7 +14,7 @@
           "players": [
             "Aphrodite",
             "Arigatu1",
-            "El_gordito pr",
+            "Dat_Boi_Mike_70",
             "gordito6826"
           ]
         },
@@ -116,12 +116,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "klosyto"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.23)",
@@ -268,14 +270,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Deviousanjel",
-            "mystic_gengar1"
+            "Deviousanjel"
           ]
         },
         {
@@ -291,12 +292,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "mystic_gengar1"
+          ]
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",

@@ -87,7 +87,8 @@ nav a:hover, nav a.is-current{color:var(--text); border-color:var(--blood);}
 /* very small phones (320px): the hawk alone, so the buttons still fit */
 @media (max-width:340px){ .brand-word{display:none;} }
 
-/* mobile menu toggle — the nav links used to just vanish under 720px */
+/* menu toggle — below 1180px the links (Play ... Spark, Wall) no longer fit
+   beside the logo and buttons, so they fold into this menu */
 .nav-toggle{
   display:none; flex-direction:column; justify-content:center; align-items:center; gap:5px;
   width:36px; height:36px; flex:none; background:none; border:1px solid var(--line); padding:0; cursor:pointer;
@@ -98,7 +99,7 @@ nav a:hover, nav a.is-current{color:var(--text); border-color:var(--blood);}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
 .nav-toggle:hover{border-color:var(--blood);}
 
-@media (max-width:720px){
+@media (max-width:1180px){
   .nav-toggle{display:flex; order:-1;}
   .nav-links{
     display:none; position:absolute; left:0; right:0; top:100%;

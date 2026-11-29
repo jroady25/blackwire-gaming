@@ -207,7 +207,7 @@
     a.href = URL_; a.target = '_blank'; a.rel = 'noopener';
     a.setAttribute('data-shopbuilder', '1');
     a.textContent = 'Shop Builder';
-    var guides = links.querySelector('a[href="guides.html"]');
+    var guides = links.querySelector('a[href$="guides.html"]');
     if(guides && guides.nextSibling) links.insertBefore(a, guides.nextSibling); else links.appendChild(a);
   }
   var foot = document.querySelector('.foot-links');

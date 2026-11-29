@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-11-29T15:56:54Z",
+  "generated_at": "2026-11-29T16:01:49Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": [
-            "HotPolarBear550"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
@@ -50,17 +48,16 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 5,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 4,
           "players": [
             "nb_gotcha",
             "own-loch4",
-            "sidimaraki100",
-            "neutrinopc",
-            "Pote?nyGrzyb"
+            "Pote?nyGrzyb",
+            "despair"
           ]
         },
         {

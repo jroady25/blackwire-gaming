@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:26:54Z",
+  "generated_at": "2026-11-29T16:31:47Z",
   "servers": {
     "ark": {
       "servers": [
@@ -54,10 +54,10 @@
           "count_source": "rcon",
           "nitrado_count": 4,
           "players": [
-            "own-loch4",
             "Whiteninja090",
             "nb_gotcha",
-            "lethalcomp"
+            "lethalcomp",
+            "own-loch4"
           ]
         },
         {
@@ -287,13 +287,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "MattyRoth83"
           ]
         },
         {

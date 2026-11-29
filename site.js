@@ -189,7 +189,7 @@
 (function(){
   if(location.pathname.split('/').pop() === 'wall.html') return;
   var links = document.getElementById('navLinks');
-  if(!links || links.querySelector('a[href="wall.html"]')) return;
+  if(!links || links.querySelector('a[href$="wall.html"]')) return;   /* the Servers tab already opens the wall */
   var a = document.createElement('a');
   a.href = 'wall.html';
   a.textContent = 'Wall';
@@ -208,7 +208,7 @@
     a.setAttribute('data-shopbuilder', '1');
     a.textContent = 'Shop Builder';
     var guides = links.querySelector('a[href$="guides.html"]');
-    if(guides && guides.nextSibling) links.insertBefore(a, guides.nextSibling); else links.appendChild(a);
+    if(guides) links.insertBefore(a, guides); else links.appendChild(a);
   }
   var foot = document.querySelector('.foot-links');
   if(foot && !foot.querySelector('a[data-shopbuilder]')){

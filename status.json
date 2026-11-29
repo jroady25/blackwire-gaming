@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:21:55Z",
+  "generated_at": "2026-11-29T01:26:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -18,16 +18,15 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Dat_Boi_Mike_70",
             "DriftNalg",
-            "ThatMcHaggis",
-            "Lexx"
+            "ThatMcHaggis"
           ]
         },
         {
@@ -55,13 +54,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "vikings10932"
+            "vikings10932",
+            "Lexx"
           ]
         },
         {
@@ -140,14 +140,12 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Cloudsweatmodeen..."
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.23)",

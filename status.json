@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-29T19:36:50Z",
+  "generated_at": "2026-11-29T19:41:53Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Ragnarok_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v98.23)",
-          "online": true,
           "players_current": 1,
           "players_max": 20,
-          "map": "Valguero_WP",
+          "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
             "ThatMcHaggis"
           ]
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.23)",
@@ -48,14 +48,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 6,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 5,
           "players": [
             "neutrinopc",
-            "own-loch4",
             "vikings10932",
             "Lexx",
             "Whiteninja090",
@@ -291,7 +290,7 @@
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {

@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-11-29T00:56:54Z",
+  "generated_at": "2026-11-29T01:01:54Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Aphrodite"
+            "Aphrodite",
+            "gordito6826"
           ]
         },
         {
@@ -94,16 +95,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - The Island - PVP - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheIsland_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Aberration - PVP - (v98.23)",
           "online": true,
           "players_current": 0,
@@ -165,7 +156,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "lllll_SANT_lllll"
           ]
@@ -277,10 +268,10 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "El_gordito pr",
-            "Deviousanjel"
+            "Deviousanjel",
+            "gordito6826"
           ]
         },
         {
@@ -322,6 +313,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - The Island - PVP - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "names_hidden": true
         }
       ]
     },

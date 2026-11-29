@@ -1,22 +1,20 @@
 {
-  "generated_at": "2026-11-29T00:31:50Z",
+  "generated_at": "2026-11-29T00:36:52Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 5,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 3,
           "players": [
             "Aphrodite",
-            "Arigatu1",
             "Dat_Boi_Mike_70",
-            "Deviousanjel",
-            "gordito6826"
+            "Deviousanjel"
           ]
         },
         {
@@ -272,12 +270,15 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "gordito6826",
+            "El_gordito pr"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.23)",

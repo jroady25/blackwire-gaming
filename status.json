@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:06:50Z",
+  "generated_at": "2026-11-29T16:11:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,17 +48,18 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 5,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 4,
           "players": [
-            "nb_gotcha",
             "own-loch4",
             "Pote?nyGrzyb",
             "despair",
-            "Whiteninja090"
+            "Whiteninja090",
+            "nb_gotcha",
+            "lethalcomp"
           ]
         },
         {

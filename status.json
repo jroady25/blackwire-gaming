@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-29T01:01:54Z",
+  "generated_at": "2026-11-29T01:07:01Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Aphrodite",
-            "gordito6826"
+            "Aphrodite"
           ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Dat_Boi_Mike_70",
-            "DriftNalg"
+            "DriftNalg",
+            "ThatMcHaggis"
           ]
         },
         {
@@ -90,6 +90,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Island - PVP - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -264,14 +274,15 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Deviousanjel",
-            "gordito6826"
+            "gordito6826",
+            "El_gordito pr"
           ]
         },
         {
@@ -313,14 +324,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - The Island - PVP - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
         }
       ]
     },

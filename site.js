@@ -219,3 +219,27 @@
     foot.appendChild(f);
   }
 })();
+
+/* Spark link - spark.blackwiregaming.com, where BlackWire streamers sign in,
+   link TikTok and set up their stream effects. Added to the menu (after Mods)
+   and to every footer, opens in a new tab like Shop Builder. */
+(function(){
+  var URL_ = 'https://spark.blackwiregaming.com';
+  var links = document.getElementById('navLinks');
+  if(links && !links.querySelector('a[data-spark]')){
+    var a = document.createElement('a');
+    a.href = URL_; a.target = '_blank'; a.rel = 'noopener';
+    a.setAttribute('data-spark', '1');
+    a.textContent = 'Spark';
+    var after = links.querySelector('a[href$="mods.html"]') || links.querySelector('a[data-shopbuilder]');
+    if(after && after.nextSibling) links.insertBefore(a, after.nextSibling); else links.appendChild(a);
+  }
+  var foot = document.querySelector('.foot-links');
+  if(foot && !foot.querySelector('a[data-spark]')){
+    var f = document.createElement('a');
+    f.href = URL_; f.target = '_blank'; f.rel = 'noopener';
+    f.setAttribute('data-spark', '1');
+    f.textContent = 'Spark';
+    foot.appendChild(f);
+  }
+})();

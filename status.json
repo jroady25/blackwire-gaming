@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:31:50Z",
+  "generated_at": "2026-11-30T17:37:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -208,7 +208,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -218,7 +218,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
           "names_hidden": true
         },

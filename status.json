@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:01:56Z",
+  "generated_at": "2026-11-30T02:06:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,15 +16,16 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 4,
           "players": [
             "EXDaydreamer",
             "MattyRoth83",
-            "CoachTooka"
+            "CoachTooka",
+            "DriftNalg"
           ]
         },
         {
@@ -56,7 +57,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "vikings10932"
           ]
@@ -114,13 +115,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "elliandtiny"
+            "elliandtiny",
+            "Mr max"
           ]
         },
         {
@@ -136,14 +138,13 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Kishiyasha",
-            "Mr max",
             "arty8r",
             "Dame Duchess"
           ]
@@ -291,12 +292,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Reilig"
+          ]
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",

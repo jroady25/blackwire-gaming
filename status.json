@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:46:57Z",
+  "generated_at": "2026-11-30T02:52:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,16 +16,17 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "EXDaydreamer",
             "MattyRoth83",
             "CoachTooka",
-            "DriftNalg"
+            "DriftNalg",
+            "mystic_gengar1"
           ]
         },
         {
@@ -116,13 +117,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "elliandtiny",
             "Mr max"
           ]
         },
@@ -145,9 +145,9 @@
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "Kishiyasha",
             "Dame Duchess",
-            "arty8r"
+            "arty8r",
+            "Kishiyasha"
           ]
         },
         {
@@ -293,14 +293,12 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mystic_gengar1"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",

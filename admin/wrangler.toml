@@ -31,7 +31,7 @@ crons = ["*/5 * * * *"]
 BASE_PATH = "/admin"
 SERVICE_ALLOWLIST = ""
 NAME_EXCLUDE = "trixter"
-CLUSTERS = '''[{"name": "Palworld", "match": ["palworld"]}, {"name": "BlackWire", "match": ["blackwire", "ark"]}]'''
+CLUSTERS = '''[{"name": "Palworld", "match": ["palworld"]}, {"name": "ARK PvE", "match": ["pve"]}, {"name": "ARK PvP", "match": ["pvp"]}, {"name": "ARK Event & Test", "match": ["event map", "mod test"]}, {"name": "ARK Other", "match": ["blackwire", "ark"]}]'''
 
 # --------------------------------------------------------------------
 # NOT included here on purpose, and why:

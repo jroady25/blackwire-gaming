@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:42:05Z",
+  "generated_at": "2026-11-30T21:46:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,16 +48,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 4,
           "players": [
-            "Lexx",
-            "Whiteninja090",
-            "sidimaraki100",
-            "neutrinopc"
+            "Whiteninja090"
           ]
         },
         {
@@ -243,12 +240,14 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "danielrippon__"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
@@ -263,12 +262,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Lexx"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.23)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:31:55Z",
+  "generated_at": "2026-12-01T17:37:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -222,14 +222,15 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
             "EXDaydreamer",
-            "own-loch4"
+            "own-loch4",
+            "Dino_duno"
           ]
         },
         {
@@ -267,12 +268,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.23)",

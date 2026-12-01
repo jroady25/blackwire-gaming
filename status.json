@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:57:00Z",
+  "generated_at": "2026-12-01T20:01:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,17 +46,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 5,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 4,
           "players": [
-            "neutrinopc",
             "Dat_Boi_Mike_70",
             "Whiteninja090",
-            "Reaper",
-            "Zaacattack990"
+            "Reaper"
           ]
         },
         {
@@ -227,14 +225,16 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 4,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 4,
           "players": [
             "EXDaydreamer",
-            "own-loch4"
+            "own-loch4",
+            "Dino_duno",
+            "Zaacattack990"
           ]
         },
         {

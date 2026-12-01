@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:02:01Z",
+  "generated_at": "2026-12-01T13:07:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -318,9 +318,11 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 16,
-          "players": [],
+          "players": [
+            "wraiyth"
+          ],
           "map": null
         },
         {

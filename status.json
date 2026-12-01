@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:37:00Z",
+  "generated_at": "2026-12-01T00:42:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -18,14 +18,13 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Dat_Boi_Mike_70",
-            "Zackattack28060"
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -308,13 +307,15 @@
         },
         {
           "name": "BlackWire - Mod Test Map - (v98.23)",
-          "online": false,
-          "players_current": 0,
+          "online": true,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-01T00:37:00Z"
+          "players": [
+            "FB_Sapper_Actual"
+          ]
         }
       ]
     },

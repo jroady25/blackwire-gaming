@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:56:48Z",
+  "generated_at": "2026-12-01T05:01:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.23)",
@@ -46,7 +48,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -54,7 +56,6 @@
           "players": [
             "LeeDDT",
             "vikings10932",
-            "Zackattack28060",
             "Dat_Boi_Mike_70"
           ]
         },
@@ -131,12 +132,15 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "Dame Duchess",
+            "Kishiyasha"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.23)",
@@ -261,12 +265,15 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Slingshot",
+            "KAKASHIxHATAKE97"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.23)",

@@ -89,8 +89,17 @@
     <div class="gallery gn6"><figure><img src="../assets/mods/potions/PO_01_station_and_active_brews.jpg" alt="Station and active brews" loading="lazy"><figcaption>Station and active brews</figcaption></figure><figure><img src="../assets/mods/potions/PO_02_brew.jpg" alt="Brew" loading="lazy"><figcaption>Brew</figcaption></figure><figure><img src="../assets/mods/potions/PO_03_brew_book.jpg" alt="Brew book" loading="lazy"><figcaption>Brew book</figcaption></figure><figure><img src="../assets/mods/potions/PO_04_mix.jpg" alt="Mix" loading="lazy"><figcaption>Mix</figcaption></figure><figure><img src="../assets/mods/potions/PO_05_aging_shelf.jpg" alt="Aging shelf" loading="lazy"><figcaption>Aging shelf</figcaption></figure><figure><img src="../assets/mods/potions/PO_06_admin.jpg" alt="Admin" loading="lazy"><figcaption>Admin</figcaption></figure></div></section>
 
   <section class="msec" id="settings"><div class="head"><span class="section-eyebrow">05 · server_settings</span></div>
-    <div class="head" style="margin-top:-10px"><h2>Server <em>settings.</em></h2></div>
-    <div class="noini"><b>No INI needed.</b><span>Optional settings go under [BlackWirePotions], and admins can change them on the Brewing Station admin page.</span></div></section>
+    <div class="head" style="margin-top:-10px"><h2>Server <em>settings.</em></h2><span class="sub">Every line is optional. Change what you want and copy the block into GameUserSettings.ini. Which brews are on, and their strength, are set in game on the Brewing Station admin page.</span></div>
+    <div class="inib">
+      <div class="rows" id="rows"><details class="grp" open><summary class="grp-h">Name Change Brew <i>2 settings</i></summary><div class="row" data-row="RenameCooldownHours"><label for="k_RenameCooldownHours"><b>RenameCooldownHours</b><span>Hours a player must wait between two Name Change Brews (0 = no wait). Example: RenameCooldownHours=48</span><small>Default 24 · 0 to 8760</small></label><input type="number" id="k_RenameCooldownHours" data-k="RenameCooldownHours" value="24" min="0" max="8760" aria-label="RenameCooldownHours"></div><div class="row wide" data-row="RenameBlockedWords"><label for="k_RenameBlockedWords"><b>RenameBlockedWords</b><span>Words a new name may not contain, comma separated (not case sensitive). Example: RenameBlockedWords=admin,staff</span><small>Default empty</small></label><input type="text" id="k_RenameBlockedWords" data-k="RenameBlockedWords" value="" placeholder="" aria-label="RenameBlockedWords"></div></details></div>
+      <aside class="out" aria-label="Your settings">
+        <div class="bar"><span>GameUserSettings.ini · <b id="nchg">0 changed</b></span></div>
+        <pre id="ini" aria-live="polite"></pre>
+        <div class="acts"><button type="button" class="go" id="copy">Copy</button><button type="button" id="reset">Reset</button>
+          <label><input type="checkbox" id="onlychg" checked> Only changed lines</label></div>
+        <p class="where">Paste it at the end of your server's GameUserSettings.ini, then restart the server. Lines you leave out keep their defaults.</p>
+      </aside>
+    </div></section>
 
   <section class="msec" id="codes"><div class="head"><span class="section-eyebrow">06 · spawn_codes</span></div>
     <div class="head" style="margin-top:-10px"><h2>Spawn <em>codes.</em></h2><span class="sub">For admins, in the console.</span></div>
@@ -104,7 +113,7 @@
 (() => {
   document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.copy); } catch {} const d = document.createElement('div'); d.className = 'toast'; d.textContent = 'Copied'; document.body.append(d); setTimeout(() => d.remove(), 1800); }));
   if (!document.getElementById('ini')) return;
-  const SEC = "", DEF = {}, ORDER = [];
+  const SEC = "BlackWirePotions", DEF = {"RenameCooldownHours": "24", "RenameBlockedWords": ""}, ORDER = ["RenameCooldownHours", "RenameBlockedWords"];
   const val = {...DEF}, pre = document.getElementById('ini'), only = document.getElementById('onlychg');
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
   function line(k) { let v = val[k]; if (/Webhook|URL|Link/.test(k) && /^https?:/.test(v)) v = '"' + v + '"'; return k + '=' + v; }

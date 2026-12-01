@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:17:02Z",
+  "generated_at": "2026-12-01T10:22:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -112,6 +112,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.23)",
@@ -244,16 +254,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheCenter_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
           "players_current": 0,
@@ -284,15 +284,17 @@
           "players": []
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.23)",
+          "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": null,
-          "players": []
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v98.23)",
+          "name": "BlackWire - The Center - PVE - (v98.23)",
           "online": true,
           "players_current": 0,
           "players_max": 20,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:11:52Z",
+  "generated_at": "2026-12-01T02:16:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -18,13 +18,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "Zackattack28060",
             "Dat_Boi_Mike_70",
             "CoachTooka"
           ]
@@ -52,12 +51,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.23)",

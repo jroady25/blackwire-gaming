@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T20:26:52Z",
+  "generated_at": "2026-12-01T20:31:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -52,7 +52,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "lethalcomp",
             "Whiteninja090"
@@ -200,7 +200,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -226,7 +226,7 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
@@ -234,7 +234,6 @@
           "players": [
             "EXDaydreamer",
             "own-loch4",
-            "Dino_duno",
             "Zaacattack990"
           ]
         },

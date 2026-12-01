@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:41:53Z",
+  "generated_at": "2026-12-01T19:45:18Z",
   "servers": {
     "ark": {
       "servers": [
@@ -26,12 +26,14 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Arigatu1"
+          ]
         },
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.23)",
@@ -46,15 +48,16 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 4,
           "players": [
             "neutrinopc",
             "Dat_Boi_Mike_70",
-            "Whiteninja090"
+            "Whiteninja090",
+            "Reaper"
           ]
         },
         {
@@ -155,14 +158,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Arigatu1"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.23)",

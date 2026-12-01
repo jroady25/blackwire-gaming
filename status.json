@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T11:06:49Z",
+  "generated_at": "2026-12-01T11:12:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -52,7 +52,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Harru"
           ]
@@ -262,25 +262,26 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Cloudsweatmodeen...",
-            "Zackattack28060"
+            "Cloudsweatmodeen..."
           ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",

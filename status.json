@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:11:52Z",
+  "generated_at": "2026-12-01T06:16:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,16 +46,17 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "vikings10932",
             "Zackattack28060",
             "LeeDDT",
-            "Dat_Boi_Mike_70"
+            "Dat_Boi_Mike_70",
+            "Zaacattack990"
           ]
         },
         {
@@ -287,14 +288,12 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Zaacattack990"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",
@@ -313,7 +312,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": [
             "FB_Sapper_Actual"
           ]

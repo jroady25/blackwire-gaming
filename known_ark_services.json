@@ -1,6 +1,10 @@
 {
   "ark_servers": [
     {
+      "service_id": "17681860",
+      "name": "BlackWire - Ragnarok - PVE - (v98.23)"
+    },
+    {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v98.23)"
     },
@@ -115,18 +119,14 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v98.23)"
-    },
-    {
-      "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v98.23)"
     }
   ],
   "dragonwilds": {
-    "offset": 181061,
+    "offset": 184404,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 181061,
+    "log_size": 184404,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

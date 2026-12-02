@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-02T00:16:57Z",
+  "generated_at": "2026-12-02T00:21:56Z",
   "servers": {
     "ark": {
       "servers": [
+        {
+          "name": "BlackWire - Ragnarok - PVE - (v98.23)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "Aphrodite"
+          ]
+        },
         {
           "name": "BlackWire - Valguero - PVE - (v98.23)",
           "online": true,
@@ -102,7 +114,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "Mr max",
             "Buster??"
@@ -302,18 +314,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Ragnarok - PVE - (v98.23)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Ragnarok_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Aphrodite"
-          ]
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:21:55Z",
+  "generated_at": "2026-12-02T09:26:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,12 +46,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.23)",
@@ -226,14 +228,12 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Zackattack28060"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.23)",
@@ -258,24 +258,24 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - The Center - PVE - (v98.23)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "TheCenter_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
             "Dat_Boi_Mike_70"
           ]
-        },
-        {
-          "name": "BlackWire - The Center - PVE - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheCenter_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.23)",

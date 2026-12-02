@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-02T00:26:57Z",
+  "generated_at": "2026-12-02T00:32:05Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.23)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Aphrodite",
-            "Arigatu1"
+            "Aphrodite"
           ]
         },
         {
@@ -53,7 +52,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": [
             "Zackattack28060"
           ]
@@ -297,12 +296,14 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Arigatu1"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v98.23)",

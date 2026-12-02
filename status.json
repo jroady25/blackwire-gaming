@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:02:15Z",
+  "generated_at": "2026-12-02T11:06:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -124,6 +124,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVP - (v98.23)",
           "online": true,
           "players_current": 0,
@@ -196,11 +206,11 @@
         {
           "name": "BlackWire - Valguero - PVP - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -236,11 +246,11 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -292,15 +302,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
         }
       ]
     },

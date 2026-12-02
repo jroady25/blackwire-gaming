@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:36:55Z",
+  "generated_at": "2026-12-02T15:41:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "DriftNalg"
+            "DriftNalg",
+            "ThatMcHaggis"
           ]
         },
         {
@@ -54,7 +55,7 @@
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "sidimaraki100"
+            "own-loch4"
           ]
         },
         {
@@ -114,7 +115,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "_Phantom_ERROR"
           ]
@@ -252,7 +253,7 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",

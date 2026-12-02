@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:36:52Z",
+  "generated_at": "2026-12-02T10:42:18Z",
   "servers": {
     "ark": {
       "servers": [
@@ -134,16 +134,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Lost Colony - PVP - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "LostColony_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -186,11 +176,11 @@
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -246,7 +236,7 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
@@ -302,6 +292,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Lost Colony - PVP - (v98.23)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "LostColony_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:51:53Z",
+  "generated_at": "2026-12-02T04:56:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -128,7 +128,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -138,7 +138,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "arty8r",
             "MattyRoth83"

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:06:58Z",
+  "generated_at": "2026-12-02T22:12:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "DriftNalg"
+            "DriftNalg",
+            "Lexx"
           ]
         },
         {
@@ -50,14 +51,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Whiteninja090",
-            "Lexx"
+            "Whiteninja090"
           ]
         },
         {
@@ -259,7 +259,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {

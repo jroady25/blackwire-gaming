@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:21:55Z",
+  "generated_at": "2026-12-02T04:27:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,24 +48,24 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Extinction - PVE - (v98.23)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
             "Zackattack28060"
           ]
-        },
-        {
-          "name": "BlackWire - Extinction - PVE - (v98.23)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Extinction_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v98.23)",
@@ -100,7 +100,7 @@
         {
           "name": "BlackWire - Aberration - PVP - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
@@ -245,14 +245,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "legendx12x"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.23)",
@@ -267,13 +265,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.23)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "KAKASHIxHATAKE97"
+            "KAKASHIxHATAKE97",
+            "legendx12x"
           ]
         },
         {
@@ -323,11 +322,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
-          "players": [],
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-02T04:27:04Z"
         },
         {
           "name": "Palworld Limitless PVP",

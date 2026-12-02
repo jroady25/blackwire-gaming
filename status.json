@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:21:57Z",
+  "generated_at": "2026-12-02T22:26:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,13 +50,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Whiteninja090"
+            "Whiteninja090",
+            "KAKASHIxHATAKE97"
           ]
         },
         {
@@ -100,7 +101,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Aberration - PVP - (v98.23)",
+          "name": "BlackWire - Aberration - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -120,7 +121,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Ragnarok - PVP - (v98.23)",
+          "name": "BlackWire - Ragnarok - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -140,7 +141,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Lost Colony - PVP - (v98.23)",
+          "name": "BlackWire - Lost Colony - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -170,7 +171,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Genesis 1 - PVP - (v98.23)",
+          "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -190,7 +191,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - PVP - (v98.23)",
+          "name": "BlackWire - Astraeos - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -200,7 +201,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Valguero - PVP - (v98.23)",
+          "name": "BlackWire - Valguero - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -236,11 +237,11 @@
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {
-          "name": "BlackWire - Extinction - PVP - (v98.23)",
+          "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,

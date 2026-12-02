@@ -14,7 +14,7 @@
     },
     {
       "service_id": "18111097",
-      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.23)"
+      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
     },
     {
       "service_id": "18111130",
@@ -42,7 +42,7 @@
     },
     {
       "service_id": "18497059",
-      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.23)"
+      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)"
     },
     {
       "service_id": "18638510",
@@ -62,7 +62,7 @@
     },
     {
       "service_id": "19380386",
-      "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.23)"
+      "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.28)"
     },
     {
       "service_id": "19826461",
@@ -86,7 +86,7 @@
     },
     {
       "service_id": "18860204",
-      "name": "BlackWire - Scorched Earth - PVE - (v98.23)"
+      "name": "BlackWire - Scorched Earth - PVE - (v98.28)"
     },
     {
       "service_id": "18863102",
@@ -114,7 +114,7 @@
     },
     {
       "service_id": "19466842",
-      "name": "BlackWire - Bjarnheim - PVE - (v98.23)"
+      "name": "BlackWire - Bjarnheim - PVE - (v98.28)"
     },
     {
       "service_id": "20100016",
@@ -122,14 +122,16 @@
     }
   ],
   "dragonwilds": {
-    "offset": 574557,
+    "offset": 578291,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 574557,
+    "log_size": 578096,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:Blackwire - The Island - Primal Chaos - PVE - (v98.23)": "2026-12-02T10:02:03Z"
+    "ark:BlackWire - Astraeos - PVE - (v98.23)": "2026-12-02T10:07:13Z",
+    "ark:BlackWire - Event Map - (v98.23)": "2026-12-02T10:07:13Z",
+    "ark:BlackWire - The Island - PVE - (v98.23)": "2026-12-02T10:07:13Z"
   }
 }

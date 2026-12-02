@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:46:53Z",
+  "generated_at": "2026-12-02T22:51:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,14 +50,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
@@ -112,12 +110,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Rainbow Washingt..."
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
@@ -232,12 +232,14 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "KAKASHIxHATAKE97"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",

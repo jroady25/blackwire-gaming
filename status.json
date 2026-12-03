@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:22:04Z",
+  "generated_at": "2026-12-03T10:27:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Zaacattack990"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -46,13 +48,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Zaacattack990",
             "Naykdtime"
           ]
         },
@@ -207,16 +208,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Scorched Earth - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "ScorchedEarth_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -304,6 +295,16 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Scorched Earth - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "ScorchedEarth_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         }
       ]
     },

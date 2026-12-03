@@ -81,10 +81,6 @@
       "name": "BlackWire - Valguero - PVP - (v98.28)"
     },
     {
-      "service_id": "18860204",
-      "name": "BlackWire - Scorched Earth - PVE - (v98.28)"
-    },
-    {
       "service_id": "18863102",
       "name": "BlackWire - Abberation - PVE - (v98.28)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "18860204",
+      "name": "BlackWire - Scorched Earth - PVE - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 1557396,
+    "offset": 1560384,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 1557396,
+    "log_size": 1560384,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {

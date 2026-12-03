@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:21:55Z",
+  "generated_at": "2026-12-03T20:26:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,15 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Iwanna_sleep4rl",
             "LadyLucKy89",
-            "mystic_gengar1",
             "ThatMcHaggis"
           ]
         },
@@ -64,12 +63,14 @@
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "mystic_gengar1"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v98.28)",

@@ -25,10 +25,6 @@
       "name": "BlackWire - Extinction - PVE - (v98.28)"
     },
     {
-      "service_id": "18111202",
-      "name": "BlackWire - Scorched Earth - PVP - (v98.28)"
-    },
-    {
       "service_id": "18111211",
       "name": "BlackWire - The Center - PVP - (v98.28)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "18111202",
+      "name": "BlackWire - Scorched Earth - PVP - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 1651008,
+    "offset": 1654744,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 1651008,
+    "log_size": 1654744,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {

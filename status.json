@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:01:58Z",
+  "generated_at": "2026-12-03T04:07:08Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,15 +50,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Lexx",
             "Dat_Boi_Mike_70",
-            "Levendi18",
             "MrMemmOz"
           ]
         },
@@ -78,7 +77,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -201,19 +200,18 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
           "names_hidden": true
         },
         {
           "name": "BlackWire - Valguero - PVP - (v98.28)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "nitrado",
           "nitrado_count": 0,
-          "offline_since": "2026-12-03T04:01:58Z",
           "names_hidden": true
         },
         {
@@ -254,7 +252,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
           "names_hidden": true
         },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:46:51Z",
+  "generated_at": "2026-12-03T21:51:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -22,7 +22,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Iwanna_sleep4rl",
             "LadyLucKy89"
@@ -55,7 +55,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Whiteninja090"
           ]
@@ -95,7 +95,7 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
@@ -247,7 +247,7 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
@@ -257,12 +257,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",

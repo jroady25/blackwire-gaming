@@ -69,10 +69,6 @@
       "name": "BlackWire - Genesis 1 - PVP - (v98.28)"
     },
     {
-      "service_id": "18357526",
-      "name": "BlackWire - Event Map - (v98.28)"
-    },
-    {
       "service_id": "18610040",
       "name": "BlackWire - Astraeos - PVP - (v98.28)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "18357526",
+      "name": "BlackWire - Event Map - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 1996614,
+    "offset": 2000350,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 1996614,
+    "log_size": 2000350,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {

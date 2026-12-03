@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:47:04Z",
+  "generated_at": "2026-12-03T12:51:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -62,6 +62,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "ScorchedEarth_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
         },
         {
           "name": "BlackWire - The Center - PVP - (v98.28)",
@@ -290,16 +300,6 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "ScorchedEarth_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
           "names_hidden": true
         }
       ]

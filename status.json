@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:32:08Z",
+  "generated_at": "2026-12-03T07:37:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -271,12 +271,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": []
+          "players": [
+            "Zackattack28060"
+          ]
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",

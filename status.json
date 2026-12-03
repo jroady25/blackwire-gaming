@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:21:57Z",
+  "generated_at": "2026-12-03T22:26:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -112,13 +112,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "elliandtiny"
+            "elliandtiny",
+            "123"
           ]
         },
         {
@@ -134,13 +135,14 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Cloudsweatmodeen..."
+            "Cloudsweatmodeen...",
+            "Kishiyasha"
           ]
         },
         {
@@ -320,9 +322,11 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 16,
-          "players": [],
+          "players": [
+            "wraiyth"
+          ],
           "map": null
         },
         {

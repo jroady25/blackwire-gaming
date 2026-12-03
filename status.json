@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:17:02Z",
+  "generated_at": "2026-12-03T04:21:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "DriftNalg"
+            "DriftNalg",
+            "Lexx"
           ]
         },
         {
@@ -50,13 +51,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Lexx",
             "Dat_Boi_Mike_70"
           ]
         },
@@ -106,7 +106,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -122,13 +122,12 @@
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-03T04:17:02Z",
           "names_hidden": true
         },
         {
@@ -176,12 +175,13 @@
         },
         {
           "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
+          "offline_since": "2026-12-03T04:21:56Z",
           "names_hidden": true
         },
         {

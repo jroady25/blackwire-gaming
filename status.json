@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:21:48Z",
+  "generated_at": "2026-12-04T22:27:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -237,14 +237,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Coffee Addict"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
@@ -259,14 +257,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "Reilig",
-            "Cloudsweatmodeen...",
             "EsunE"
           ]
         },

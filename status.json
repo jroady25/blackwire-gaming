@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:06:50Z",
+  "generated_at": "2026-12-04T00:12:28Z",
   "servers": {
     "ark": {
       "servers": [
@@ -86,7 +86,7 @@
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -178,7 +178,7 @@
         {
           "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
@@ -208,11 +208,11 @@
         {
           "name": "BlackWire - Valguero - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {

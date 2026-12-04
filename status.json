@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:16:50Z",
+  "generated_at": "2026-12-04T14:21:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -29,6 +29,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
@@ -164,6 +174,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Lost Colony - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "LostColony_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
           "players_current": 2,
@@ -207,39 +227,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - Lost Colony - PVE - (v98.28)",
+          "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Event Map - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Mod Test Map - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v98.28)",
-          "online": true,
-          "players_current": 2,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Iwanna_sleep4rl",
-            "LadyLucKy89"
-          ]
+          "names_hidden": true
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
@@ -248,14 +241,6 @@
           "players_max": 20,
           "map": null,
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Extinction - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",
@@ -275,15 +260,34 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Extinction - PVP - (v98.28)",
+          "name": "BlackWire - Valguero - PVE - (v98.28)",
+          "online": true,
+          "players_current": 2,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "Iwanna_sleep4rl",
+            "LadyLucKy89"
+          ]
+        },
+        {
+          "name": "BlackWire - Event Map - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "names_hidden": true
+          "players": []
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v98.28)",
+          "name": "BlackWire - Extinction - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Mod Test Map - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,

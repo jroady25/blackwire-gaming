@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:46:54Z",
+  "generated_at": "2026-12-04T21:52:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,16 +49,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
-            "Whiteninja090",
-            "Dat_Boi_Mike_70",
             "lethalcomp",
-            "Reilig"
+            "Whiteninja090",
+            "do_gotcha"
           ]
         },
         {
@@ -252,23 +251,24 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Coffee Addict"
+            "Coffee Addict",
+            "Reilig"
           ]
         },
         {
@@ -288,7 +288,7 @@
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {

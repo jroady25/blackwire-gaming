@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:36:55Z",
+  "generated_at": "2026-12-04T02:41:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -95,7 +95,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -125,10 +125,10 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 1,
           "names_hidden": true
         },

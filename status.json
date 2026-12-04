@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:36:54Z",
+  "generated_at": "2026-12-04T06:42:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -88,7 +88,7 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
@@ -171,7 +171,7 @@
         {
           "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
@@ -263,14 +263,12 @@
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Zaacattack990"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",

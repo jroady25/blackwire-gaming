@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:27:02Z",
+  "generated_at": "2026-12-05T04:31:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -52,14 +52,16 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 4,
           "players": [
             "vikings10932",
-            "Dat_Boi_Mike_70"
+            "Dat_Boi_Mike_70",
+            "do_gotcha",
+            "Reilig"
           ]
         },
         {
@@ -115,14 +117,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Rainbow Washingt..."
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
@@ -141,11 +141,11 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "Dame Duchess",
-            "arty8r",
-            "Kishiyasha"
+            "Kishiyasha",
+            "arty8r"
           ]
         },
         {
@@ -261,20 +261,18 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 8,
+          "players_current": 6,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 6,
+          "nitrado_count": 5,
           "players": [
             "Cloudsweatmodeen...",
             "Lilrosevamp ttv",
             "Francisco_Days",
             "Murphy'sRazor",
             "lirus12",
-            "XLJoe",
-            "do_gotcha",
-            "Reilig"
+            "joeygaming63"
           ]
         },
         {
@@ -333,11 +331,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-05T04:27:02Z"
+          "players": [],
+          "map": null
         },
         {
           "name": "Palworld Limitless PVP",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:11:49Z",
+  "generated_at": "2026-12-05T23:16:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -128,7 +128,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -226,13 +226,14 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Zaacattack990"
+            "Zaacattack990",
+            "mystic_gengar1"
           ]
         },
         {

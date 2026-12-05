@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:21:59Z",
+  "generated_at": "2026-12-05T21:27:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -111,7 +111,7 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
@@ -119,8 +119,7 @@
           "players": [
             "_Phantom_ERROR",
             "elliandtiny",
-            "JellyFosh",
-            "Roseshusband822"
+            "JellyFosh"
           ]
         },
         {
@@ -230,14 +229,12 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mystic_gengar1"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",

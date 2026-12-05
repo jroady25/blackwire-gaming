@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:46:56Z",
+  "generated_at": "2026-12-05T00:51:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -20,9 +20,9 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "DriftNalg"
+            "do_gotcha"
           ]
         },
         {
@@ -48,14 +48,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "do_gotcha"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
@@ -110,13 +108,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "elliandtiny",
             "Buster??",
             "Rainbow Washingt..."
           ]
@@ -128,7 +125,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {

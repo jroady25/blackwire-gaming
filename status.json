@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:41:53Z",
+  "generated_at": "2026-12-05T02:46:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,25 +48,26 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "vTOPDOGc",
             "Lexx"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
@@ -121,11 +122,11 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -256,11 +257,11 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 7,
+          "players_current": 8,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 7,
+          "nitrado_count": 8,
           "players": [
             "EsunE",
             "Cloudsweatmodeen...",
@@ -268,7 +269,8 @@
             "lirus12",
             "Francisco_Days",
             "DangerGaming",
-            "Murphy'sRazor"
+            "Murphy'sRazor",
+            "XLJoe"
           ]
         },
         {

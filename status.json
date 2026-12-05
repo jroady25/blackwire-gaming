@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:21:49Z",
+  "generated_at": "2026-12-05T04:27:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -221,15 +221,12 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "Reilig",
-            "do_gotcha"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
@@ -264,7 +261,7 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 5,
+          "players_current": 8,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
@@ -274,7 +271,10 @@
             "Lilrosevamp ttv",
             "Francisco_Days",
             "Murphy'sRazor",
-            "lirus12"
+            "lirus12",
+            "XLJoe",
+            "do_gotcha",
+            "Reilig"
           ]
         },
         {
@@ -333,11 +333,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
-          "players": [],
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-05T04:27:02Z"
         },
         {
           "name": "Palworld Limitless PVP",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:51:55Z",
+  "generated_at": "2026-12-05T20:56:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -92,11 +92,11 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -229,14 +229,12 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "mystic_gengar1"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",

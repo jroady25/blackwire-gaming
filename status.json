@@ -1,17 +1,20 @@
 {
-  "generated_at": "2026-12-05T03:07:03Z",
+  "generated_at": "2026-12-05T03:11:59Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "do_gotcha",
+            "Reilig"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
@@ -48,16 +51,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 4,
           "players": [
             "Lexx",
-            "do_gotcha",
-            "vikings10932",
-            "Reilig"
+            "vikings10932"
           ]
         },
         {

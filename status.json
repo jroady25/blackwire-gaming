@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:32:08Z",
+  "generated_at": "2026-12-05T14:37:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -92,7 +92,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -170,7 +170,7 @@
         {
           "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",

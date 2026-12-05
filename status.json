@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:21:52Z",
+  "generated_at": "2026-12-05T01:26:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,8 +19,11 @@
           "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 1
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -45,14 +48,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "do_gotcha"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
@@ -253,15 +254,16 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 4,
           "players": [
             "EsunE",
             "Cloudsweatmodeen...",
-            "Lilrosevamp ttv"
+            "Lilrosevamp ttv",
+            "lirus12"
           ]
         },
         {
@@ -321,11 +323,9 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 16,
-          "players": [
-            "wraiyth"
-          ],
+          "players": [],
           "map": null
         },
         {

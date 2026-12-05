@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:01:52Z",
+  "generated_at": "2026-12-05T23:06:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,29 +46,28 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "Lexx",
             "lethalcomp",
             "SummerLoven0719",
-            "Whiteninja090"
+            "Whiteninja090",
+            "MiLL3r30"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
@@ -260,14 +259,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "XLJoe",
-            "MiLL3r30"
+            "XLJoe"
           ]
         },
         {

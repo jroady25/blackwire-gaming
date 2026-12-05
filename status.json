@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:06:47Z",
+  "generated_at": "2026-12-05T01:11:47Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,15 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 3,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
-            "DriftNalg"
+            "DriftNalg",
+            "do_gotcha",
+            "Iwanna_sleep4rl"
           ]
         },
         {
@@ -52,18 +54,20 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
@@ -321,9 +325,11 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 16,
-          "players": [],
+          "players": [
+            "wraiyth"
+          ],
           "map": null
         },
         {

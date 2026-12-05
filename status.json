@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:52:13Z",
+  "generated_at": "2026-12-05T02:57:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -10,7 +10,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -52,7 +52,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Lexx",
             "do_gotcha",
@@ -259,11 +259,11 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 7,
+          "players_current": 8,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 7,
+          "nitrado_count": 8,
           "players": [
             "EsunE",
             "Cloudsweatmodeen...",
@@ -271,7 +271,8 @@
             "Francisco_Days",
             "DangerGaming",
             "Murphy'sRazor",
-            "XLJoe"
+            "XLJoe",
+            "lirus12"
           ]
         },
         {

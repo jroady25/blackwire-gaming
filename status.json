@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:57:02Z",
+  "generated_at": "2026-12-05T03:02:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,15 +48,16 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 4,
           "players": [
             "Lexx",
             "do_gotcha",
-            "vikings10932"
+            "vikings10932",
+            "Reilig"
           ]
         },
         {
@@ -259,13 +260,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 8,
+          "players_current": 7,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 8,
+          "nitrado_count": 7,
           "players": [
-            "EsunE",
             "Cloudsweatmodeen...",
             "Lilrosevamp ttv",
             "Francisco_Days",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:42:03Z",
+  "generated_at": "2026-12-05T03:46:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -22,7 +22,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 1,
           "players": [
             "DriftNalg"
           ]
@@ -52,13 +52,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Lexx",
             "vikings10932"
           ]
         },
@@ -69,7 +68,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "do_gotcha",
             "Reilig"
@@ -161,14 +160,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "ZONAGA505"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.28)",
@@ -243,14 +240,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "legendx12x"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
@@ -265,16 +260,15 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 7,
+          "players_current": 6,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 7,
+          "nitrado_count": 6,
           "players": [
             "Cloudsweatmodeen...",
             "Lilrosevamp ttv",
             "Francisco_Days",
-            "DangerGaming",
             "Murphy'sRazor",
             "XLJoe",
             "lirus12"

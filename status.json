@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:11:58Z",
+  "generated_at": "2026-12-06T04:17:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,7 +46,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -55,7 +55,8 @@
             "vikings10932",
             "vTOPDOGc",
             "Reilig",
-            "nb_gotcha"
+            "nb_gotcha",
+            "do_gotcha"
           ]
         },
         {

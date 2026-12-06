@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:56:52Z",
+  "generated_at": "2026-12-06T03:01:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -130,6 +130,18 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
+        },
+        {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -150,6 +162,26 @@
           "players": []
         },
         {
+          "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 26,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
           "name": "BlackWire - Event Map - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -168,6 +200,26 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Scorched Earth - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "ScorchedEarth_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Abberation - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
@@ -230,6 +282,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Mod Test Map - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -239,62 +301,12 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Scorched Earth - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Abberation - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
           "name": "BlackWire - Astraeos - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
           "names_hidden": true
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Cloudsweatmodeen..."
-          ]
-        },
-        {
-          "name": "BlackWire - Genesis 1 - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 26,
-          "map": null,
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Mod Test Map - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
         }
       ]
     },

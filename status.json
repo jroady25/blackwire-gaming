@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:46:49Z",
+  "generated_at": "2026-12-06T17:52:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -116,7 +116,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -298,15 +298,11 @@
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 3,
+          "online": false,
+          "players_current": 0,
           "players_max": 20,
           "map": null,
-          "players": [
-            "Lexx",
-            "MiLL3r30",
-            "own-loch4"
-          ]
+          "offline_since": "2026-12-06T17:52:00Z"
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:56:52Z",
+  "generated_at": "2026-12-06T09:01:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -123,11 +123,11 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -233,14 +233,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",

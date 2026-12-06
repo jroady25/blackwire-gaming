@@ -113,24 +113,23 @@
       "name": "BlackWire - Mod Test Map - (v98.28)"
     },
     {
-      "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v98.28)"
-    },
-    {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "18111130",
+      "name": "BlackWire - Astraeos - PVE - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 4794985,
+    "offset": 4798137,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 4794985,
+    "log_size": 4798137,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Astraeos - PVE - (v98.28)": "2026-12-06T17:52:00Z",
     "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z"
   }
 }

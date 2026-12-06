@@ -77,10 +77,6 @@
       "name": "BlackWire - Astraeos - PVP - (v98.28)"
     },
     {
-      "service_id": "18859910",
-      "name": "BlackWire - Valguero - PVP - (v98.28)"
-    },
-    {
       "service_id": "18860204",
       "name": "BlackWire - Scorched Earth - PVE - (v98.28)"
     },
@@ -117,16 +113,20 @@
       "name": "BlackWire - Mod Test Map - (v98.28)"
     },
     {
+      "service_id": "18859910",
+      "name": "BlackWire - Valguero - PVP - (v98.28)"
+    },
+    {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
     }
   ],
   "dragonwilds": {
-    "offset": 4687515,
+    "offset": 4690309,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 4687515,
+    "log_size": 4690309,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {

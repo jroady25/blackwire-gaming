@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:06:53Z",
+  "generated_at": "2026-12-06T19:12:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -45,13 +45,12 @@
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": false,
+          "online": true,
           "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "nitrado",
-          "nitrado_count": 4,
-          "offline_since": "2026-12-06T19:06:53Z"
+          "nitrado_count": 4
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",

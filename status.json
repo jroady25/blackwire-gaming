@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:41:54Z",
+  "generated_at": "2026-12-06T16:47:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -95,6 +95,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Aberration - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -304,14 +314,6 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Aberration - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "names_hidden": true
         }
       ]

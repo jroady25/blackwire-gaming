@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:37:01Z",
+  "generated_at": "2026-12-06T07:41:46Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,14 +36,12 @@
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Weihnachten"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
@@ -116,7 +114,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "elliandtiny"
           ]
@@ -158,7 +156,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:16:55Z",
+  "generated_at": "2026-12-06T19:21:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -70,7 +70,7 @@
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -297,17 +297,6 @@
           ]
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 2,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Whiteninja090",
-            "vikings10932"
-          ]
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -315,6 +304,18 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 3,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "Whiteninja090",
+            "vikings10932",
+            "Lexx"
+          ]
         }
       ]
     },

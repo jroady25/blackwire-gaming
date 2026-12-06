@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:17:04Z",
+  "generated_at": "2026-12-06T14:22:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -102,7 +102,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "_Phantom_ERROR"
           ]
@@ -230,12 +230,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",
@@ -278,15 +280,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-02T20:56:56Z",
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Scorched Earth - PVP - (v98.28)",
           "online": false,
           "players_current": 0,
@@ -302,6 +295,15 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-06T14:07:03Z"
+        },
+        {
+          "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-02T20:56:56Z",
+          "names_hidden": true
         }
       ]
     },

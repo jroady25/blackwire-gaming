@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:36:48Z",
+  "generated_at": "2026-12-06T20:41:48Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,20 +48,17 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 9,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 9,
+          "nitrado_count": 6,
           "players": [
             "Whiteninja090",
             "vikings10932",
-            "Lexx",
             "Harru",
             "own-loch4",
             "lethalcomp",
-            "do_gotcha",
-            "Reilig",
             "Dat_Boi_Mike_70"
           ]
         },
@@ -98,7 +95,7 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
@@ -236,8 +233,8 @@
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Zaacattack990",
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "Zaacattack990"
           ]
         },
         {
@@ -275,12 +272,15 @@
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "Reilig",
+            "do_gotcha"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",
@@ -305,14 +305,12 @@
         {
           "name": "BlackWire - Mod Test Map - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Elena"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",

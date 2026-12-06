@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:56:53Z",
+  "generated_at": "2026-12-06T18:02:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "DriftNalg"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -218,7 +216,7 @@
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "Zaacattack990",
             "EXDaydreamer"
@@ -297,6 +295,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Astraeos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "MiLL3r30"
+          ]
+        },
+        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -304,14 +312,6 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
         }
       ]
     },

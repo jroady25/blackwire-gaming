@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:37:08Z",
+  "generated_at": "2026-12-06T17:42:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -28,14 +28,12 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mateo9051"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
@@ -50,11 +48,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 2
+          "count_source": "rcon",
+          "nitrado_count": 2,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
@@ -81,11 +80,11 @@
         {
           "name": "BlackWire - The Center - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -250,11 +249,11 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {

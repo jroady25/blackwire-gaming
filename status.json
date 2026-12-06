@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:11:58Z",
+  "generated_at": "2026-12-06T17:17:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -126,13 +126,12 @@
         },
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-06T17:11:58Z"
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",
@@ -223,7 +222,7 @@
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "EXDaydreamer",
             "Zaacattack990",
@@ -301,20 +300,20 @@
           "players": []
         },
         {
+          "name": "BlackWire - Ragnarok - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "names_hidden": true
+        },
+        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Ragnarok - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "names_hidden": true
         }
       ]

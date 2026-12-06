@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:31:54Z",
+  "generated_at": "2026-12-06T07:37:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -40,7 +40,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Weihnachten"
           ]
@@ -48,14 +48,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "LeeDDT",
-            "KAKASHIxHATAKE97"
+            "KAKASHIxHATAKE97",
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -111,12 +112,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "elliandtiny"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
@@ -151,14 +154,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "ZONAGA505"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v98.28)",
@@ -253,14 +254,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "XLJoe",
-            "Dat_Boi_Mike_70"
+            "XLJoe"
           ]
         },
         {

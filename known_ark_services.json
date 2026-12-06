@@ -97,6 +97,10 @@
       "name": "BlackWire - Extinction - PVP - (v98.28)"
     },
     {
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v98.28)"
+    },
+    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v98.28)"
     },
@@ -109,28 +113,24 @@
       "name": "BlackWire - Bjarnheim - PVE - (v98.28)"
     },
     {
-      "service_id": "20100016",
-      "name": "BlackWire - Mod Test Map - (v98.28)"
-    },
-    {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v98.28)"
-    },
-    {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "20100016",
+      "name": "BlackWire - Mod Test Map - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 4517956,
+    "offset": 4521498,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 4517956,
+    "log_size": 4521303,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Mod Test Map - (v98.28)": "2026-12-06T10:46:55Z",
-    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z"
+    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z",
+    "ark:BlackWire - Mod Test Map - (v98.28)": "2026-12-06T10:46:55Z"
   }
 }

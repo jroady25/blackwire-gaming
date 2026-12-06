@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:46:57Z",
+  "generated_at": "2026-12-06T20:51:45Z",
   "servers": {
     "ark": {
       "servers": [
@@ -307,8 +307,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",

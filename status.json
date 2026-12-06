@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:06:54Z",
+  "generated_at": "2026-12-06T16:11:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "own-loch4",
-            "nb_gotcha"
+            "nb_gotcha",
+            "Harru"
           ]
         },
         {
@@ -109,15 +110,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "_Phantom_ERROR",
-            "elliandtiny",
-            "Cloudsweatmodeen..."
+            "elliandtiny"
           ]
         },
         {
@@ -225,12 +225,14 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "EXDaydreamer"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
@@ -293,14 +295,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-06T15:56:50Z"
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -308,6 +302,14 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Center - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-06T15:56:50Z"
         }
       ]
     },

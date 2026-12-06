@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:51:48Z",
+  "generated_at": "2026-12-06T10:56:48Z",
   "servers": {
     "ark": {
       "servers": [
@@ -289,16 +289,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Mod Test Map - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheIsland_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-06T10:46:55Z"
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -306,6 +296,14 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Mod Test Map - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-06T10:46:55Z"
         }
       ]
     },

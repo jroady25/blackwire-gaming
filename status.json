@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:21:53Z",
+  "generated_at": "2026-12-06T19:26:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -42,6 +42,21 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v98.28)",
+          "online": true,
+          "players_current": 4,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 3,
+          "players": [
+            "Whiteninja090",
+            "vikings10932",
+            "Lexx",
+            "Reilig"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
@@ -217,8 +232,8 @@
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "Zaacattack990",
             "EXDaydreamer",
+            "Zaacattack990",
             "own-loch4"
           ]
         },
@@ -304,18 +319,6 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": true,
-          "players_current": 3,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Whiteninja090",
-            "vikings10932",
-            "Lexx"
-          ]
         }
       ]
     },

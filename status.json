@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:11:57Z",
+  "generated_at": "2026-12-06T00:17:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -225,12 +225,14 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Zaacattack990"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:01:54Z",
+  "generated_at": "2026-12-06T16:06:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -263,16 +263,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheCenter_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-06T15:56:50Z"
-        },
-        {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -301,6 +291,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - The Center - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-06T15:56:50Z"
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",

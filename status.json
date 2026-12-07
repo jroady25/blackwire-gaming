@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:26:47Z",
+  "generated_at": "2026-12-07T09:31:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -186,16 +186,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - PVP - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Valguero - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -214,18 +204,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Abberation - PVE - (v98.28)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Aberration_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Zaacattack990"
-          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
@@ -305,6 +283,24 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Astraeos - PVP - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Abberation - PVE - (v98.28)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "Zaacattack990"
+          ]
         }
       ]
     },

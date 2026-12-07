@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:51:55Z",
+  "generated_at": "2026-12-07T11:56:48Z",
   "servers": {
     "ark": {
       "servers": [
@@ -208,12 +208,14 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Zaacattack990"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
@@ -286,6 +288,14 @@
           "players": []
         },
         {
+          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-07T11:41:48Z"
+        },
+        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -293,14 +303,6 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-07T11:41:48Z"
         }
       ]
     },

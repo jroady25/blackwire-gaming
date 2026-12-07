@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:02:02Z",
+  "generated_at": "2026-12-07T02:07:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": []
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -53,7 +55,7 @@
           "nitrado_count": 2,
           "players": [
             "vikings10932",
-            "Lexx"
+            "FB_Sapper_Actual"
           ]
         },
         {
@@ -119,11 +121,11 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -261,12 +263,14 @@
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Lexx"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",

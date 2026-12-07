@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:51:55Z",
+  "generated_at": "2026-12-07T21:56:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Dat_Boi_Mike_70",
-            "Harru"
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -131,14 +130,12 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Kishiyasha"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",
@@ -185,14 +182,12 @@
         {
           "name": "BlackWire - Event Map - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "MattyRoth83"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v98.28)",

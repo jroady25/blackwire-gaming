@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:21:48Z",
+  "generated_at": "2026-12-07T11:26:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -290,9 +290,7 @@
           "online": true,
           "players_current": 0,
           "players_max": 20,
-          "map": "TheIsland_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
+          "map": null,
           "players": []
         },
         {

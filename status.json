@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:41:51Z",
+  "generated_at": "2026-12-07T22:46:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,11 +19,8 @@
           "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "DriftNalg"
-          ]
+          "count_source": "nitrado",
+          "nitrado_count": 1
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -48,13 +45,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Harru",
             "Dat_Boi_Mike_70"
           ]
         },
@@ -157,7 +153,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "lintnersxkittys"
           ]

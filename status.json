@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:22:01Z",
+  "generated_at": "2026-12-07T21:27:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -182,13 +182,13 @@
         },
         {
           "name": "BlackWire - Event Map - (v98.28)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-07T21:22:01Z"
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v98.28)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:26:59Z",
+  "generated_at": "2026-12-08T18:31:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -179,16 +179,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Event Map - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Astraeos - PVP - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -221,17 +211,16 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 5,
+          "players_current": 4,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "Vip_person",
             "neutrinopc",
             "EXDaydreamer",
-            "own-loch4",
-            "Zaacattack990"
+            "own-loch4"
           ]
         },
         {
@@ -291,7 +280,7 @@
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -312,6 +301,14 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Event Map - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-08T18:31:49Z"
         }
       ]
     },

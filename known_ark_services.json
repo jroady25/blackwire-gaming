@@ -93,10 +93,6 @@
       "name": "BlackWire - Lost Colony - PVE - (v98.28)"
     },
     {
-      "service_id": "19368770",
-      "name": "BlackWire - Extinction - PVP - (v98.28)"
-    },
-    {
       "service_id": "19368830",
       "name": "BlackWire - The Island - PVE - (v98.28)"
     },
@@ -119,18 +115,22 @@
     {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "19368770",
+      "name": "BlackWire - Extinction - PVP - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 6567217,
+    "offset": 6570011,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 6567217,
+    "log_size": 6570011,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Extinction - PVP - (v98.28)": "2026-12-08T13:42:00Z",
-    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z"
+    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z",
+    "ark:BlackWire - Extinction - PVP - (v98.28)": "2026-12-08T13:42:00Z"
   }
 }

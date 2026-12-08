@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:21:48Z",
+  "generated_at": "2026-12-08T15:26:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -278,12 +278,14 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Vip_person"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v98.28)",

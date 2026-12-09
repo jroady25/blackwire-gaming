@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:36:56Z",
+  "generated_at": "2026-12-09T19:42:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -51,15 +51,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 1,
           "players": [
-            "Harru",
-            "Lexx",
-            "Vip_person"
+            "Harru"
           ]
         },
         {
@@ -247,23 +245,22 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "own-loch4",
             "Killhead49"
           ]
         },
@@ -290,12 +287,14 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Vip_person"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v98.28)",

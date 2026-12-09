@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:51:56Z",
+  "generated_at": "2026-12-09T16:56:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,14 +48,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
-            "Vip_person"
+            "Vip_person",
+            "Zaacattack990"
           ]
         },
         {
@@ -221,14 +222,13 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "EXDaydreamer",
-            "Zaacattack990"
+            "EXDaydreamer"
           ]
         },
         {

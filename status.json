@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:11:59Z",
+  "generated_at": "2026-12-09T19:17:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,15 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Zaacattack990",
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "mystic_gengar1"
           ]
         },
         {
@@ -277,14 +278,12 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mystic_gengar1"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",

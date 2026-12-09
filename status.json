@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:16:51Z",
+  "generated_at": "2026-12-09T18:21:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,14 +48,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
-            "DriftNalg"
+            "DriftNalg",
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -91,11 +92,11 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "names_hidden": true
         },
         {
@@ -111,12 +112,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "_Phantom_ERROR"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v98.28)",
@@ -283,14 +286,13 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Vip_person",
-            "Zaacattack990"
+            "Vip_person"
           ]
         },
         {

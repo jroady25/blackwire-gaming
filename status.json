@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:36:52Z",
+  "generated_at": "2026-12-09T02:41:51Z",
   "servers": {
     "ark": {
       "servers": [
@@ -38,12 +38,15 @@
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "miclebia",
+            "miclebiaso"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:26:57Z",
+  "generated_at": "2026-12-09T20:31:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,18 +16,16 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 6,
+          "players_current": 4,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 6,
+          "nitrado_count": 4,
           "players": [
             "Zaacattack990",
             "EXDaydreamer",
-            "mystic_gengar1",
-            "TTV-NoAct",
             "CraftyLace72254",
-            "RagingBeauty"
+            "TTV-NoAct"
           ]
         },
         {
@@ -137,14 +135,12 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "extrxctx"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",

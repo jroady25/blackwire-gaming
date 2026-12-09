@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:36:57Z",
+  "generated_at": "2026-12-09T18:41:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,16 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 4,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "DriftNalg",
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "Vip_person",
+            "Zaacattack990"
           ]
         },
         {
@@ -55,7 +57,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
             "Dat_Boi_Mike_70"
@@ -118,7 +120,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "_Phantom_ERROR",
             "Cloudsweatmodeen..."
@@ -141,7 +143,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -287,15 +289,12 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "Vip_person",
-            "Zaacattack990"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Mod Test Map - (v98.28)",

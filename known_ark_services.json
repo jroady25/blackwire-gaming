@@ -13,10 +13,6 @@
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)"
     },
     {
-      "service_id": "18111097",
-      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
-    },
-    {
       "service_id": "18111130",
       "name": "BlackWire - Astraeos - PVE - (v98.28)"
     },
@@ -119,17 +115,22 @@
     {
       "service_id": "18357580",
       "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+    },
+    {
+      "service_id": "18111097",
+      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 7839129,
+    "offset": 7842476,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 7839129,
+    "log_size": 7842476,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z"
+    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z",
+    "ark:Blackwire - The Island - Primal Chaos - PVE - (v98.28)": "2026-12-09T21:21:54Z"
   }
 }

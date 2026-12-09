@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:56:55Z",
+  "generated_at": "2026-12-09T04:01:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "DriftNalg"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -38,14 +36,13 @@
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "miclebia",
-            "miclebiaso"
+            "miclebia"
           ]
         },
         {

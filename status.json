@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:01:54Z",
+  "generated_at": "2026-12-10T18:06:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,14 +36,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "uriko-89",
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "mystic_gengar1"
           ]
         },
         {
@@ -101,13 +102,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Cloudsweatmodeen..."
+            "Cloudsweatmodeen...",
+            "Skar_marker"
           ]
         },
         {
@@ -217,14 +219,12 @@
         {
           "name": "BlackWire - Abberation - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mystic_gengar1"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",

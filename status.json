@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-10T20:21:48Z",
+  "generated_at": "2026-12-10T20:26:53Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Ragnarok_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v98.28)",
-          "online": true,
           "players_current": 1,
           "players_max": 20,
-          "map": "Valguero_WP",
+          "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
             "do_gotcha"
           ]
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -61,9 +61,9 @@
             "vTOPDOGc",
             "mystic_gengar1",
             "EXDaydreamer",
-            "Zaacattack990",
             "own-loch4",
-            "Vip_person"
+            "Vip_person",
+            "Zaacattack990"
           ]
         },
         {
@@ -254,14 +254,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "TR | INKEDGAMER"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",
@@ -304,6 +302,14 @@
           "players": []
         },
         {
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-09T21:21:54Z"
+        },
+        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -311,14 +317,6 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
-        },
-        {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
         }
       ]
     },

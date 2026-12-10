@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:41:55Z",
+  "generated_at": "2026-12-10T21:46:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,15 +36,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 5,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 3,
           "players": [
-            "sidimaraki100",
             "Harru",
-            "neutrinopc",
             "Lexx",
             "Vip_person"
           ]
@@ -102,13 +100,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Cloudsweatmodeen...",
             "Skar_marker"
           ]
         },
@@ -125,12 +122,14 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",
@@ -149,7 +148,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -238,11 +237,11 @@
         {
           "name": "BlackWire - Extinction - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {

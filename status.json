@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:42:04Z",
+  "generated_at": "2026-12-10T19:47:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,19 +36,18 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 7,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 7,
+          "nitrado_count": 6,
           "players": [
-            "uriko-89",
             "own-loch4",
             "neutrinopc",
             "Vip_person",
             "Zaacattack990",
-            "EXDaydreamer",
-            "mystic_gengar1"
+            "mystic_gengar1",
+            "EXDaydreamer"
           ]
         },
         {
@@ -106,15 +105,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "Skar_marker",
-            "_Phantom_ERROR",
-            "Cloudsweatmodeen..."
+            "_Phantom_ERROR"
           ]
         },
         {
@@ -130,12 +128,14 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Cloudsweatmodeen..."
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v98.28)",

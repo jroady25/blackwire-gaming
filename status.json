@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:22:04Z",
+  "generated_at": "2026-12-10T17:27:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -81,11 +81,11 @@
         {
           "name": "BlackWire - The Island - PVP - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "names_hidden": true
         },
         {
@@ -298,14 +298,6 @@
           ]
         },
         {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -313,6 +305,14 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-09T21:21:54Z"
         }
       ]
     },

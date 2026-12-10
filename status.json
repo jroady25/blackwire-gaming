@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:11:53Z",
+  "generated_at": "2026-12-10T21:16:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,17 +36,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 6,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 6,
           "players": [
-            "Dat_Boi_Mike_70",
             "sidimaraki100",
             "Harru",
             "neutrinopc",
-            "do_gotcha",
             "Lexx"
           ]
         },
@@ -103,13 +101,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v98.28)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "_Phantom_ERROR",
             "Cloudsweatmodeen...",
             "Skar_marker"
           ]
@@ -286,7 +283,7 @@
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": [
             "Vip_person"
           ]

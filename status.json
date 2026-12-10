@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:16:52Z",
+  "generated_at": "2026-12-10T10:21:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -25,6 +25,16 @@
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -276,14 +286,6 @@
           ]
         },
         {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -293,12 +295,12 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v98.28)",
-          "online": true,
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "players": []
+          "offline_since": "2026-12-09T21:21:54Z"
         }
       ]
     },

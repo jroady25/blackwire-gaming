@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:26:59Z",
+  "generated_at": "2026-12-10T03:31:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -127,7 +127,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "legendx12x"
           ]
@@ -181,9 +181,9 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "StankGooose"
+            "jana_mew"
           ]
         },
         {
@@ -279,16 +279,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Bjarnheim_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Mod Test Map - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -297,6 +287,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-09T21:21:54Z"
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
@@ -308,12 +306,12 @@
           "names_hidden": true
         },
         {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
+          "name": "BlackWire - Bjarnheim - PVE - (v98.28)",
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
+          "players": []
         }
       ]
     },

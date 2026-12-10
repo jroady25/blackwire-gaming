@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:21:49Z",
+  "generated_at": "2026-12-10T04:27:11Z",
   "servers": {
     "ark": {
       "servers": [
@@ -40,7 +40,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "vikings10932",
             "Lexx"
@@ -316,11 +316,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
-          "players": [],
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-10T04:27:11Z"
         },
         {
           "name": "Palworld Limitless PVP",

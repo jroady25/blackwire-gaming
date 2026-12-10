@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:41:49Z",
+  "generated_at": "2026-12-10T20:46:49Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,28 +36,34 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v98.28)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 4,
           "players": [
-            "neutrinopc",
             "Dat_Boi_Mike_70",
             "sidimaraki100",
-            "Harru"
+            "Harru",
+            "neutrinopc",
+            "do_gotcha"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v98.28)",
           "online": true,
-          "players_current": 1,
+          "players_current": 6,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 6,
           "players": [
-            "vTOPDOGc"
+            "vTOPDOGc",
+            "Vip_person",
+            "own-loch4",
+            "Zaacattack990",
+            "mystic_gengar1",
+            "EXDaydreamer"
           ]
         },
         {
@@ -212,7 +218,7 @@
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {
@@ -248,15 +254,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v98.28)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "do_gotcha",
-            "TR | INKEDGAMER"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v98.28)",

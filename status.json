@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:46:54Z",
+  "generated_at": "2026-12-10T18:51:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v98.28)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "TTV-NoAct"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v98.28)",
@@ -110,9 +112,9 @@
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "Cloudsweatmodeen...",
             "Skar_marker",
-            "_Phantom_ERROR"
+            "_Phantom_ERROR",
+            "Cloudsweatmodeen..."
           ]
         },
         {
@@ -242,7 +244,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {

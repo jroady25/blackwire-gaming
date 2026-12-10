@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:26:59Z",
+  "generated_at": "2026-12-10T14:31:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -210,6 +210,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Abberation - PVE - (v98.28)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVE - (v98.28)",
           "online": true,
           "players_current": 0,
@@ -280,14 +290,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - Abberation - PVE - (v98.28)",
-          "online": true,
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
           "players_current": 0,
           "players_max": 20,
-          "map": "Aberration_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "map": null,
+          "offline_since": "2026-12-09T21:21:54Z"
         },
         {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
@@ -297,14 +305,6 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
-        },
-        {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
         }
       ]
     },

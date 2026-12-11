@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T17:37:04Z",
+  "generated_at": "2026-12-11T17:42:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,11 +50,11 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
             "Dat_Boi_Mike_70",
-            "Vip_person"
+            "Zaacattack990"
           ]
         },
         {
@@ -194,14 +194,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Zaacattack990"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.9)",
@@ -296,12 +294,14 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Vip_person"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.9)",

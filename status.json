@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:07:10Z",
+  "generated_at": "2026-12-11T15:11:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -183,12 +183,14 @@
         {
           "name": "BlackWire - Event Map - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "StankGooose"
+          ]
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",

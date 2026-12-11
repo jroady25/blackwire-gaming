@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T13:41:59Z",
+  "generated_at": "2026-12-11T13:47:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -219,8 +219,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Abberation - PVE - (v101.9)",

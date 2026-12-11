@@ -1,14 +1,34 @@
 {
-  "generated_at": "2026-12-11T06:16:54Z",
+  "generated_at": "2026-12-11T06:21:54Z",
   "servers": {
     "ark": {
       "servers": [
+        {
+          "name": "BlackWire - Ragnarok - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
         {
           "name": "BlackWire - Valguero - PVE - (v101.9)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
@@ -37,13 +57,13 @@
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.9)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-11T06:16:54Z"
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.9)",
@@ -86,6 +106,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Ragnarok - PVP - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -101,9 +131,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.9)",
@@ -160,13 +189,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
-            "MattyRoth83",
             "Zaacattack990",
             "Ashley037138",
             "*Oroku Saki*"
@@ -248,9 +276,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.9)",
@@ -281,30 +308,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:16:54Z"
-        },
-        {
-          "name": "BlackWire - Ragnarok - PVE - (v101.9)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:16:54Z"
         }
       ]
     },

@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-11T07:06:57Z",
+  "generated_at": "2026-12-11T07:11:54Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "*Oroku Saki*"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Valguero - PVE - (v101.9)",
@@ -192,14 +190,15 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "Ashley037138",
-            "Zaacattack990"
+            "Zaacattack990",
+            "Remix12"
           ]
         },
         {

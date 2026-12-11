@@ -49,10 +49,6 @@
       "name": "BlackWire - Ragnarok - PVP - (v101.9)"
     },
     {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.9)"
-    },
-    {
       "service_id": "18863471",
       "name": "BlackWire - Lost Colony - PVP - (v101.9)"
     },
@@ -109,25 +105,31 @@
       "name": "BlackWire - The Center - PVE - (v101.9)"
     },
     {
-      "service_id": "19426823",
-      "name": "BlackWire - Genesis 1 - PVE - (v101.9)"
-    },
-    {
       "service_id": "19466842",
       "name": "BlackWire - Bjarnheim - PVE - (v101.9)"
     },
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v101.9)"
+    },
+    {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.9)"
+    },
+    {
+      "service_id": "19426823",
+      "name": "BlackWire - Genesis 1 - PVE - (v101.9)"
     }
   ],
   "dragonwilds": {
-    "offset": 9174898,
+    "offset": 9178439,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 9174898,
+    "log_size": 9178439,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {}
+  "offline_since": {
+    "ark:BlackWire - Genesis 1 - PVE - (v101.9)": "2026-12-11T06:26:56Z"
+  }
 }

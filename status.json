@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:41:54Z",
+  "generated_at": "2026-12-11T14:47:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,14 +48,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "neutrinopc",
-            "sidimaraki100"
+            "neutrinopc"
           ]
         },
         {
@@ -180,13 +179,13 @@
         },
         {
           "name": "BlackWire - Event Map - (v101.9)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-11T14:47:03Z"
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",

@@ -69,6 +69,10 @@
       "name": "BlackWire - Event Map - (v101.9)"
     },
     {
+      "service_id": "18357580",
+      "name": "BlackWire - Dragontopia - PVE - (v101.9)"
+    },
+    {
       "service_id": "18610040",
       "name": "BlackWire - Astraeos - PVP - (v101.9)"
     },
@@ -113,24 +117,20 @@
       "name": "BlackWire - Mod Test Map - (v101.9)"
     },
     {
-      "service_id": "18357580",
-      "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
-    },
-    {
       "service_id": "18111097",
       "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
     }
   ],
   "dragonwilds": {
-    "offset": 9124804,
+    "offset": 9127956,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 9124804,
+    "log_size": 9127956,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z",
+    "ark:BlackWire - Dragontopia - PVE - (v101.9)": "2026-12-11T05:11:58Z",
     "ark:Blackwire - The Island - Primal Chaos - PVE - (v98.28)": "2026-12-09T21:21:54Z"
   }
 }

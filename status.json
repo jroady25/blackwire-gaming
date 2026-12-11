@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T05:07:14Z",
+  "generated_at": "2026-12-11T05:11:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -36,13 +36,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 2,
           "players": [
-            "vikings10932"
+            "vikings10932",
+            "Zaacattack990"
           ]
         },
         {
@@ -176,6 +177,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Dragontopia - PVE - (v101.9)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 26,
+          "map": "Dragontopia_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "offline_since": "2026-12-11T05:11:58Z"
+        },
+        {
           "name": "BlackWire - Astraeos - PVP - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -284,15 +295,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 26,
-          "map": null,
-          "offline_since": "2026-12-02T20:56:56Z",
-          "names_hidden": true
         },
         {
           "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",

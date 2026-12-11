@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-11T06:06:57Z",
+  "generated_at": "2026-12-11T06:11:53Z",
   "servers": {
     "ark": {
       "servers": [
+        {
+          "name": "BlackWire - Ragnarok - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)",
           "online": true,
@@ -131,8 +150,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.9)",
@@ -167,14 +187,16 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 4,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 4,
           "players": [
             "MattyRoth83",
-            "Zaacattack990"
+            "Zaacattack990",
+            "Ashley037138",
+            "*Oroku Saki*"
           ]
         },
         {
@@ -203,8 +225,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Abberation - PVE - (v101.9)",
@@ -222,8 +245,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.9)",
@@ -241,9 +265,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.9)",
@@ -266,6 +289,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Bjarnheim - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Bjarnheim_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Mod Test Map - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -274,30 +307,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Ragnarok - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:06:57Z"
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:06:57Z"
-        },
-        {
-          "name": "BlackWire - Bjarnheim - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:06:57Z"
         }
       ]
     },

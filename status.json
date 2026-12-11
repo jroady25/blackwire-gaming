@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T06:26:56Z",
+  "generated_at": "2026-12-11T06:31:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "vikings10932",
-            "Zaacattack990"
+            "vikings10932"
           ]
         },
         {
@@ -152,7 +151,7 @@
           "players_current": 0,
           "players_max": 26,
           "map": "Genesis_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -181,13 +180,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Ashley037138"
+            "Ashley037138",
+            "Zaacattack990"
           ]
         },
         {
@@ -273,6 +273,15 @@
           "players": []
         },
         {
+          "name": "BlackWire - Genesis 1 - PVE - (v101.9)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Genesis_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0
+        },
+        {
           "name": "BlackWire - Bjarnheim - PVE - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -299,14 +308,6 @@
           "players_max": 20,
           "map": null,
           "players": []
-        },
-        {
-          "name": "BlackWire - Genesis 1 - PVE - (v101.9)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-11T06:26:56Z"
         }
       ]
     },

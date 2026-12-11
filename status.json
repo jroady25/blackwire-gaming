@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:36:58Z",
+  "generated_at": "2026-12-11T22:41:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -108,14 +108,13 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "_Phantom_ERROR",
-            "Lady91990"
+            "_Phantom_ERROR"
           ]
         },
         {
@@ -151,12 +150,15 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Umiam",
+            "Lady91990"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.9)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:47:00Z",
+  "generated_at": "2026-12-11T07:51:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -42,16 +42,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v101.9)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.9)",
@@ -195,9 +185,9 @@
           "nitrado_count": 4,
           "players": [
             "Ashley037138",
-            "Zaacattack990",
             "Remix12",
-            "*Oroku Saki*"
+            "*Oroku Saki*",
+            "Harru"
           ]
         },
         {
@@ -309,6 +299,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v101.9)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-11T07:51:58Z"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:52:04Z",
+  "generated_at": "2026-12-11T04:56:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -284,14 +284,6 @@
           "players": []
         },
         {
-          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-09T21:21:54Z"
-        },
-        {
           "name": "BlackWire - The Island - SOTF - PVP - (v98.23)",
           "online": false,
           "players_current": 0,
@@ -299,6 +291,14 @@
           "map": null,
           "offline_since": "2026-12-02T20:56:56Z",
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-09T21:21:54Z"
         }
       ]
     },
@@ -326,11 +326,9 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 12,
-          "players": [
-            "jana_mew"
-          ],
+          "players": [],
           "map": null
         }
       ]

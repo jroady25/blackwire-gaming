@@ -9,10 +9,6 @@
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)"
     },
     {
-      "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v98.28)"
-    },
-    {
       "service_id": "18111211",
       "name": "BlackWire - The Center - PVP - (v101.9)"
     },
@@ -46,7 +42,7 @@
     },
     {
       "service_id": "18357526",
-      "name": "BlackWire - Event Map - (v98.28)"
+      "name": "BlackWire - Event Map - (v101.9)"
     },
     {
       "service_id": "18610040",
@@ -69,10 +65,6 @@
       "name": "BlackWire - Extinction - PVP - (v101.9)"
     },
     {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v98.28)"
-    },
-    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v101.9)"
     },
@@ -85,20 +77,28 @@
       "name": "BlackWire - Mod Test Map - (v101.9)"
     },
     {
-      "service_id": "18357580",
-      "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
+      "service_id": "18111154",
+      "name": "BlackWire - Extinction - PVE - (v98.28)"
+    },
+    {
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v98.28)"
     },
     {
       "service_id": "18667313",
       "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)"
     },
     {
+      "service_id": "19426823",
+      "name": "BlackWire - Genesis 1 - PVE - (v98.28)"
+    },
+    {
       "service_id": "17681860",
       "name": "BlackWire - Ragnarok - PVE - (v98.28)"
     },
     {
-      "service_id": "18111097",
-      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
+      "service_id": "18111130",
+      "name": "BlackWire - Astraeos - PVE - (v98.28)"
     },
     {
       "service_id": "19072757",
@@ -109,31 +109,28 @@
       "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v98.28)"
     },
     {
+      "service_id": "18111097",
+      "name": "Blackwire - The Island - Primal Chaos - PVE - (v98.28)"
+    },
+    {
       "service_id": "18111202",
       "name": "BlackWire - Scorched Earth - PVP - (v98.28)"
     },
     {
-      "service_id": "19426823",
-      "name": "BlackWire - Genesis 1 - PVE - (v98.28)"
-    },
-    {
-      "service_id": "18111154",
-      "name": "BlackWire - Extinction - PVE - (v98.28)"
+      "service_id": "18357580",
+      "name": "BlackWire - The Island - SOTF - PVP - (v98.23)"
     }
   ],
   "dragonwilds": {
-    "offset": 9105246,
+    "offset": 9108040,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 9105246,
+    "log_size": 9108040,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Event Map - (v98.28)": "2026-12-11T04:32:13Z",
-    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z",
-    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v98.28)": "2026-12-11T04:32:13Z",
-    "ark:BlackWire - Ragnarok - PVE - (v98.28)": "2026-12-11T04:32:13Z",
-    "ark:Blackwire - The Island - Primal Chaos - PVE - (v98.28)": "2026-12-09T21:21:54Z"
+    "ark:Blackwire - The Island - Primal Chaos - PVE - (v98.28)": "2026-12-09T21:21:54Z",
+    "ark:BlackWire - The Island - SOTF - PVP - (v98.23)": "2026-12-02T20:56:56Z"
   }
 }

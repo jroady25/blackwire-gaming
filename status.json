@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:52:04Z",
+  "generated_at": "2026-12-12T18:57:10Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,26 +46,27 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "JeepinAK",
-            "vTOPDOGc",
-            "Hupsu_hemmo"
+            "Hupsu_hemmo",
+            "Harru"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.9)",
@@ -198,7 +199,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Zaacattack990"
           ]

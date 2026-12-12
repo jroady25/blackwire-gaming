@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:07:12Z",
+  "generated_at": "2026-12-12T02:12:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -52,7 +52,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 4,
           "players": [
             "Lexx",
             "SinisterSuave666",
@@ -252,14 +252,13 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Coffee Addict",
-            "do_gotcha"
+            "Coffee Addict"
           ]
         },
         {
@@ -295,12 +294,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "do_gotcha"
+          ]
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.9)",

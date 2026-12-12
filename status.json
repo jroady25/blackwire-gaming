@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:17:01Z",
+  "generated_at": "2026-12-12T10:22:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -24,7 +24,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)",
+          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.19)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -124,6 +124,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVP - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -136,12 +146,15 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "SkyLark_0",
+            "KnightMichel698"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)",
@@ -293,14 +306,6 @@
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.9)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "players": []
         }
       ]

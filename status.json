@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:56:55Z",
+  "generated_at": "2026-12-12T20:02:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -52,12 +52,12 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 4,
           "players": [
             "Hupsu_hemmo",
             "Lexx",
             "vikings10932",
-            "vTOPDOGc"
+            "own-loch4"
           ]
         },
         {
@@ -235,12 +235,14 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Abberation - PVE - (v101.19)",

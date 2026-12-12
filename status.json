@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:27:08Z",
+  "generated_at": "2026-12-12T23:32:16Z",
   "servers": {
     "ark": {
       "servers": [
@@ -164,11 +164,11 @@
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 26,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -199,12 +199,8 @@
           "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "legendx12x",
-            "Zaacattack990"
-          ]
+          "count_source": "nitrado",
+          "nitrado_count": 2
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.9)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:12:02Z",
+  "generated_at": "2026-12-12T17:17:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,25 +46,22 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Vip_person"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "neutrinopc",
             "vTOPDOGc"
           ]
         },
@@ -185,12 +182,14 @@
         {
           "name": "BlackWire - Event Map - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "StankGooose"
+          ]
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
@@ -239,12 +238,14 @@
         {
           "name": "BlackWire - Abberation - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Vip_person"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.19)",

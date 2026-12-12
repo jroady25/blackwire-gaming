@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:22:04Z",
+  "generated_at": "2026-12-12T04:27:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,13 +48,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Naykdtime"
+            "Naykdtime",
+            "KAKASHIxHATAKE97"
           ]
         },
         {
@@ -267,14 +268,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.9)",
@@ -323,11 +322,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
-          "players": [],
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-12T04:27:14Z"
         },
         {
           "name": "Palworld Limitless PVP",

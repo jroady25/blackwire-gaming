@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:36:56Z",
+  "generated_at": "2026-12-12T02:41:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -10,7 +10,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Aphrodite"
           ]
@@ -162,8 +162,8 @@
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Lady91990",
-            "Bogrungis"
+            "Bogrungis",
+            "Lady91990"
           ]
         },
         {
@@ -199,17 +199,16 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 5,
+          "players_current": 4,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 4,
           "players": [
             "zNatoSB",
             "uriko-89",
             "Zaacattack990",
-            "vikings10932",
-            "JeepinAK"
+            "vikings10932"
           ]
         },
         {
@@ -255,14 +254,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.9)",
@@ -277,12 +274,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "KAKASHIxHATAKE97"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.9)",

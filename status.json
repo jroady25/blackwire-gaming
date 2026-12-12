@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-12T05:12:02Z",
+  "generated_at": "2026-12-12T05:17:13Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Aphrodite"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Valguero - PVE - (v101.9)",
@@ -148,14 +146,13 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.9)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "Bogrungis",
-            "Lady91990",
             "Umiam"
           ]
         },
@@ -249,7 +246,7 @@
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "KAKASHIxHATAKE97"
           ]

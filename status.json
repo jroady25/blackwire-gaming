@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:02:08Z",
+  "generated_at": "2026-12-12T16:07:09Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,25 +50,26 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "own-loch4",
-            "Vip_person"
+            "own-loch4"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "neutrinopc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.9)",

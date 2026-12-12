@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:57:05Z",
+  "generated_at": "2026-12-12T18:02:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "DriftNalg"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.19)",
@@ -65,7 +63,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "vTOPDOGc",
             "Alpharaz"
@@ -188,19 +186,17 @@
         {
           "name": "BlackWire - Event Map - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "StankGooose"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
@@ -208,7 +204,8 @@
           "players": [
             "uriko-89",
             "Zaacattack990",
-            "MattyRoth83"
+            "MattyRoth83",
+            "Hupsu_hemmo"
           ]
         },
         {

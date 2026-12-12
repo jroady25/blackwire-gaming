@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:32:08Z",
+  "generated_at": "2026-12-12T19:37:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,7 +46,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -55,7 +55,8 @@
             "Hupsu_hemmo",
             "Lexx",
             "vikings10932",
-            "vTOPDOGc"
+            "vTOPDOGc",
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -65,7 +66,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "neutrinopc",
             "sidimaraki100"
@@ -189,22 +190,26 @@
         {
           "name": "BlackWire - Event Map - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "jana_mew"
+          ]
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "JeepinAK"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.9)",
@@ -273,20 +278,18 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Dat_Boi_Mike_70"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
@@ -301,12 +304,14 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "MattyRoth83"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.19)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:57:21Z",
+  "generated_at": "2026-12-12T23:02:21Z",
   "servers": {
     "ark": {
       "servers": [
@@ -198,13 +198,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "legendx12x"
+            "legendx12x",
+            "FB_Sapper_Actual"
           ]
         },
         {

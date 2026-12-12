@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:12:05Z",
+  "generated_at": "2026-12-12T16:17:09Z",
   "servers": {
     "ark": {
       "servers": [
@@ -28,14 +28,12 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "mateo9051"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v101.19)",
@@ -259,7 +257,7 @@
         {
           "name": "BlackWire - Extinction - PVP - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",

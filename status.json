@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:22:06Z",
+  "generated_at": "2026-12-12T22:27:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,15 +16,13 @@
         {
           "name": "BlackWire - Valguero - PVE - (v101.19)",
           "online": true,
-          "players_current": 3,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "DriftNalg",
-            "ThatMcHaggis",
-            "leosheldon22"
+            "DriftNalg"
           ]
         },
         {
@@ -64,12 +62,15 @@
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "ThatMcHaggis",
+            "leosheldon22"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.9)",
@@ -198,14 +199,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Zaacattack990",
-            "legendx12x"
+            "Zaacattack990"
           ]
         },
         {
@@ -251,12 +251,14 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "legendx12x"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.9)",

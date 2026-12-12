@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T22:27:06Z",
+  "generated_at": "2026-12-12T22:32:15Z",
   "servers": {
     "ark": {
       "servers": [
@@ -20,7 +20,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 1,
           "players": [
             "DriftNalg"
           ]
@@ -48,15 +48,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "vikings10932",
-            "Harru",
-            "Vip_person"
+            "Harru"
           ]
         },
         {
@@ -66,7 +65,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 2,
           "players": [
             "ThatMcHaggis",
             "leosheldon22"
@@ -203,7 +202,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Zaacattack990"
           ]
@@ -255,7 +254,7 @@
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "legendx12x"
           ]
@@ -347,11 +346,11 @@
         {
           "name": "Palworld Armageddon",
           "service_id": "20122510",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 12,
-          "players": [],
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-12T22:32:15Z"
         }
       ]
     },

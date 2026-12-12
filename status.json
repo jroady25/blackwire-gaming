@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:22:07Z",
+  "generated_at": "2026-12-12T11:27:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -161,6 +161,16 @@
           ]
         },
         {
+          "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 26,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
           "name": "BlackWire - Genesis 1 - PVP - (v101.9)",
           "online": true,
           "players_current": 0,
@@ -301,14 +311,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 26,
-          "map": null,
-          "names_hidden": true
         }
       ]
     },

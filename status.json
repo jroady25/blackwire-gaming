@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:52:01Z",
+  "generated_at": "2026-12-12T17:57:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -61,13 +61,14 @@
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "vTOPDOGc"
+            "vTOPDOGc",
+            "Alpharaz"
           ]
         },
         {
@@ -93,11 +94,11 @@
         {
           "name": "BlackWire - The Island - PVP - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {

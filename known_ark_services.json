@@ -77,12 +77,20 @@
       "name": "BlackWire - Dragontopia - PVE - (v101.9)"
     },
     {
+      "service_id": "18610040",
+      "name": "BlackWire - Astraeos - PVP - (v101.9)"
+    },
+    {
       "service_id": "18859910",
       "name": "BlackWire - Valguero - PVP - (v101.9)"
     },
     {
       "service_id": "18860204",
       "name": "BlackWire - Scorched Earth - PVE - (v101.9)"
+    },
+    {
+      "service_id": "18863102",
+      "name": "BlackWire - Abberation - PVE - (v101.9)"
     },
     {
       "service_id": "19072757",
@@ -111,22 +119,14 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v101.9)"
-    },
-    {
-      "service_id": "18610040",
-      "name": "BlackWire - Astraeos - PVP - (v101.9)"
-    },
-    {
-      "service_id": "18863102",
-      "name": "BlackWire - Abberation - PVE - (v101.9)"
     }
   ],
   "dragonwilds": {
-    "offset": 10113841,
+    "offset": 10117480,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 10113841,
+    "log_size": 10117480,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

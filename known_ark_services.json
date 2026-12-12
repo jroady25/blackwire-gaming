@@ -61,10 +61,6 @@
       "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)"
     },
     {
-      "service_id": "19380386",
-      "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)"
-    },
-    {
       "service_id": "19826461",
       "name": "BlackWire - Genesis 1 - PVP - (v101.9)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v101.9)"
+    },
+    {
+      "service_id": "19380386",
+      "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.19)"
     }
   ],
   "dragonwilds": {
-    "offset": 10342855,
+    "offset": 10346399,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 10342855,
+    "log_size": 10346399,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

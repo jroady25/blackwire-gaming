@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:12:01Z",
+  "generated_at": "2026-12-12T02:17:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,7 +48,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -56,7 +56,6 @@
           "players": [
             "Lexx",
             "SinisterSuave666",
-            "vikings10932",
             "YOURxDREAMxGIRL"
           ]
         },
@@ -155,13 +154,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Lady91990"
+            "Lady91990",
+            "Bogrungis"
           ]
         },
         {
@@ -294,14 +294,12 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "do_gotcha"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.9)",

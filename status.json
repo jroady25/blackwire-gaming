@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:42:06Z",
+  "generated_at": "2026-12-12T01:47:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": []
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.9)",
@@ -46,15 +48,17 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.9)",
           "online": true,
-          "players_current": 3,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 5,
           "players": [
             "Lexx",
             "SinisterSuave666",
-            "do_gotcha"
+            "do_gotcha",
+            "vikings10932",
+            "YOURxDREAMxGIRL"
           ]
         },
         {
@@ -194,16 +198,17 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "zNatoSB",
             "uriko-89",
             "JeepinAK",
-            "Zaacattack990"
+            "Zaacattack990",
+            "MattyRoth83"
           ]
         },
         {

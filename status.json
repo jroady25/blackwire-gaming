@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:07:02Z",
+  "generated_at": "2026-12-12T21:12:09Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,25 +49,27 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "vikings10932",
-            "Hupsu_hemmo"
+            "vikings10932"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.19)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "sidimaraki100",
+            "neutrinopc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.9)",
@@ -124,7 +126,7 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
@@ -154,14 +156,13 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Bogrungis",
-            "love4gutz"
+            "Bogrungis"
           ]
         },
         {
@@ -199,13 +200,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "JeepinAK"
+            "JeepinAK",
+            "Zaacattack990"
           ]
         },
         {
@@ -271,15 +273,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "neutrinopc",
-            "sidimaraki100"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.19)",

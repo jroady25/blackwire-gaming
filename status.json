@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:02:05Z",
+  "generated_at": "2026-12-12T04:07:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -58,7 +58,7 @@
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "KAKASHIxHATAKE97"
+            "Naykdtime"
           ]
         },
         {
@@ -197,14 +197,15 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.9)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "EXDaydreamer",
-            "assclapitus22"
+            "assclapitus22",
+            "legendx12x"
           ]
         },
         {
@@ -250,14 +251,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.9)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "legendx12x"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.9)",
@@ -272,12 +271,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.9)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "KAKASHIxHATAKE97"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.9)",

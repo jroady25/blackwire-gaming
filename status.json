@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:12:10Z",
+  "generated_at": "2026-12-13T01:17:11Z",
   "servers": {
     "ark": {
       "servers": [
@@ -12,18 +12,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v101.19)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "ThatMcHaggis"
-          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.19)",
@@ -48,17 +36,18 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 5,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 5,
+          "nitrado_count": 6,
           "players": [
             "vikings10932",
             "Lexx",
             "josh70333",
             "ReaperWolf18851",
-            "mystic_gengar1"
+            "mystic_gengar1",
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -320,6 +309,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-13T01:17:11Z"
         }
       ]
     },

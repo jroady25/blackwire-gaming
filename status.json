@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:12:01Z",
+  "generated_at": "2026-12-13T17:16:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -130,12 +130,15 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.26)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "MattyRoth83",
+            "Harru"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.22)",
@@ -192,13 +195,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Aphrodite"
+            "Aphrodite",
+            "legendx12x"
           ]
         },
         {
@@ -296,14 +300,12 @@
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "MattyRoth83"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.26)",

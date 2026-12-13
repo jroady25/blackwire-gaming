@@ -1,6 +1,10 @@
 {
   "ark_servers": [
     {
+      "service_id": "17681860",
+      "name": "BlackWire - Ragnarok - PVE - (v101.22)"
+    },
+    {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v101.19)"
     },
@@ -37,16 +41,8 @@
       "name": "BlackWire - Aberration - PVP - (v101.22)"
     },
     {
-      "service_id": "18497059",
-      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)"
-    },
-    {
       "service_id": "18638510",
       "name": "BlackWire - Ragnarok - PVP - (v101.22)"
-    },
-    {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)"
     },
     {
       "service_id": "18863471",
@@ -101,35 +97,41 @@
       "name": "BlackWire - The Island - PVE - (v101.19)"
     },
     {
-      "service_id": "19377800",
-      "name": "BlackWire - The Center - PVE - (v101.19)"
-    },
-    {
       "service_id": "19426823",
       "name": "BlackWire - Genesis 1 - PVE - (v101.19)"
+    },
+    {
+      "service_id": "19466842",
+      "name": "BlackWire - Bjarnheim - PVE - (v101.22)"
     },
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v101.19)"
     },
     {
-      "service_id": "19466842",
-      "name": "BlackWire - Bjarnheim - PVE - (v101.19)"
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)"
     },
     {
-      "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v101.19)"
+      "service_id": "18497059",
+      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)"
+    },
+    {
+      "service_id": "19377800",
+      "name": "BlackWire - The Center - PVE - (v101.19)"
     }
   ],
   "dragonwilds": {
-    "offset": 10860771,
+    "offset": 10864410,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 10860771,
+    "log_size": 10864410,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
+    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)": "2026-12-13T00:12:12Z",
+    "ark:Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)": "2026-12-13T00:12:12Z",
     "ark:BlackWire - The Center - PVE - (v101.19)": "2026-12-13T00:02:15Z",
     "palworld:20122510": "2026-12-12T22:32:15Z"
   }

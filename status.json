@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:36:57Z",
+  "generated_at": "2026-12-13T16:42:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -287,25 +287,24 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Harru",
-            "MattyRoth83"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.26)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Bjarnheim_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "MattyRoth83"
+          ]
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.26)",

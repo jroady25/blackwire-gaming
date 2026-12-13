@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:17:00Z",
+  "generated_at": "2026-12-13T06:21:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,7 +46,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -54,8 +54,7 @@
           "players": [
             "Harru",
             "Dat_Boi_Mike_70",
-            "vikings10932",
-            "legendx12x"
+            "vikings10932"
           ]
         },
         {
@@ -251,12 +250,14 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.22)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "legendx12x"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.22)",

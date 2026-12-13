@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T06:57:00Z",
+  "generated_at": "2026-12-13T07:02:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,9 +19,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.19)",
@@ -46,16 +45,17 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "Harru",
             "Dat_Boi_Mike_70",
-            "vikings10932",
-            "Luckyybear14"
+            "Luckyybear14",
+            "KAKASHIxHATAKE97",
+            "vikings10932"
           ]
         },
         {
@@ -252,14 +252,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.22)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.22)",

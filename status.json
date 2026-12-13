@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:12:12Z",
+  "generated_at": "2026-12-13T00:17:23Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,25 +49,28 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "vikings10932",
-            "mystic_gengar1"
+            "mystic_gengar1",
+            "KAKASHIxHATAKE97"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.22)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.22)",
@@ -110,6 +113,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "offline_since": "2026-12-13T00:12:12Z"
+        },
+        {
           "name": "BlackWire - Ragnarok - PVP - (v101.22)",
           "online": true,
           "players_current": 0,
@@ -118,6 +131,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "offline_since": "2026-12-13T00:12:12Z"
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.22)",
@@ -207,16 +230,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Scorched Earth - PVE - (v101.19)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "ScorchedEarth_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Abberation - PVE - (v101.19)",
           "online": true,
           "players_current": 0,
@@ -249,14 +262,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
@@ -289,28 +300,20 @@
           "players": []
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)",
+          "name": "BlackWire - Scorched Earth - PVE - (v101.19)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-13T00:12:12Z"
-        },
-        {
-          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-13T00:12:12Z"
+          "offline_since": "2026-12-13T00:17:23Z"
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.19)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-13T00:02:15Z"
+          "players": []
         }
       ]
     },

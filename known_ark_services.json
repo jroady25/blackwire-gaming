@@ -41,8 +41,16 @@
       "name": "BlackWire - Aberration - PVP - (v101.22)"
     },
     {
+      "service_id": "18497059",
+      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)"
+    },
+    {
       "service_id": "18638510",
       "name": "BlackWire - Ragnarok - PVP - (v101.22)"
+    },
+    {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)"
     },
     {
       "service_id": "18863471",
@@ -77,10 +85,6 @@
       "name": "BlackWire - Valguero - PVP - (v101.22)"
     },
     {
-      "service_id": "18860204",
-      "name": "BlackWire - Scorched Earth - PVE - (v101.19)"
-    },
-    {
       "service_id": "18863102",
       "name": "BlackWire - Abberation - PVE - (v101.19)"
     },
@@ -109,12 +113,8 @@
       "name": "BlackWire - Mod Test Map - (v101.19)"
     },
     {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)"
-    },
-    {
-      "service_id": "18497059",
-      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)"
+      "service_id": "18860204",
+      "name": "BlackWire - Scorched Earth - PVE - (v101.19)"
     },
     {
       "service_id": "19377800",
@@ -122,17 +122,17 @@
     }
   ],
   "dragonwilds": {
-    "offset": 10864410,
+    "offset": 10867953,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 10864410,
+    "log_size": 10867953,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)": "2026-12-13T00:12:12Z",
     "ark:Blackwire - Ragnarok - Primal Chaos - PVE - (v101.19)": "2026-12-13T00:12:12Z",
-    "ark:BlackWire - The Center - PVE - (v101.19)": "2026-12-13T00:02:15Z",
+    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)": "2026-12-13T00:12:12Z",
+    "ark:BlackWire - Scorched Earth - PVE - (v101.19)": "2026-12-13T00:17:23Z",
     "palworld:20122510": "2026-12-12T22:32:15Z"
   }
 }

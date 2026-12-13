@@ -6,7 +6,7 @@
     },
     {
       "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v101.22)"
+      "name": "BlackWire - Valguero - PVE - (v101.26)"
     },
     {
       "service_id": "18012721",
@@ -58,7 +58,7 @@
     },
     {
       "service_id": "18921197",
-      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)"
+      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.26)"
     },
     {
       "service_id": "19380386",
@@ -70,7 +70,7 @@
     },
     {
       "service_id": "18357526",
-      "name": "BlackWire - Event Map - (v101.19)"
+      "name": "BlackWire - Event Map - (v101.26)"
     },
     {
       "service_id": "18357580",
@@ -90,7 +90,7 @@
     },
     {
       "service_id": "18863102",
-      "name": "BlackWire - Abberation - PVE - (v101.22)"
+      "name": "BlackWire - Abberation - PVE - (v101.26)"
     },
     {
       "service_id": "19072757",
@@ -102,15 +102,15 @@
     },
     {
       "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v101.22)"
+      "name": "BlackWire - The Island - PVE - (v101.26)"
     },
     {
       "service_id": "19377800",
-      "name": "BlackWire - The Center - PVE - (v101.22)"
+      "name": "BlackWire - The Center - PVE - (v101.26)"
     },
     {
       "service_id": "19426823",
-      "name": "BlackWire - Genesis 1 - PVE - (v101.22)"
+      "name": "BlackWire - Genesis 1 - PVE - (v101.26)"
     },
     {
       "service_id": "19466842",
@@ -122,14 +122,12 @@
     }
   ],
   "dragonwilds": {
-    "offset": 11269032,
+    "offset": 11272020,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 11269032,
+    "log_size": 11272020,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)": "2026-12-13T10:12:05Z"
-  }
+  "offline_since": {}
 }

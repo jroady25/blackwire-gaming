@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:02:15Z",
+  "generated_at": "2026-12-13T01:07:12Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,16 +49,17 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 4,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 5,
           "players": [
             "vikings10932",
             "Lexx",
             "josh70333",
-            "ReaperWolf18851"
+            "ReaperWolf18851",
+            "mystic_gengar1"
           ]
         },
         {
@@ -156,14 +157,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Bogrungis"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.22)",
@@ -294,6 +293,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Genesis 1 - PVE - (v101.22)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Bjarnheim - PVE - (v101.22)",
           "online": true,
           "players_current": 0,
@@ -312,14 +321,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-13T00:52:11Z"
         }
       ]
     },
@@ -346,10 +347,11 @@
         {
           "name": "Palworld Armageddon",
           "service_id": "20122510",
-          "online": true,
-          "players_current": null,
+          "online": false,
+          "players_current": 0,
           "players_max": 12,
-          "map": null
+          "map": null,
+          "offline_since": "2026-12-13T01:07:12Z"
         }
       ]
     },

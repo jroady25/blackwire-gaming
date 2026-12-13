@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:56:51Z",
+  "generated_at": "2026-12-13T19:01:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -26,14 +26,13 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "wolfyscap",
-            "mateo9051"
+            "wolfyscap"
           ]
         },
         {
@@ -62,14 +61,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.22)",
@@ -114,14 +111,13 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "_Phantom_ERROR",
-            "IhyJin"
+            "_Phantom_ERROR"
           ]
         },
         {
@@ -236,7 +232,7 @@
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {

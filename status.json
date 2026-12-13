@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:02:15Z",
+  "generated_at": "2026-12-13T00:07:09Z",
   "servers": {
     "ark": {
       "servers": [
@@ -39,14 +39,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.19)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "vikings10932",
-            "KAKASHIxHATAKE97"
+            "KAKASHIxHATAKE97",
+            "mystic_gengar1"
           ]
         },
         {
@@ -186,13 +187,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.19)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "legendx12x"
+            "legendx12x",
+            "Zaacattack990"
           ]
         },
         {
@@ -266,6 +268,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - The Center - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheCenter_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "offline_since": "2026-12-13T00:02:15Z"
+        },
+        {
           "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
           "online": true,
           "players_current": 0,
@@ -274,16 +286,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Bjarnheim - PVE - (v101.19)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Bjarnheim_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-12T23:57:13Z"
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.19)",
@@ -296,7 +298,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v101.19)",
+          "name": "BlackWire - Bjarnheim - PVE - (v101.19)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -304,12 +306,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v101.19)",
-          "online": false,
+          "name": "BlackWire - Ragnarok - PVE - (v101.19)",
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-13T00:02:15Z"
+          "players": []
         }
       ]
     },

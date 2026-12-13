@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-13T05:41:57Z",
+  "generated_at": "2026-12-13T05:46:56Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v101.22)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "utu_doughboy420"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v101.22)",
@@ -113,14 +115,15 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.22)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "IhyJin",
-            "Lil_egghead"
+            "Lil_egghead",
+            "tule-Daniel"
           ]
         },
         {

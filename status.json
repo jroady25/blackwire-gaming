@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:47:01Z",
+  "generated_at": "2026-12-13T03:51:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -244,14 +244,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.22)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "KAKASHIxHATAKE97"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.22)",

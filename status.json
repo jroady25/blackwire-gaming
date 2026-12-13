@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T16:21:56Z",
+  "generated_at": "2026-12-13T16:26:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,16 +49,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 4,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 2,
           "players": [
             "Vip_person",
-            "own-loch4",
-            "Harru",
-            "MattyRoth83"
+            "own-loch4"
           ]
         },
         {
@@ -220,7 +218,7 @@
         {
           "name": "BlackWire - Valguero - PVP - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
@@ -230,12 +228,14 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v101.26)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 2,
+          "players": [
+            "Harru"
+          ]
         },
         {
           "name": "BlackWire - Abberation - PVE - (v101.26)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:26:52Z",
+  "generated_at": "2026-12-13T18:31:50Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,16 +46,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "own-loch4",
             "Hupsu_hemmo",
-            "Lexx",
-            "neutrinopc"
+            "Lexx"
           ]
         },
         {
@@ -65,7 +64,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "vTOPDOGc"
           ]
@@ -113,13 +112,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "_Phantom_ERROR"
+            "_Phantom_ERROR",
+            "IhyJin"
           ]
         },
         {
@@ -199,7 +199,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Aphrodite",
             "legendx12x",

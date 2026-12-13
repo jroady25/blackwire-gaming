@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:56:55Z",
+  "generated_at": "2026-12-13T16:01:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "ThatMcHaggis"
+            "ThatMcHaggis",
+            "Harru"
           ]
         },
         {
@@ -48,16 +49,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "Vip_person",
             "own-loch4",
-            "Hupsu_hemmo",
-            "Harru"
+            "Hupsu_hemmo"
           ]
         },
         {

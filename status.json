@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:57:15Z",
+  "generated_at": "2026-12-13T01:02:15Z",
   "servers": {
     "ark": {
       "servers": [
@@ -204,7 +204,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "JeepinAK",
             "Aphrodite",
@@ -294,16 +294,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Genesis_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-13T00:52:11Z"
-        },
-        {
           "name": "BlackWire - Bjarnheim - PVE - (v101.22)",
           "online": true,
           "players_current": 0,
@@ -322,6 +312,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Genesis 1 - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-13T00:52:11Z"
         }
       ]
     },
@@ -348,11 +346,10 @@
         {
           "name": "Palworld Armageddon",
           "service_id": "20122510",
-          "online": false,
-          "players_current": 0,
+          "online": true,
+          "players_current": null,
           "players_max": 12,
-          "map": null,
-          "offline_since": "2026-12-13T00:42:20Z"
+          "map": null
         }
       ]
     },

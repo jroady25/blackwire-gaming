@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:27:07Z",
+  "generated_at": "2026-12-13T00:32:12Z",
   "servers": {
     "ark": {
       "servers": [
@@ -53,7 +53,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "vikings10932",
             "KAKASHIxHATAKE97",
@@ -131,6 +131,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.22)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.22)",
@@ -231,26 +241,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Abberation - PVE - (v101.19)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Aberration_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Lost Colony - PVE - (v101.19)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "LostColony_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Extinction - PVP - (v101.22)",
           "online": true,
           "players_current": 0,
@@ -287,7 +277,7 @@
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -311,12 +301,20 @@
           "players": []
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.19)",
-          "online": true,
+          "name": "BlackWire - Lost Colony - PVE - (v101.19)",
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "players": []
+          "offline_since": "2026-12-13T00:32:12Z"
+        },
+        {
+          "name": "BlackWire - Abberation - PVE - (v101.19)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-13T00:32:12Z"
         }
       ]
     },

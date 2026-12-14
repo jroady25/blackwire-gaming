@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:01:51Z",
+  "generated_at": "2026-12-14T08:06:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -126,14 +126,12 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "santos_g3"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.22)",
@@ -190,14 +188,15 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
-            "Dat_Boi_Mike_70"
+            "Dat_Boi_Mike_70",
+            "poth79"
           ]
         },
         {

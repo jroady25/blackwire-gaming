@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:57:01Z",
+  "generated_at": "2026-12-14T06:01:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "neutrinopc"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.26)",
@@ -188,13 +186,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "Zaacattack990",
             "legendx12x",
             "Harru"
           ]
@@ -335,11 +332,9 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 12,
-          "players": [
-            "Dame Duchess"
-          ],
+          "players": [],
           "map": null
         }
       ]

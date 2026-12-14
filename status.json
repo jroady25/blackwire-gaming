@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:26:57Z",
+  "generated_at": "2026-12-14T02:31:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Lexx",
-            "JeepinAK"
+            "Lexx"
           ]
         },
         {
@@ -283,12 +282,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.26)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "JeepinAK"
+          ]
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.26)",

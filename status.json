@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:16:50Z",
+  "generated_at": "2026-12-14T10:21:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -24,7 +24,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.26)",
+          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v101.27)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -144,7 +144,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.26)",
+          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -164,7 +164,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Genesis 1 - PVP - (v101.22)",
+          "name": "BlackWire - Genesis 1 - PVP - (v101.27)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -184,14 +184,16 @@
           "players": []
         },
         {
-          "name": "BlackWire - Dragontopia - PVE - (v101.26)",
+          "name": "BlackWire - Dragontopia - PVE - (v101.27)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": []
+          "nitrado_count": 0,
+          "players": [
+            "Harru"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.27)",
@@ -264,7 +266,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v101.26)",
+          "name": "BlackWire - The Center - PVE - (v101.27)",
           "online": true,
           "players_current": 0,
           "players_max": 20,

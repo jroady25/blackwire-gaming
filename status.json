@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:31:58Z",
+  "generated_at": "2026-12-14T21:37:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -10,7 +10,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Th3originBoS5"
           ]
@@ -273,7 +273,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -324,9 +324,12 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 16,
-          "players": [],
+          "players": [
+            "Optimus Prime",
+            "SSGVEGETA5568"
+          ],
           "map": null
         },
         {

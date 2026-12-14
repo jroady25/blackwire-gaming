@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:27:10Z",
+  "generated_at": "2026-12-14T12:31:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -298,14 +298,14 @@
           "players": []
         },
         {
-          "name": "BlackWire - Mod Test Map - (v101.26)",
-          "online": false,
+          "name": "BlackWire - Mod Test Map - (v101.27)",
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-14T12:27:10Z"
+          "players": []
         }
       ]
     },

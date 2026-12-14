@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:36:59Z",
+  "generated_at": "2026-12-14T05:42:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -189,13 +189,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Zaacattack990",
+            "legendx12x",
             "Harru"
           ]
         },
@@ -335,11 +336,8 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 1,
+          "players_current": null,
           "players_max": 12,
-          "players": [
-            "Dame Duchess"
-          ],
           "map": null
         }
       ]

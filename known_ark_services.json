@@ -6,7 +6,7 @@
     },
     {
       "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v101.26)"
+      "name": "BlackWire - Valguero - PVE - (v101.27)"
     },
     {
       "service_id": "18012721",
@@ -18,7 +18,7 @@
     },
     {
       "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v101.26)"
+      "name": "BlackWire - Astraeos - PVE - (v101.27)"
     },
     {
       "service_id": "18111154",
@@ -38,7 +38,7 @@
     },
     {
       "service_id": "18293911",
-      "name": "BlackWire - Aberration - PVP - (v101.22)"
+      "name": "BlackWire - Aberration - PVP - (v101.27)"
     },
     {
       "service_id": "18497059",
@@ -70,7 +70,7 @@
     },
     {
       "service_id": "18357526",
-      "name": "BlackWire - Event Map - (v101.26)"
+      "name": "BlackWire - Event Map - (v101.27)"
     },
     {
       "service_id": "18357580",
@@ -78,11 +78,11 @@
     },
     {
       "service_id": "18610040",
-      "name": "BlackWire - Astraeos - PVP - (v101.22)"
+      "name": "BlackWire - Astraeos - PVP - (v101.27)"
     },
     {
       "service_id": "18859910",
-      "name": "BlackWire - Valguero - PVP - (v101.26)"
+      "name": "BlackWire - Valguero - PVP - (v101.27)"
     },
     {
       "service_id": "18860204",
@@ -90,7 +90,7 @@
     },
     {
       "service_id": "18863102",
-      "name": "BlackWire - Abberation - PVE - (v101.26)"
+      "name": "BlackWire - Abberation - PVE - (v101.27)"
     },
     {
       "service_id": "19072757",
@@ -102,7 +102,7 @@
     },
     {
       "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v101.26)"
+      "name": "BlackWire - The Island - PVE - (v101.27)"
     },
     {
       "service_id": "19377800",
@@ -110,7 +110,7 @@
     },
     {
       "service_id": "19426823",
-      "name": "BlackWire - Genesis 1 - PVE - (v101.26)"
+      "name": "BlackWire - Genesis 1 - PVE - (v101.27)"
     },
     {
       "service_id": "19466842",
@@ -122,15 +122,12 @@
     }
   ],
   "dragonwilds": {
-    "offset": 12237884,
+    "offset": 12241328,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 12237884,
+    "log_size": 12241328,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v101.26)": "2026-12-14T10:12:11Z",
-    "ark:BlackWire - Genesis 1 - PVP - (v101.22)": "2026-12-14T10:12:11Z"
-  }
+  "offline_since": {}
 }

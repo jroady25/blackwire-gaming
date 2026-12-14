@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T03:56:55Z",
+  "generated_at": "2026-12-14T04:01:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,7 +50,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Lexx"
           ]
@@ -188,15 +188,16 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
             "Harru",
-            "Zaacattack990",
-            "legendx12x"
+            "legendx12x",
+            "JeepinAK",
+            "Zaacattack990"
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:21:55Z",
+  "generated_at": "2026-12-14T22:26:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -56,14 +56,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.27)",
@@ -195,7 +193,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Harru",
             "Zaacattack990"

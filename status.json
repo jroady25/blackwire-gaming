@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:46:59Z",
+  "generated_at": "2026-12-14T17:52:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,7 +50,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "neutrinopc"
           ]
@@ -268,7 +268,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {

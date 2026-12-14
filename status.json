@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:57:02Z",
+  "generated_at": "2026-12-14T09:02:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -189,14 +189,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Zaacattack990",
-            "Dat_Boi_Mike_70"
+            "Zaacattack990"
           ]
         },
         {
@@ -262,14 +261,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v101.26)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "joeygaming63"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.26)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:06:52Z",
+  "generated_at": "2026-12-14T23:12:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -150,14 +150,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Umiam"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.27)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:52:08Z",
+  "generated_at": "2026-12-14T05:57:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -335,9 +335,11 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 12,
-          "players": [],
+          "players": [
+            "Dame Duchess"
+          ],
           "map": null
         }
       ]

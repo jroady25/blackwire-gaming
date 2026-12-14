@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:16:50Z",
+  "generated_at": "2026-12-14T01:21:52Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,13 +46,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.26)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "Dat_Boi_Mike_70",
             "Lexx",
             "SpoggDarr"
           ]
@@ -190,14 +189,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.26)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "legendx12x",
-            "JeepinAK"
+            "legendx12x"
           ]
         },
         {
@@ -275,12 +273,14 @@
         {
           "name": "BlackWire - The Center - PVE - (v101.26)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Dat_Boi_Mike_70"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v101.26)",

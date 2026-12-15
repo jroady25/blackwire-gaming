@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:07:02Z",
+  "generated_at": "2026-12-15T00:12:12Z",
   "servers": {
     "ark": {
       "servers": [
@@ -46,14 +46,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "NOA"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.27)",
@@ -108,14 +106,12 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "SnikyTuga"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v101.27)",
@@ -189,13 +185,12 @@
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.27)",
-          "online": false,
+          "online": true,
           "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "nitrado",
-          "nitrado_count": 1,
-          "offline_since": "2026-12-15T00:07:02Z"
+          "nitrado_count": 1
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.27)",
@@ -333,9 +328,11 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 12,
-          "players": [],
+          "players": [
+            "jana_mew"
+          ],
           "map": null
         }
       ]

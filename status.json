@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:01:49Z",
+  "generated_at": "2026-12-15T10:06:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,9 +9,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Valguero - PVE - (v101.27)",
@@ -35,24 +34,23 @@
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v101.27)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-15T10:01:49Z",
           "names_hidden": true
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v101.27)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-15T10:06:57Z"
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.27)",
@@ -60,9 +58,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.27)",
@@ -130,9 +127,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.27)",
@@ -180,9 +176,8 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.27)",
@@ -236,13 +231,12 @@
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v101.27)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-15T10:01:49Z"
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Extinction - PVP - (v101.27)",
@@ -256,13 +250,13 @@
         },
         {
           "name": "BlackWire - The Island - PVE - (v101.27)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-15T10:06:57Z"
         },
         {
           "name": "BlackWire - The Center - PVE - (v101.27)",
@@ -280,19 +274,18 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v101.27)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Bjarnheim_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-15T10:01:49Z"
+          "players": []
         },
         {
           "name": "BlackWire - Mod Test Map - (v101.27)",

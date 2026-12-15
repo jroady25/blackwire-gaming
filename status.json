@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-15T23:36:59Z",
+  "generated_at": "2026-12-15T23:41:58Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v101.27)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "pandafrost13",
-            "Arigatu1"
+            "Arigatu1",
+            "Harru"
           ]
         },
         {
@@ -49,14 +50,12 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "Harru"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v101.27)",
@@ -151,13 +150,12 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Umiam",
             "Bogrungis"
           ]
         },
@@ -194,13 +192,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Bulbigar2"
+            "Bulbigar2",
+            "Aphrodite"
           ]
         },
         {

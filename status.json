@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:56:58Z",
+  "generated_at": "2026-12-15T05:02:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -150,7 +150,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Umiam"
           ]
@@ -178,14 +178,12 @@
         {
           "name": "BlackWire - Event Map - (v101.27)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "jana_mew"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v101.27)",
@@ -199,7 +197,7 @@
             "legendx12x",
             "JeepinAK",
             "Dat_Boi_Mike_70",
-            "BeckerFam2016"
+            "Zaacattack990"
           ]
         },
         {
@@ -374,9 +372,10 @@
           "service_id": "19957897",
           "name": "Runescape: Dragonwilds",
           "online": true,
-          "players_current": null,
+          "players_current": 0,
           "players_max": 6,
-          "map": null
+          "map": null,
+          "players": []
         }
       ]
     }

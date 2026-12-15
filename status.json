@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:31:52Z",
+  "generated_at": "2026-12-15T19:36:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -112,7 +112,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "_Phantom_ERROR",
             "Heavenly Demon P..."
@@ -131,12 +131,14 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Krabbe"
+          ]
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v101.27)",

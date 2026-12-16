@@ -65,6 +65,10 @@
       "name": "BlackWire - The Fractured Seas - Rp - PVP - (v102.6)"
     },
     {
+      "service_id": "19826461",
+      "name": "BlackWire - Genesis 1 - PVP - (v102.6)"
+    },
+    {
       "service_id": "18357526",
       "name": "BlackWire - Event Map - (v102.5)"
     },
@@ -115,21 +119,15 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v102.5)"
-    },
-    {
-      "service_id": "19826461",
-      "name": "BlackWire - Genesis 1 - PVP - (v102.6)"
     }
   ],
   "dragonwilds": {
-    "offset": 14649463,
+    "offset": 14652812,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14649463,
+    "log_size": 14652812,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:BlackWire - Genesis 1 - PVP - (v102.6)": "2026-12-16T21:52:01Z"
-  }
+  "offline_since": {}
 }

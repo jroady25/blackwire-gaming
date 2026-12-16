@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:27:34Z",
+  "generated_at": "2026-12-16T08:32:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -32,16 +32,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v102.5)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-16T08:22:31Z"
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.27)",
@@ -226,16 +216,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - The Island - PVE - (v102.5)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheIsland_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "offline_since": "2026-12-16T08:22:31Z"
-        },
-        {
           "name": "BlackWire - The Center - PVE - (v102.5)",
           "online": true,
           "players_current": 0,
@@ -276,7 +256,15 @@
           "players": []
         },
         {
-          "name": "BlackWire - Extinction - PVE - (v102.5)",
+          "name": "BlackWire - Astraeos - PVE - (v102.5)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-16T08:22:31Z"
+        },
+        {
+          "name": "BlackWire - The Island - PVE - (v102.5)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -298,6 +286,14 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-16T08:22:31Z"
+        },
+        {
+          "name": "BlackWire - Extinction - PVE - (v102.5)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-16T08:22:31Z"
         }
       ]
     },
@@ -306,11 +302,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-16T08:17:11Z"
+          "players": [],
+          "map": null
         },
         {
           "name": "Palworld Limitless PVP",
@@ -325,11 +321,11 @@
         {
           "name": "Palworld Armageddon",
           "service_id": "20122510",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 12,
-          "map": null,
-          "offline_since": "2026-12-16T07:47:28Z"
+          "players": [],
+          "map": null
         }
       ]
     },

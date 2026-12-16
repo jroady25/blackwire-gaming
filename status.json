@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:56:59Z",
+  "generated_at": "2026-12-16T01:02:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -94,16 +94,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
-          "online": false,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Ragnarok_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 1,
-          "offline_since": "2026-12-16T00:47:04Z"
-        },
-        {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.27)",
           "online": true,
           "players_current": 0,
@@ -184,7 +174,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Scorched Earth - PVE - (v101.27)",
+          "name": "BlackWire - Lost Colony - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -192,7 +182,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.27)",
+          "name": "BlackWire - Bjarnheim - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -200,7 +190,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
+          "name": "BlackWire - Abberation - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -208,10 +198,18 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - Dragontopia - PVE - (v101.27)",
+          "name": "BlackWire - The Island - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
-          "players_max": 26,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-16T00:47:04Z"
+        },
+        {
+          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
           "map": null,
           "offline_since": "2026-12-16T00:47:04Z"
         },
@@ -232,7 +230,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - Bjarnheim - PVE - (v101.27)",
+          "name": "BlackWire - Genesis 1 - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -240,7 +238,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - Lost Colony - PVE - (v101.27)",
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -256,7 +254,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - The Island - PVE - (v101.27)",
+          "name": "BlackWire - Scorched Earth - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -264,7 +262,7 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - Abberation - PVE - (v101.27)",
+          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -272,10 +270,10 @@
           "offline_since": "2026-12-16T00:47:04Z"
         },
         {
-          "name": "BlackWire - Genesis 1 - PVE - (v101.27)",
+          "name": "BlackWire - Dragontopia - PVE - (v101.27)",
           "online": false,
           "players_current": 0,
-          "players_max": 20,
+          "players_max": 26,
           "map": null,
           "offline_since": "2026-12-16T00:47:04Z"
         }
@@ -287,9 +285,11 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 16,
-          "players": [],
+          "players": [
+            "SSGVEGETA5568"
+          ],
           "map": null
         },
         {

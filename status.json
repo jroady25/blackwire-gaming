@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:42:17Z",
+  "generated_at": "2026-12-16T08:47:21Z",
   "servers": {
     "ark": {
       "servers": [
@@ -256,12 +256,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v102.5)",
+          "name": "BlackWire - The Island - PVE - (v102.5)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-16T08:17:11Z"
+          "offline_since": "2026-12-16T08:22:31Z"
         },
         {
           "name": "BlackWire - Extinction - PVE - (v102.5)",
@@ -272,14 +272,6 @@
           "offline_since": "2026-12-16T08:22:31Z"
         },
         {
-          "name": "BlackWire - Event Map - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
           "name": "BlackWire - Astraeos - PVE - (v102.5)",
           "online": false,
           "players_current": 0,
@@ -288,12 +280,20 @@
           "offline_since": "2026-12-16T08:22:31Z"
         },
         {
-          "name": "BlackWire - The Island - PVE - (v102.5)",
-          "online": false,
+          "name": "BlackWire - Ragnarok - PVE - (v102.5)",
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-16T08:22:31Z"
+          "players": []
+        },
+        {
+          "name": "BlackWire - Event Map - (v102.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
         }
       ]
     },

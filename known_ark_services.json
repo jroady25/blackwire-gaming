@@ -17,10 +17,6 @@
       "name": "BlackWire - Dragontopia - PVP - (v101.27)"
     },
     {
-      "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v102.5)"
-    },
-    {
       "service_id": "18111154",
       "name": "BlackWire - Extinction - PVE - (v102.5)"
     },
@@ -119,19 +115,28 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v102.5)"
+    },
+    {
+      "service_id": "18111130",
+      "name": "BlackWire - Astraeos - PVE - (v102.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 14100016,
+    "offset": 14103754,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14100016,
+    "log_size": 14103754,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
     "ark:BlackWire - Ragnarok - PVE - (v102.5)": "2026-12-16T08:17:11Z",
+    "ark:BlackWire - Extinction - PVE - (v102.5)": "2026-12-16T08:22:31Z",
+    "ark:BlackWire - Event Map - (v102.5)": "2026-12-16T08:22:31Z",
+    "ark:BlackWire - The Island - PVE - (v102.5)": "2026-12-16T08:22:31Z",
+    "ark:BlackWire - Astraeos - PVE - (v102.5)": "2026-12-16T08:22:31Z",
     "palworld:17667688": "2026-12-16T08:17:11Z",
+    "palworld:19733590": "2026-12-16T08:22:31Z",
     "palworld:20122510": "2026-12-16T07:47:28Z"
   }
 }

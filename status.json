@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:17:11Z",
+  "generated_at": "2026-12-16T08:22:31Z",
   "servers": {
     "ark": {
       "servers": [
@@ -44,24 +44,14 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Extinction - PVE - (v102.5)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-16T08:22:31Z"
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v101.27)",
@@ -175,13 +165,13 @@
         },
         {
           "name": "BlackWire - Event Map - (v102.5)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-16T08:22:31Z"
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
@@ -257,13 +247,13 @@
         },
         {
           "name": "BlackWire - The Island - PVE - (v102.5)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-16T08:22:31Z"
         },
         {
           "name": "BlackWire - The Center - PVE - (v102.5)",
@@ -304,6 +294,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v102.5)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-16T08:22:31Z"
         }
       ]
     },
@@ -321,10 +319,11 @@
         {
           "name": "Palworld Limitless PVP",
           "service_id": "19733590",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
           "map": null,
+          "offline_since": "2026-12-16T08:22:31Z",
           "names_hidden": true
         },
         {

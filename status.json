@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:37:05Z",
+  "generated_at": "2026-12-16T00:42:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -126,6 +126,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVP - (v101.27)",
           "online": true,
           "players_current": 0,
@@ -138,12 +148,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v101.27)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Bogrungis"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v101.27)",
@@ -174,6 +186,18 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Dragontopia - PVE - (v101.27)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 26,
+          "map": "Dragontopia_WP",
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "Aphrodite"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v101.27)",
@@ -284,24 +308,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Dragontopia - PVE - (v101.27)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 26,
-          "map": null,
-          "players": [
-            "Aphrodite"
-          ]
         }
       ]
     },

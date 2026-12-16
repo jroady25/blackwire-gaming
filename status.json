@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:16:59Z",
+  "generated_at": "2026-12-16T10:22:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -42,6 +42,18 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v102.5)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "Harru"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v102.5)",
@@ -112,6 +124,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v102.5)",
@@ -194,6 +216,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - Abberation - PVE - (v102.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVE - (v102.5)",
           "online": true,
           "players_current": 0,
@@ -261,32 +293,6 @@
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v102.5)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Harru"
-          ]
-        },
-        {
-          "name": "BlackWire - Abberation - PVE - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "players": []
         },
         {

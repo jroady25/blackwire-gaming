@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:26:53Z",
+  "generated_at": "2026-12-16T23:31:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -154,12 +154,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Bogrungis"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v102.6)",
@@ -194,14 +196,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Aphrodite",
-            "Zaacattack990"
+            "Aphrodite"
           ]
         },
         {

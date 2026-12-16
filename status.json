@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:21:59Z",
+  "generated_at": "2026-12-16T14:26:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -297,11 +297,11 @@
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 26,
           "map": null,
-          "offline_since": "2026-12-16T09:27:07Z"
+          "players": []
         }
       ]
     },

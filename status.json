@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-16T00:31:59Z",
+  "generated_at": "2026-12-16T00:37:05Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v101.27)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Arigatu1"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v101.27)",
@@ -284,6 +286,14 @@
           "players": []
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
           "name": "BlackWire - Dragontopia - PVE - (v101.27)",
           "online": true,
           "players_current": 1,
@@ -292,14 +302,6 @@
           "players": [
             "Aphrodite"
           ]
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v101.27)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
         }
       ]
     },

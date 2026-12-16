@@ -5,6 +5,14 @@
       "name": "BlackWire - Ragnarok - PVE - (v102.5)"
     },
     {
+      "service_id": "17801131",
+      "name": "BlackWire - Valguero - PVE - (v102.5)"
+    },
+    {
+      "service_id": "18012721",
+      "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.5)"
+    },
+    {
       "service_id": "18111097",
       "name": "BlackWire - Dragontopia - PVP - (v102.5)"
     },
@@ -25,6 +33,10 @@
       "name": "BlackWire - The Center - PVP - (v102.5)"
     },
     {
+      "service_id": "18271504",
+      "name": "BlackWire - The Island - PVP - (v102.5)"
+    },
+    {
       "service_id": "18293911",
       "name": "BlackWire - Aberration - PVP - (v102.5)"
     },
@@ -37,12 +49,20 @@
       "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)"
     },
     {
+      "service_id": "18863471",
+      "name": "BlackWire - Lost Colony - PVP - (v102.5)"
+    },
+    {
       "service_id": "18921197",
       "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)"
     },
     {
       "service_id": "19380386",
       "name": "BlackWire - The Fractured Seas - Rp - PVP - (v102.5)"
+    },
+    {
+      "service_id": "19826461",
+      "name": "BlackWire - Genesis 1 - PVP - (v102.5)"
     },
     {
       "service_id": "18357526",
@@ -55,6 +75,10 @@
     {
       "service_id": "18859910",
       "name": "BlackWire - Valguero - PVP - (v102.5)"
+    },
+    {
+      "service_id": "18860204",
+      "name": "BlackWire - Scorched Earth - PVE - (v102.5)"
     },
     {
       "service_id": "19368770",
@@ -81,57 +105,32 @@
       "name": "BlackWire - Mod Test Map - (v102.5)"
     },
     {
-      "service_id": "19072757",
-      "name": "BlackWire - Lost Colony - PVE - (v102.5)"
-    },
-    {
-      "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v102.5)"
-    },
-    {
-      "service_id": "19826461",
-      "name": "BlackWire - Genesis 1 - PVP - (v101.27)"
-    },
-    {
-      "service_id": "18012721",
-      "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18860204",
-      "name": "BlackWire - Scorched Earth - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18863102",
-      "name": "BlackWire - Abberation - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18863471",
-      "name": "BlackWire - Lost Colony - PVP - (v101.27)"
+      "service_id": "18357580",
+      "name": "BlackWire - Dragontopia - PVE - (v102.5)"
     },
     {
       "service_id": "18638510",
       "name": "BlackWire - Ragnarok - PVP - (v101.27)"
     },
     {
-      "service_id": "18271504",
-      "name": "BlackWire - The Island - PVP - (v101.27)"
+      "service_id": "18863102",
+      "name": "BlackWire - Abberation - PVE - (v102.5)"
     },
     {
-      "service_id": "18357580",
-      "name": "BlackWire - Dragontopia - PVE - (v102.5)"
+      "service_id": "19072757",
+      "name": "BlackWire - Lost Colony - PVE - (v102.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 14173993,
+    "offset": 14177536,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14173993,
+    "log_size": 14177536,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - The Island - PVE - (v102.5)": "2026-12-16T10:07:12Z",
-    "ark:BlackWire - Lost Colony - PVE - (v102.5)": "2026-12-16T09:27:07Z",
+    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)": "2026-12-16T10:12:15Z",
     "ark:BlackWire - Dragontopia - PVE - (v102.5)": "2026-12-16T09:27:07Z"
   }
 }

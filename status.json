@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:41:59Z",
+  "generated_at": "2026-12-16T19:46:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -53,13 +53,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v102.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Whiteninja090"
+            "Whiteninja090",
+            "Dat_Boi_Mike_70"
           ]
         },
         {
@@ -98,6 +99,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Aberration - PVP - (v102.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -191,14 +202,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Harru",
-            "Dat_Boi_Mike_70"
+            "Harru"
           ]
         },
         {
@@ -310,16 +320,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Aberration - PVP - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Aberration_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0,
-          "names_hidden": true
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:27:03Z",
+  "generated_at": "2026-12-16T18:32:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,12 +19,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v102.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.5)",
@@ -33,7 +35,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "Zay2x2431",
             "Umiam"
@@ -56,7 +58,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Dat_Boi_Mike_70"
           ]
@@ -114,14 +116,15 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "_Phantom_ERROR",
-            "SnikyTuga"
+            "SnikyTuga",
+            "Heavenly Demon P..."
           ]
         },
         {
@@ -161,7 +164,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -201,7 +204,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "Harru",
             "poth79"

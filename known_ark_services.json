@@ -77,6 +77,10 @@
       "name": "BlackWire - The Island - PVE - (v102.5)"
     },
     {
+      "service_id": "20100016",
+      "name": "BlackWire - Mod Test Map - (v102.5)"
+    },
+    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v102.5)"
     },
@@ -85,61 +89,57 @@
       "name": "BlackWire - Extinction - PVP - (v101.27)"
     },
     {
-      "service_id": "18293911",
-      "name": "BlackWire - Aberration - PVP - (v101.27)"
-    },
-    {
-      "service_id": "19466842",
-      "name": "BlackWire - Bjarnheim - PVE - (v102.5)"
-    },
-    {
       "service_id": "18859910",
       "name": "BlackWire - Valguero - PVP - (v101.27)"
-    },
-    {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18921197",
-      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18111202",
-      "name": "BlackWire - Scorched Earth - PVP - (v101.27)"
     },
     {
       "service_id": "19426823",
       "name": "BlackWire - Genesis 1 - PVE - (v102.5)"
     },
     {
-      "service_id": "20100016",
-      "name": "BlackWire - Mod Test Map - (v102.5)"
+      "service_id": "18111202",
+      "name": "BlackWire - Scorched Earth - PVP - (v101.27)"
+    },
+    {
+      "service_id": "18921197",
+      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)"
+    },
+    {
+      "service_id": "19466842",
+      "name": "BlackWire - Bjarnheim - PVE - (v102.5)"
+    },
+    {
+      "service_id": "18293911",
+      "name": "BlackWire - Aberration - PVP - (v101.27)"
     },
     {
       "service_id": "18111097",
       "name": "BlackWire - Dragontopia - PVP - (v101.27)"
+    },
+    {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 14133656,
+    "offset": 14137004,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14133461,
+    "log_size": 14137004,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
+    "ark:BlackWire - Mod Test Map - (v102.5)": "2026-12-16T08:57:13Z",
     "ark:BlackWire - The Center - PVE - (v102.5)": "2026-12-16T08:57:13Z",
     "ark:BlackWire - Extinction - PVP - (v101.27)": "2026-12-16T08:57:13Z",
-    "ark:BlackWire - Aberration - PVP - (v101.27)": "2026-12-16T08:57:13Z",
-    "ark:BlackWire - Bjarnheim - PVE - (v102.5)": "2026-12-16T08:52:21Z",
     "ark:BlackWire - Valguero - PVP - (v101.27)": "2026-12-16T08:57:13Z",
-    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)": "2026-12-16T08:57:13Z",
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)": "2026-12-16T08:52:21Z",
-    "ark:BlackWire - Scorched Earth - PVP - (v101.27)": "2026-12-16T08:57:13Z",
     "ark:BlackWire - Genesis 1 - PVE - (v102.5)": "2026-12-16T08:57:13Z",
-    "ark:BlackWire - Mod Test Map - (v102.5)": "2026-12-16T08:57:13Z",
-    "ark:BlackWire - Dragontopia - PVP - (v101.27)": "2026-12-16T08:57:13Z"
+    "ark:BlackWire - Scorched Earth - PVP - (v101.27)": "2026-12-16T08:57:13Z",
+    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)": "2026-12-16T08:52:21Z",
+    "ark:BlackWire - Bjarnheim - PVE - (v102.5)": "2026-12-16T08:52:21Z",
+    "ark:BlackWire - Aberration - PVP - (v101.27)": "2026-12-16T08:57:13Z",
+    "ark:BlackWire - Dragontopia - PVP - (v101.27)": "2026-12-16T08:57:13Z",
+    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)": "2026-12-16T08:57:13Z"
   }
 }

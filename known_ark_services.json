@@ -1,6 +1,10 @@
 {
   "ark_servers": [
     {
+      "service_id": "17681860",
+      "name": "BlackWire - Ragnarok - PVE - (v102.5)"
+    },
+    {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v102.5)"
     },
@@ -57,6 +61,10 @@
       "name": "BlackWire - Genesis 1 - PVP - (v101.27)"
     },
     {
+      "service_id": "18357526",
+      "name": "BlackWire - Event Map - (v102.5)"
+    },
+    {
       "service_id": "18357580",
       "name": "BlackWire - Dragontopia - PVE - (v102.5)"
     },
@@ -101,37 +109,30 @@
       "name": "BlackWire - Mod Test Map - (v102.5)"
     },
     {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v102.5)"
-    },
-    {
       "service_id": "18111154",
       "name": "BlackWire - Extinction - PVE - (v102.5)"
     },
     {
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v102.5)"
+    },
+    {
       "service_id": "18111130",
       "name": "BlackWire - Astraeos - PVE - (v102.5)"
-    },
-    {
-      "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18357526",
-      "name": "BlackWire - Event Map - (v102.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 14120137,
+    "offset": 14123680,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14120137,
+    "log_size": 14123680,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
+    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)": "2026-12-16T08:52:21Z",
+    "ark:BlackWire - Bjarnheim - PVE - (v102.5)": "2026-12-16T08:52:21Z",
     "ark:BlackWire - The Island - PVE - (v102.5)": "2026-12-16T08:22:31Z",
-    "ark:BlackWire - Extinction - PVE - (v102.5)": "2026-12-16T08:22:31Z",
     "ark:BlackWire - Astraeos - PVE - (v102.5)": "2026-12-16T08:22:31Z",
     "palworld:19733590": "2026-12-16T08:22:31Z"
   }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:47:05Z",
+  "generated_at": "2026-12-16T21:52:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -174,16 +174,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Genesis 1 - PVP - (v102.6)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Genesis_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "BlackWire - Event Map - (v102.5)",
           "online": true,
           "players_current": 0,
@@ -196,14 +186,15 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Harru",
-            "Aphrodite"
+            "Aphrodite",
+            "Zaacattack990"
           ]
         },
         {
@@ -315,6 +306,15 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Genesis 1 - PVP - (v102.6)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-16T21:52:01Z",
+          "names_hidden": true
         }
       ]
     },

@@ -17,10 +17,6 @@
       "name": "BlackWire - Dragontopia - PVP - (v102.5)"
     },
     {
-      "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v102.5)"
-    },
-    {
       "service_id": "18111154",
       "name": "BlackWire - Extinction - PVE - (v102.5)"
     },
@@ -45,8 +41,8 @@
       "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.5)"
     },
     {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)"
+      "service_id": "18638510",
+      "name": "BlackWire - Ragnarok - PVP - (v102.5)"
     },
     {
       "service_id": "18863471",
@@ -81,6 +77,10 @@
       "name": "BlackWire - Scorched Earth - PVE - (v102.5)"
     },
     {
+      "service_id": "19072757",
+      "name": "BlackWire - Lost Colony - PVE - (v102.5)"
+    },
+    {
       "service_id": "19368770",
       "name": "BlackWire - Extinction - PVP - (v102.5)"
     },
@@ -105,32 +105,31 @@
       "name": "BlackWire - Mod Test Map - (v102.5)"
     },
     {
-      "service_id": "18357580",
-      "name": "BlackWire - Dragontopia - PVE - (v102.5)"
-    },
-    {
-      "service_id": "18638510",
-      "name": "BlackWire - Ragnarok - PVP - (v101.27)"
+      "service_id": "18111130",
+      "name": "BlackWire - Astraeos - PVE - (v102.5)"
     },
     {
       "service_id": "18863102",
       "name": "BlackWire - Abberation - PVE - (v102.5)"
     },
     {
-      "service_id": "19072757",
-      "name": "BlackWire - Lost Colony - PVE - (v102.5)"
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.5)"
+    },
+    {
+      "service_id": "18357580",
+      "name": "BlackWire - Dragontopia - PVE - (v102.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 14177536,
+    "offset": 14181413,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 14177536,
+    "log_size": 14181413,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)": "2026-12-16T10:12:15Z",
     "ark:BlackWire - Dragontopia - PVE - (v102.5)": "2026-12-16T09:27:07Z"
   }
 }

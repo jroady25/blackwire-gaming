@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:26:56Z",
+  "generated_at": "2026-12-16T19:31:53Z",
   "servers": {
     "ark": {
       "servers": [
@@ -31,14 +31,13 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Zay2x2431",
-            "Umiam"
+            "Zay2x2431"
           ]
         },
         {
@@ -160,12 +159,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Umiam"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v102.5)",

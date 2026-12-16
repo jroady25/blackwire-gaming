@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:39:14Z",
+  "generated_at": "2026-12-16T19:41:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -103,16 +103,6 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Aberration - PVP - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Aberration_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.5)",
           "online": true,
           "players_current": 3,
@@ -205,7 +195,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Harru",
             "Dat_Boi_Mike_70"
@@ -320,6 +310,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - Aberration - PVP - (v102.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Aberration_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
         }
       ]
     },

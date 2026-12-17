@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-17T01:31:58Z",
+  "generated_at": "2026-12-17T01:36:58Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v102.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "pandafrost13"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v102.5)",
@@ -188,14 +190,13 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Dat_Boi_Mike_70",
-            "pandafrost13"
+            "Dat_Boi_Mike_70"
           ]
         },
         {

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T03:31:55Z",
+  "generated_at": "2026-12-17T03:36:56Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v102.5)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-17T03:36:56Z"
         },
         {
           "name": "BlackWire - Valguero - PVE - (v102.5)",

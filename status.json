@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:41:56Z",
+  "generated_at": "2026-12-17T19:46:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,7 +48,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v102.6)",
           "online": true,
-          "players_current": 6,
+          "players_current": 5,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -58,19 +58,20 @@
             "Harru",
             "Whiteninja090",
             "Dat_Boi_Mike_70",
-            "lethalcomp",
             "LeeDDT"
           ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v102.6)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "lethalcomp"
+          ]
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v102.6)",
@@ -247,12 +248,14 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v102.6)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "neutrinopc"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVP - (v102.6)",

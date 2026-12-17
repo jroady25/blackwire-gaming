@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:16:58Z",
+  "generated_at": "2026-12-17T18:21:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -51,7 +51,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v102.6)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -59,7 +59,8 @@
           "players": [
             "Bulbigar2",
             "neutrinopc",
-            "sidimaraki100"
+            "sidimaraki100",
+            "Harru"
           ]
         },
         {
@@ -197,14 +198,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.6)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Harru"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v102.6)",
@@ -267,6 +266,18 @@
           "names_hidden": true
         },
         {
+          "name": "BlackWire - The Island - PVE - (v102.6)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "Derangedjoka"
+          ]
+        },
+        {
           "name": "BlackWire - The Center - PVE - (v102.6)",
           "online": true,
           "players_current": 1,
@@ -307,16 +318,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - The Island - PVE - (v102.6)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": null,
-          "players": [
-            "Derangedjoka"
-          ]
         }
       ]
     },

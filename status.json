@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:16:53Z",
+  "generated_at": "2026-12-17T10:21:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -14,7 +14,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Valguero - PVE - (v102.5)",
+          "name": "BlackWire - Valguero - PVE - (v102.6)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -42,6 +42,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v102.6)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v102.6)",
@@ -134,7 +144,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.5)",
+          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v102.6)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -294,14 +304,6 @@
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v102.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "players": []
         }
       ]

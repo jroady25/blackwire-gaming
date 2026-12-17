@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:36:59Z",
+  "generated_at": "2026-12-17T19:41:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,7 +48,7 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v102.6)",
           "online": true,
-          "players_current": 5,
+          "players_current": 6,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
@@ -58,7 +58,8 @@
             "Harru",
             "Whiteninja090",
             "Dat_Boi_Mike_70",
-            "lethalcomp"
+            "lethalcomp",
+            "LeeDDT"
           ]
         },
         {
@@ -114,12 +115,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.6)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": []
+          "players": [
+            "_Phantom_ERROR"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v102.6)",
@@ -264,14 +267,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v102.6)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "PorousLight5374",
-            "Doogrin"
+            "PorousLight5374"
           ]
         },
         {

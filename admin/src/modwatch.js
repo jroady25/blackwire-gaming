@@ -53,6 +53,17 @@ export const WATCHED = [
   { project: 1806548, name: "BlackWire Paint Roller", slug: "blackwire-paint-roller", emoji: "🖌️", group: "Building & Bases", channel: "1570197797385273528", banner: null, announceFirst: true },
   { project: 1806551, name: "BlackWire Spawn Manager", slug: "blackwire-spawn-manager", emoji: "🦖", group: "Creatures & NPCs", channel: "1559267091255787573", banner: "mod-spawn-manager", announceFirst: true },
   { project: 1806561, name: "BlackWire Squad HUD", slug: "blackwire-squad-hud", emoji: "🩺", group: "Gear & HUD", channel: "1567670083453460481", banner: "mod-squad-hud", announceFirst: true },
+  // 6 Dec 2026: these eight were published after 15 Nov but never added here, so their updates were never posted.
+  // No announceFirst: on first look their current versions are just remembered (no flood of old posts);
+  // every update after that posts as normal.
+  { project: 1816176, name: "BlackWire Structures", slug: "blackwire-structures", emoji: "🏗️", group: "Building & Bases", channel: "1559267099220647956", banner: "mod-structures" },
+  { project: 1816194, name: "BlackWire Hunt", slug: "blackwire-hunt", emoji: "🎯", group: "Creatures & NPCs", channel: "1559267093600534694", banner: "mod-hunt" },
+  { project: 1816187, name: "BlackWire Tame Jobs", slug: "blackwire-tame-jobs", emoji: "🐾", group: "Creatures & NPCs", channel: "1560752453937528883", banner: "mod-tame-jobs" },
+  { project: 1816189, name: "BlackWire Template Hammer", slug: "blackwire-template-hammer", emoji: "🔨", group: "Building & Bases", channel: "1561582985503969312", banner: "mod-template-hammer" },
+  { project: 1816219, name: "BlackWire Survival Pack", slug: "blackwire-survival-pack", emoji: "🎒", group: "Gear & HUD", channel: "1567670050620571768", banner: "mod-survival-pack" },
+  { project: 1816222, name: "BlackWire Transfers", slug: "blackwire-transfers", emoji: "📦", group: "Server & Admin", channel: "1567670026859708456", banner: "mod-transfers" },
+  { project: 1816245, name: "BlackWire NPC Tribes", slug: "blackwire-npc-tribes", emoji: "🏰", group: "Creatures & NPCs", channel: "1559641830721720361", banner: "mod-npc-tribes" },
+  { project: 1816248, name: "BlackWire Potions", slug: "blackwire-potions", emoji: "⚗️", group: "Gear & HUD", channel: "1566487464724668576", banner: "mod-potions" },
 ];
 
 async function cf(path) {
@@ -175,7 +186,7 @@ export function buildPost(mod, release, notesHtml, { firstRelease = false } = {}
   const parsed = parseChangelog(notesHtml);
   let description = renderNotes(parsed, url);
   if (!description) description = firstRelease ? "First release is out now!" : "A new version is out now.";
-  description += `\n\n💬 Talk about it in <#${mod.channel}>`;
+  description += `\n\n💬 Talk about it in <#1564320260449108059>`;
   const roles = [ROLES[mod.group], ROLES.every].filter(Boolean);
   return {
     content: `${roles.map((r) => `<@&${r}>`).join(" ")}`,

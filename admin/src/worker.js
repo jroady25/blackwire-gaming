@@ -5,7 +5,7 @@
 // start/stop/restart commands. Runs standalone at the Workers dev
 // subdomain, or under /admin on blackwiregaming.com when BASE_PATH is set.
 
-import { buildSnapshot, configure, restartServer, startServer, stopServer } from "./nitrado.js";
+import { buildSnapshot, configure, getGameserver, getServiceLogs, getServiceTasks, readServerFileTail, restartServer, startServer, stopServer } from "./nitrado.js";
 import {
   clearAttempts,
   createSession,
@@ -39,8 +39,39 @@ import {
   sanitizePlayerId,
 } from "./rcon.js";
 
-const SNAPSHOT_KEY = "status:snapshot";
 const SNAPSHOT_FRESH_MS = 45000;
+
+// Dec 2026: the server-list copy no longer lives in KV. An open panel tab
+// refreshes every 30 s, and saving the rebuilt copy to KV about once a
+// minute used up the free 1,000 KV writes/day on its own. It now lives in
+// this isolate's memory plus Cloudflare's edge cache (free, no daily cap).
+const SNAPSHOT_CACHE_URL = "https://blackwiregaming.com/admin/__cache/status-snapshot";
+let snapshotMem = null;
+
+async function readSnapshotCopy() {
+  if (snapshotMem) return snapshotMem;
+  try {
+    const hit = await caches.default.match(SNAPSHOT_CACHE_URL);
+    if (hit) snapshotMem = await hit.json();
+  } catch {
+    // no cache here (e.g. workers.dev) -- memory only
+  }
+  return snapshotMem;
+}
+
+async function writeSnapshotCopy(snapshot) {
+  snapshotMem = snapshot;
+  try {
+    await caches.default.put(
+      SNAPSHOT_CACHE_URL,
+      new Response(JSON.stringify(snapshot), {
+        headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=900" },
+      }),
+    );
+  } catch {
+    // memory copy still works
+  }
+}
 
 const json = (data, status = 200, headers = {}) =>
   new Response(JSON.stringify(data), {
@@ -63,7 +94,7 @@ function csrfOk(request) {
  * so rebuilding inside a broadcast is what made big sends fail.
  */
 async function getSnapshot(env, { force = false, maxAgeMs = null } = {}) {
-  const cached = await env.STORE.get(SNAPSHOT_KEY, "json");
+  const cached = await readSnapshotCopy();
   const age = cached ? Date.now() - cached.fetchedAt : Infinity;
   const limit = maxAgeMs ?? (force ? 15000 : SNAPSHOT_FRESH_MS);
   // "invalidated" = an action just ran: the board should refresh, but the
@@ -82,7 +113,7 @@ async function getSnapshot(env, { force = false, maxAgeMs = null } = {}) {
     if (!snapshot.servers.length && cached?.servers?.length) {
       return { ...cached, cached: true, staleError: "Nitrado returned no servers - showing the last good list." };
     }
-    await env.STORE.put(SNAPSHOT_KEY, JSON.stringify(snapshot), { expirationTtl: 900 });
+    await writeSnapshotCopy(snapshot);
     return { ...snapshot, cached: false };
   } catch (err) {
     // Nitrado hiccupped — better to show a slightly stale board than none.
@@ -129,9 +160,9 @@ async function runAction(env, { action, serviceIds, message, actor }) {
 
   // Mark stale instead of deleting, so a slow Nitrado answer right after
   // a mass restart still has a board to fall back on.
-  const cached = await env.STORE.get(SNAPSHOT_KEY, "json");
+  const cached = await readSnapshotCopy();
   if (cached) {
-    await env.STORE.put(SNAPSHOT_KEY, JSON.stringify({ ...cached, invalidated: true }), { expirationTtl: 900 });
+    await writeSnapshotCopy({ ...cached, invalidated: true });
   }
   return results;
 }
@@ -389,6 +420,53 @@ async function handleApi(request, env, url, session) {
 
   if (path === "/api/audit") {
     return json({ entries: await readAudit(env, 60) });
+  }
+
+  // Read-only Nitrado log + scheduled tasks for one server (staff only).
+  // GET /api/nitrado/logs?id=<serviceId>&page=1
+  if (path === "/api/nitrado/logs") {
+    const id = Number(url.searchParams.get("id"));
+    if (!id) return json({ error: "Missing id." }, 400);
+    const out = { serviceId: id };
+    try { out.logs = await getServiceLogs(env.NITRADO_TOKEN, id, url.searchParams.get("page")); } catch (err) { out.logsError = err.message; }
+    try { out.tasks = await getServiceTasks(env.NITRADO_TOKEN, id); } catch (err) { out.tasksError = err.message; }
+    return json(out);
+  }
+
+  // Read-only: the gameserver's own log files. No file → list them; file=<path> → its tail.
+  // GET /api/nitrado/gamelog?id=<serviceId>[&file=<path>]
+  if (path === "/api/nitrado/gamelog") {
+    const id = Number(url.searchParams.get("id"));
+    if (!id) return json({ error: "Missing id." }, 400);
+    const file = url.searchParams.get("file");
+    try {
+      if (!file) {
+        const gs = await getGameserver(env.NITRADO_TOKEN, id);
+        return json({ serviceId: id, status: gs?.status, game: gs?.game, path: gs?.game_specific?.path, logFiles: gs?.game_specific?.log_files, updateStatus: gs?.game_specific?.update_status, lastUpdate: gs?.game_specific?.last_update, query: gs?.query, ip: gs?.ip, port: gs?.port, rconPort: gs?.rcon_port, queryPort: gs?.query_port, mustBeStarted: gs?.must_be_started });
+      }
+      const chars = Math.min(Number(url.searchParams.get("chars")) || 30000, 200000);
+      return json({ serviceId: id, file, ...(await readServerFileTail(env.NITRADO_TOKEN, id, file, chars)) });
+    } catch (err) { return json({ error: err.message }, 502); }
+  }
+
+  // Read-only: every gameserver's Nitrado log entries since a time, plus its scheduled tasks.
+  // GET /api/nitrado/recent?since=2026-12-05T00:00:00
+  if (path === "/api/nitrado/recent") {
+    const since = url.searchParams.get("since") || new Date(Date.now() - 86400000).toISOString().slice(0, 19);
+    const snapshot = await getSnapshot(env, {});
+    const rows = [];
+    const start = Number(url.searchParams.get("start")) || 0;
+    const count = Math.min(Number(url.searchParams.get("count")) || 10, 20);
+    for (const s of snapshot.servers.slice(start, start + count)) {
+      const row = { serviceId: s.serviceId, name: s.name, status: s.status };
+      try {
+        const data = await getServiceLogs(env.NITRADO_TOKEN, s.serviceId, 1);
+        row.logs = (data?.logs || []).filter((l) => String(l.created_at) >= since);
+      } catch (err) { row.logsError = err.message; }
+      try { row.tasks = await getServiceTasks(env.NITRADO_TOKEN, s.serviceId); } catch (err) { row.tasksError = err.message; }
+      rows.push(row);
+    }
+    return json({ since, rows });
   }
 
   return json({ error: "Not found." }, 404);

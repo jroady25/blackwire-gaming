@@ -85,11 +85,69 @@ export async function getGameserver(token, serviceId) {
   return json?.data?.gameserver ?? null;
 }
 
+// Read-only: the service's own Nitrado log (who/what started, stopped,
+// restarted or updated it) and its scheduled tasks (Restart Planner).
+export async function getServiceLogs(token, serviceId, page = 1) {
+  const json = await request(token, `/services/${serviceId}/logs?page=${Number(page) || 1}`);
+  return json?.data ?? null;
+}
+
+// Read-only: download the tail of a file from the gameserver (e.g. the game's own log).
+export async function readServerFileTail(token, serviceId, file, maxChars = 30000) {
+  const json = await request(token, `/services/${serviceId}/gameservers/file_server/download?file=${encodeURIComponent(file)}`);
+  const link = json?.data?.token?.url;
+  if (!link) throw new NitradoError("No download link returned.", 502);
+  const res = await fetch(link, { signal: AbortSignal.timeout(20000) });
+  const text = await res.text();
+  return { size: text.length, tail: text.slice(-maxChars) };
+}
+
+// Read-only: list a folder on the gameserver.
+export async function listServerDir(token, serviceId, dir) {
+  const json = await request(token, `/services/${serviceId}/gameservers/file_server/list?dir=${encodeURIComponent(dir)}`);
+  return (json?.data?.entries || []).map((e) => ({ name: e.name, path: e.path, size: e.size, modified: e.modified_at, type: e.type }));
+}
+
+export async function getServiceTasks(token, serviceId) {
+  const json = await request(token, `/services/${serviceId}/tasks`);
+  return json?.data ?? null;
+}
+
 export function restartServer(token, serviceId, { message, restartMessage } = {}) {
   return request(token, `/services/${serviceId}/gameservers/restart`, {
     method: "POST",
     body: { message, restart_message: restartMessage },
   });
+}
+
+// 7 Dec 2026: change one server setting (Nitrado "settings" page), e.g. category "config", key "bForceCanRideFliers", value "false".
+export function updateSetting(token, serviceId, category, key, value) {
+  return request(token, `/services/${serviceId}/gameservers/settings`, {
+    method: "POST",
+    body: { category, key, value },
+  });
+}
+
+// 8 Dec 2026 (Event Map wipe): make a folder / move a file or folder on the gameserver (nothing is deleted).
+export function makeServerDir(token, serviceId, path, name) {
+  return request(token, `/services/${serviceId}/gameservers/file_server/mkdir`, { method: "POST", body: { path, name } });
+}
+export function moveServerPath(token, serviceId, sourcePath, targetPath, targetFilename) {
+  return request(token, `/services/${serviceId}/gameservers/file_server/move`, {
+    method: "POST",
+    body: { source_path: sourcePath, target_path: targetPath, target_filename: targetFilename },
+  });
+}
+
+// 11 Dec 2026 (INI cleanup): upload a text file to the gameserver (Nitrado gives an upload URL + token, then we POST the bytes there).
+export async function uploadServerFile(token, serviceId, dir, fileName, content) {
+  const json = await request(token, `/services/${serviceId}/gameservers/file_server/upload`, { method: "POST", body: { path: dir, file: fileName } });
+  const up = json?.data?.token;
+  if (!up?.url || !up?.token) throw new NitradoError("No upload URL returned.", 502);
+  const res = await fetch(up.url, { method: "POST", headers: { token: up.token, "Content-Type": "application/binary" }, body: content, signal: AbortSignal.timeout(20000) });
+  const text = await res.text();
+  if (!res.ok) throw new NitradoError(`Upload failed: HTTP ${res.status} ${text.slice(0, 200)}`, res.status);
+  return { status: res.status, body: text.slice(0, 200) };
 }
 
 export function stopServer(token, serviceId, { message, stopMessage } = {}) {

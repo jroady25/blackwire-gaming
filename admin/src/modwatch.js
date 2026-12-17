@@ -50,7 +50,7 @@ export const WATCHED = [
   { project: 1806545, name: "BlackWire Dino Storage", slug: "blackwire-dino-storage", emoji: "🧊", group: "Creatures & NPCs", channel: "1559267088873427035", banner: "mod-dino-storage", announceFirst: true },
   { project: 1806556, name: "BlackWire Hall of Records", slug: "blackwire-hall-of-records", emoji: "🏆", group: "Events & PvP", channel: "1566886787446480996", banner: "mod-hall-of-records", announceFirst: true },
   { project: 1806564, name: "BlackWire Lifts", slug: "blackwire-lifts", emoji: "🛗", group: "Building & Bases", channel: "1563260280467759154", banner: "mod-lifts", announceFirst: true },
-  { project: 1806548, name: "BlackWire Paint Roller", slug: "blackwire-paint-roller", emoji: "🖌️", group: "Building & Bases", channel: "1570197797385273528", banner: null, announceFirst: true },
+  { project: 1806548, name: "BlackWire Paint Roller", slug: "blackwire-paint-roller", emoji: "🖌️", group: "Building & Bases", channel: "1570197797385273528", banner: "mod-paint-roller", announceFirst: true },
   { project: 1806551, name: "BlackWire Spawn Manager", slug: "blackwire-spawn-manager", emoji: "🦖", group: "Creatures & NPCs", channel: "1559267091255787573", banner: "mod-spawn-manager", announceFirst: true },
   { project: 1806561, name: "BlackWire Squad HUD", slug: "blackwire-squad-hud", emoji: "🩺", group: "Gear & HUD", channel: "1567670083453460481", banner: "mod-squad-hud", announceFirst: true },
   // 6 Dec 2026: these eight were published after 15 Nov but never added here, so their updates were never posted.
@@ -64,6 +64,9 @@ export const WATCHED = [
   { project: 1816222, name: "BlackWire Transfers", slug: "blackwire-transfers", emoji: "📦", group: "Server & Admin", channel: "1567670026859708456", banner: "mod-transfers" },
   { project: 1816245, name: "BlackWire NPC Tribes", slug: "blackwire-npc-tribes", emoji: "🏰", group: "Creatures & NPCs", channel: "1559641830721720361", banner: "mod-npc-tribes" },
   { project: 1816248, name: "BlackWire Potions", slug: "blackwire-potions", emoji: "⚗️", group: "Gear & HUD", channel: "1566487464724668576", banner: "mod-potions" },
+  // 17 Dec 2026: new CurseForge projects (first upload, manual release) - post their first release when it goes public.
+  { project: 1882907, name: "BlackWire Events", slug: "blackwire-events", emoji: "☄️", group: "Events & PvP", channel: "1559641846634774631", banner: "mod-events", announceFirst: true },
+  { project: 1882923, name: "BlackWire Forgotten Tames", slug: "blackwire-forgotten-tames", emoji: "🦕", group: "Creatures & NPCs", channel: null, banner: "mod-forgotten-tames", announceFirst: true },
 ];
 
 async function cf(path) {

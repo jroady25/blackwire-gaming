@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:27:09Z",
+  "generated_at": "2026-12-17T04:32:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -118,7 +118,7 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v102.6)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
@@ -317,11 +317,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-17T04:27:09Z"
+          "players": [],
+          "map": null
         },
         {
           "name": "Palworld Limitless PVP",

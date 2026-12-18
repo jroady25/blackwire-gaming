@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:56:55Z",
+  "generated_at": "2026-12-18T21:01:54Z",
   "servers": {
     "ark": {
       "servers": [
@@ -30,12 +30,14 @@
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.6)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Zay2x2431"
+          ]
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v102.6)",
@@ -62,14 +64,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v102.6)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v102.6)",
@@ -197,12 +197,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.6)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "vTOPDOGc"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v102.6)",

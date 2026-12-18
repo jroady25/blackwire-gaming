@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:17:01Z",
+  "generated_at": "2026-12-18T18:21:55Z",
   "servers": {
     "ark": {
       "servers": [
@@ -183,13 +183,13 @@
         },
         {
           "name": "BlackWire - Event Map - (v102.6)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-18T18:17:01Z"
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v102.6)",
@@ -305,13 +305,13 @@
         },
         {
           "name": "BlackWire - Mod Test Map - (v102.6)",
-          "online": false,
-          "players_current": 2,
+          "online": true,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 2,
-          "offline_since": "2026-12-18T18:17:01Z"
+          "players": []
         }
       ]
     },

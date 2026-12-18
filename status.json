@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:32:04Z",
+  "generated_at": "2026-12-18T12:37:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -369,10 +369,9 @@
           "service_id": "19957897",
           "name": "Runescape: Dragonwilds",
           "online": true,
-          "players_current": 0,
+          "players_current": null,
           "players_max": 6,
-          "map": null,
-          "players": []
+          "map": null
         }
       ]
     }

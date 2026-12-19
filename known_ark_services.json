@@ -49,6 +49,10 @@
       "name": "BlackWire - Ragnarok - PVP - (v103.5)"
     },
     {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v103.5)"
+    },
+    {
       "service_id": "18863471",
       "name": "BlackWire - Lost Colony - PVP - (v103.5)"
     },
@@ -115,18 +119,14 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v103.5)"
-    },
-    {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v103.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 17089154,
+    "offset": 17092142,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 17089154,
+    "log_size": 17092142,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

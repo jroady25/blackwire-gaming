@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:42:23Z",
+  "generated_at": "2026-12-19T11:46:57Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,8 +9,11 @@
           "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 1
+          "count_source": "rcon",
+          "nitrado_count": 1,
+          "players": [
+            "DragonWolf7676"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v103.5)",
@@ -184,7 +187,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "Zaacattack990"
           ]

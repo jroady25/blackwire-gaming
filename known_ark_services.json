@@ -77,16 +77,12 @@
       "name": "BlackWire - Mod Test Map - (v103.5)"
     },
     {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.6)"
+      "service_id": "18497059",
+      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.6)"
     },
     {
       "service_id": "19368770",
       "name": "BlackWire - Extinction - PVP - (v102.6)"
-    },
-    {
-      "service_id": "18293911",
-      "name": "BlackWire - Aberration - PVP - (v102.6)"
     },
     {
       "service_id": "18111202",
@@ -97,8 +93,20 @@
       "name": "BlackWire - Valguero - PVE - (v102.6)"
     },
     {
+      "service_id": "18111097",
+      "name": "BlackWire - Dragontopia - PVP - (v102.6)"
+    },
+    {
+      "service_id": "18293911",
+      "name": "BlackWire - Aberration - PVP - (v102.6)"
+    },
+    {
       "service_id": "18863471",
       "name": "BlackWire - Lost Colony - PVP - (v102.6)"
+    },
+    {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v102.6)"
     },
     {
       "service_id": "18357526",
@@ -109,34 +117,17 @@
       "name": "BlackWire - Valguero - PVP - (v102.6)"
     },
     {
-      "service_id": "18497059",
-      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v102.6)"
-    },
-    {
-      "service_id": "18111097",
-      "name": "BlackWire - Dragontopia - PVP - (v102.6)"
-    },
-    {
       "service_id": "18012721",
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v102.6)"
     }
   ],
   "dragonwilds": {
-    "offset": 16755308,
+    "offset": 16758657,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 16755308,
+    "log_size": 16758462,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:Blackwire - Astraeos - Primal Chaos - PVE - (v102.6)": "2026-12-19T01:42:01Z",
-    "ark:BlackWire - Extinction - PVP - (v102.6)": "2026-12-19T01:33:30Z",
-    "ark:BlackWire - Aberration - PVP - (v102.6)": "2026-12-19T01:33:30Z",
-    "ark:BlackWire - Valguero - PVE - (v102.6)": "2026-12-19T01:42:01Z",
-    "ark:BlackWire - Lost Colony - PVP - (v102.6)": "2026-12-19T01:33:30Z",
-    "ark:BlackWire - Valguero - PVP - (v102.6)": "2026-12-19T01:33:30Z",
-    "ark:BlackWire - Dragontopia - PVP - (v102.6)": "2026-12-19T01:33:30Z",
-    "ark:BlackWire - Astraeos - Paleo Ark - PVE - (v102.6)": "2026-12-19T01:42:01Z"
-  }
+  "offline_since": {}
 }

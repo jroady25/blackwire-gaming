@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:21:57Z",
+  "generated_at": "2026-12-19T05:26:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -54,7 +54,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -132,14 +132,12 @@
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "N?kros974"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Lost Colony - PVP - (v103.5)",
@@ -154,12 +152,14 @@
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v103.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "Bogrungis"
+          ]
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v103.5)",

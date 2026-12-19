@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:41:54Z",
+  "generated_at": "2026-12-19T22:46:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -49,14 +49,15 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v103.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "vikings10932",
-            "Zackattack28060"
+            "Zackattack28060",
+            "Harru"
           ]
         },
         {
@@ -194,15 +195,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v103.5)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "Maolany",
-            "legendx12x",
-            "Harru"
+            "legendx12x"
           ]
         },
         {
@@ -308,13 +308,14 @@
         {
           "name": "BlackWire - Mod Test Map - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "sultze14"
+            "sultze14",
+            "msultze"
           ]
         }
       ]

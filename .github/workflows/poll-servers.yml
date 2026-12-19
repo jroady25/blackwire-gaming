@@ -82,6 +82,16 @@ jobs:
             # another run (or a manual push) landed a commit in between.
             # If both changed status.json, keep this run's copy (it is the newest
             # poll). In a rebase, "theirs" is the commit being replayed = ours.
-            git pull --rebase -X theirs origin main
-            git push
+            # Up to 3 tries: another push can still land between our pull and
+            # our push, which used to fail the whole run (and send an email).
+            for try in 1 2 3; do
+              if git pull --rebase -X theirs origin main && git push; then
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              echo "Push attempt $try failed - retrying in $((try * 5)) seconds."
+              sleep $((try * 5))
+            done
+            echo "Could not push status.json after 3 tries."
+            exit 1
           fi

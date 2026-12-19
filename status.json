@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:31:59Z",
+  "generated_at": "2026-12-19T20:37:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,13 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
-            "ThatMcHaggis"
+            "ThatMcHaggis",
+            "BillDennis"
           ]
         },
         {
@@ -200,8 +201,8 @@
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "legendx12x",
-            "EXDaydreamer"
+            "EXDaydreamer",
+            "Maolany"
           ]
         },
         {
@@ -281,7 +282,7 @@
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {

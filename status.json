@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:07:03Z",
+  "generated_at": "2026-12-20T00:12:08Z",
   "servers": {
     "ark": {
       "servers": [
@@ -22,7 +22,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "DriftNalg"
           ]
@@ -54,7 +54,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "vikings10932"
           ]
@@ -184,14 +184,12 @@
         {
           "name": "BlackWire - Event Map - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "StankGooose"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v103.5)",
@@ -200,7 +198,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "Maolany",
             "Dat_Boi_Mike_70"

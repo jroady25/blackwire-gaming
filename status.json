@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:52:08Z",
+  "generated_at": "2026-12-20T18:57:12Z",
   "servers": {
     "ark": {
       "servers": [
@@ -198,7 +198,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": []
         },
         {
@@ -276,12 +276,14 @@
         {
           "name": "BlackWire - The Center - PVE - (v103.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "MCanha"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v103.5)",

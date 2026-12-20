@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:37:14Z",
+  "generated_at": "2026-12-20T14:42:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -79,6 +79,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Island - PVP - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -295,14 +305,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - The Island - PVP - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
         }
       ]
     },

@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-20T09:46:53Z",
+  "generated_at": "2026-12-20T09:51:58Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v103.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "ThatMcHaggis"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v103.5)",
@@ -79,16 +81,6 @@
           "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - The Island - PVP - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -188,13 +180,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v103.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "DragonWolf7676",
             "Maolany"
           ]
         },
@@ -307,6 +298,14 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "BlackWire - The Island - PVP - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "names_hidden": true
         }
       ]
     },

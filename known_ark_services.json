@@ -33,10 +33,6 @@
       "name": "BlackWire - The Center - PVP - (v103.5)"
     },
     {
-      "service_id": "18271504",
-      "name": "BlackWire - The Island - PVP - (v103.5)"
-    },
-    {
       "service_id": "18293911",
       "name": "BlackWire - Aberration - PVP - (v103.5)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v103.5)"
+    },
+    {
+      "service_id": "18271504",
+      "name": "BlackWire - The Island - PVP - (v103.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 18039203,
+    "offset": 18042552,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 18039203,
+    "log_size": 18042552,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

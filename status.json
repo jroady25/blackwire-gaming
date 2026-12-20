@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T04:27:05Z",
+  "generated_at": "2026-12-20T04:31:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -322,11 +322,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-20T04:27:05Z"
+          "players": [],
+          "map": null
         },
         {
           "name": "Palworld Limitless PVP",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:11:59Z",
+  "generated_at": "2026-12-21T22:17:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -121,11 +121,11 @@
         {
           "name": "BlackWire - Ragnarok - PVP - (v103.5)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "names_hidden": true
         },
         {
@@ -193,14 +193,12 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": [
-            "legendx12x"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - PVP - (v103.5)",
@@ -245,14 +243,12 @@
         {
           "name": "BlackWire - Lost Colony - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Maolany"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVP - (v103.5)",

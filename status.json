@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:02:02Z",
+  "generated_at": "2026-12-21T01:07:06Z",
   "servers": {
     "ark": {
       "servers": [
@@ -10,7 +10,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "pandafrost13"
           ]
@@ -51,14 +51,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v103.5)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "vikings10932",
-            "Bulbigar2",
             "YOURxDREAMxGIRL",
             "SinisterSuave666"
           ]

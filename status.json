@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:27:03Z",
+  "generated_at": "2026-12-21T19:32:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -190,7 +190,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "StankGooose"
           ]
@@ -252,7 +252,7 @@
           "players_max": 20,
           "map": "LostColony_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "neutrinopc"
           ]
@@ -333,10 +333,11 @@
         {
           "name": "Palworld Limitless PVP",
           "service_id": "19733590",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 16,
           "map": null,
+          "offline_since": "2026-12-21T19:32:14Z",
           "names_hidden": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:17:07Z",
+  "generated_at": "2026-12-21T20:22:08Z",
   "servers": {
     "ark": {
       "servers": [
@@ -10,20 +10,18 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
           "name": "BlackWire - Valguero - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": [
-            "Th3originBoS5"
-          ]
+          "nitrado_count": 1,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v103.5)",

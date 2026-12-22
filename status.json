@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:12:41Z",
+  "generated_at": "2026-12-22T23:17:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -85,15 +85,13 @@
         },
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v103.5)",
-          "online": true,
+          "online": false,
           "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 1,
-          "players": [
-            "Heavenly Demon P..."
-          ]
+          "offline_since": "2026-12-22T23:17:14Z"
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v104.5)",
@@ -274,12 +272,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v103.5)",
-          "online": false,
+          "name": "BlackWire - Dragontopia - PVE - (v103.5)",
+          "online": true,
           "players_current": 0,
-          "players_max": 20,
+          "players_max": 26,
           "map": null,
-          "offline_since": "2026-12-22T22:27:08Z"
+          "players": []
         },
         {
           "name": "BlackWire - Aberration - PVP - (v103.5)",
@@ -290,12 +288,12 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Dragontopia - PVE - (v103.5)",
-          "online": false,
+          "name": "BlackWire - Astraeos - PVE - (v103.5)",
+          "online": true,
           "players_current": 0,
-          "players_max": 26,
+          "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-22T23:12:41Z"
+          "players": []
         }
       ]
     },

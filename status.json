@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:57:14Z",
+  "generated_at": "2026-12-22T22:02:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -39,7 +39,7 @@
           "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -102,7 +102,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -171,13 +171,12 @@
         },
         {
           "name": "BlackWire - Genesis 1 - PVP - (v103.5)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-22T21:52:15Z",
           "names_hidden": true
         },
         {
@@ -206,7 +205,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -261,6 +260,16 @@
           "players": []
         },
         {
+          "name": "BlackWire - The Center - PVE - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheCenter_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Genesis 1 - PVE - (v103.5)",
           "online": true,
           "players_current": 0,
@@ -291,20 +300,12 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
           "name": "BlackWire - Dragontopia - PVE - (v103.5)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 26,
           "map": null,
-          "offline_since": "2026-12-22T21:57:14Z"
+          "players": []
         }
       ]
     },

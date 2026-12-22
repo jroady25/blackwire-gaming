@@ -66,7 +66,7 @@
     <div><span>Works on</span><b>PC · Xbox · PlayStation</b></div>
     <div><span>Servers</span><b>Single player · Dedicated</b></div>
     <div><span>Category</span><b>Server &amp; Admin</b></div>
-    <div><span>Setup</span><b><i>None needed</i></b></div>
+    <div><span>Setup</span><b>Optional INI</b></div>
   </div>
 
   <section class="msec" id="what"><div class="head"><span class="section-eyebrow">01 · what_it_does</span></div>
@@ -89,8 +89,17 @@
     <div class="gallery gn5"><figure><img src="../assets/mods/rewards/RW_01_daily_streak.jpg" alt="Daily streak" loading="lazy"><figcaption>Daily streak</figcaption></figure><figure><img src="../assets/mods/rewards/RW_02_daily_spin.jpg" alt="Daily spin" loading="lazy"><figcaption>Daily spin</figcaption></figure><figure><img src="../assets/mods/rewards/RW_03_challenges.jpg" alt="Challenges" loading="lazy"><figcaption>Challenges</figcaption></figure><figure><img src="../assets/mods/rewards/RW_04_admin_rewards.jpg" alt="Admin rewards" loading="lazy"><figcaption>Admin rewards</figcaption></figure><figure><img src="../assets/mods/rewards/RW_05_admin_general.jpg" alt="Admin general" loading="lazy"><figcaption>Admin general</figcaption></figure></div></section>
 
   <section class="msec" id="settings"><div class="head"><span class="section-eyebrow">05 · server_settings</span></div>
-    <div class="head" style="margin-top:-10px"><h2>Server <em>settings.</em></h2></div>
-    <div class="noini"><b>No INI needed.</b><span>Everything is set on the admin page in game.</span></div></section>
+    <div class="head" style="margin-top:-10px"><h2>Server <em>settings.</em></h2><span class="sub">Colors, crest and server name are set in game on the Server Look tab.</span></div>
+    <div class="inib">
+      <div class="rows" id="rows"><details class="grp" open><summary class="grp-h">Settings <i>1 settings</i></summary><div class="row wide" data-row="LogoUrl"><label for="k_LogoUrl"><b>LogoUrl</b><span>Link to your own server logo, shown on the Rewards screen and the wheel. It must be the picture itself (the link ends in .png or .jpg). Admins can also set it in game on the Server Look tab</span><small>Default empty</small></label><input type="text" id="k_LogoUrl" data-k="LogoUrl" value="" placeholder="" aria-label="LogoUrl"></div></details></div>
+      <aside class="out" aria-label="Your settings">
+        <div class="bar"><span>GameUserSettings.ini · <b id="nchg">0 changed</b></span></div>
+        <pre id="ini" aria-live="polite"></pre>
+        <div class="acts"><button type="button" class="go" id="copy">Copy</button><button type="button" id="reset">Reset</button>
+          <label><input type="checkbox" id="onlychg" checked> Only changed lines</label></div>
+        <p class="where">Paste it at the end of your server's GameUserSettings.ini, then restart the server. Lines you leave out keep their defaults.</p>
+      </aside>
+    </div></section>
 
   <div class="help-band"><div><h3>Stuck or found a bug?</h3><p>Ask in the Rewards channel on the BlackWire Mods Discord.</p></div>
 
@@ -100,10 +109,10 @@
 (() => {
   document.querySelectorAll('[data-copy]').forEach((b) => b.addEventListener('click', async () => { try { await navigator.clipboard.writeText(b.dataset.copy); } catch {} const d = document.createElement('div'); d.className = 'toast'; d.textContent = 'Copied'; document.body.append(d); setTimeout(() => d.remove(), 1800); }));
   if (!document.getElementById('ini')) return;
-  const SEC = "", DEF = {}, ORDER = [];
+  const SEC = "BlackWireRewards", DEF = {"LogoUrl": ""}, ORDER = ["LogoUrl"];
   const val = {...DEF}, pre = document.getElementById('ini'), only = document.getElementById('onlychg');
   const esc = (s) => s.replace(/[&<>]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;'}[c]));
-  function line(k) { let v = val[k]; if (/Webhook|URL|Link/.test(k) && /^https?:/.test(v)) v = '"' + v + '"'; return k + '=' + v; }
+  function line(k) { let v = val[k]; if (/Webhook|URL|Link/i.test(k) && /^https?:/.test(v)) v = '"' + v + '"'; return k + '=' + v; }
   function render() {
     const chg = ORDER.filter((k) => String(val[k]) !== String(DEF[k]));
     document.getElementById('nchg').textContent = chg.length + ' changed';

@@ -5,10 +5,6 @@
       "name": "BlackWire - Ragnarok - PVE - (v103.5)"
     },
     {
-      "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v103.5)"
-    },
-    {
       "service_id": "18012721",
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v103.5)"
     },
@@ -27,10 +23,6 @@
     {
       "service_id": "18111202",
       "name": "BlackWire - Scorched Earth - PVP - (v103.5)"
-    },
-    {
-      "service_id": "18111211",
-      "name": "BlackWire - The Center - PVP - (v103.5)"
     },
     {
       "service_id": "18271504",
@@ -63,10 +55,6 @@
     {
       "service_id": "19380386",
       "name": "BlackWire - The Fractured Seas - Rp - PVP - (v103.5)"
-    },
-    {
-      "service_id": "19826461",
-      "name": "BlackWire - Genesis 1 - PVP - (v103.5)"
     },
     {
       "service_id": "18357526",
@@ -119,28 +107,29 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v103.5)"
+    },
+    {
+      "service_id": "18111211",
+      "name": "BlackWire - The Center - PVP - (v103.5)"
+    },
+    {
+      "service_id": "19826461",
+      "name": "BlackWire - Genesis 1 - PVP - (v103.5)"
+    },
+    {
+      "service_id": "17801131",
+      "name": "BlackWire - Valguero - PVE - (v103.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 20447389,
+    "offset": 20450377,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 20447389,
+    "log_size": 20450377,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Dragontopia - PVP - (v103.5)": "2026-12-22T21:22:00Z",
-    "ark:BlackWire - Scorched Earth - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - The Center - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - The Island - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Aberration - PVP - (v103.5)": "2026-12-22T21:22:00Z",
-    "ark:BlackWire - Ragnarok - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Lost Colony - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - The Fractured Seas - Rp - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Genesis 1 - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Astraeos - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Valguero - PVP - (v103.5)": "2026-12-22T21:17:05Z",
-    "ark:BlackWire - Extinction - PVP - (v103.5)": "2026-12-22T21:17:05Z"
+    "ark:BlackWire - Genesis 1 - PVP - (v103.5)": "2026-12-22T21:17:05Z"
   }
 }

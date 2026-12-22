@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:32:01Z",
+  "generated_at": "2026-12-22T21:37:04Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,6 +9,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
@@ -53,7 +63,7 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -62,6 +72,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Center - PVP - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheCenter_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
@@ -144,6 +164,16 @@
           "online": true,
           "players_current": 0,
           "players_max": 26,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Genesis 1 - PVP - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
@@ -278,30 +308,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - The Center - PVP - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Genesis 1 - PVP - (v103.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
         }
       ]
     },

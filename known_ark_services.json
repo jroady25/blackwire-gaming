@@ -73,10 +73,6 @@
       "name": "BlackWire - Event Map - (v103.5)"
     },
     {
-      "service_id": "18357580",
-      "name": "BlackWire - Dragontopia - PVE - (v103.5)"
-    },
-    {
       "service_id": "18610040",
       "name": "BlackWire - Astraeos - PVP - (v103.5)"
     },
@@ -119,15 +115,21 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v103.5)"
+    },
+    {
+      "service_id": "18357580",
+      "name": "BlackWire - Dragontopia - PVE - (v103.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 20145513,
+    "offset": 20148862,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 20145513,
+    "log_size": 20148862,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {}
+  "offline_since": {
+    "ark:BlackWire - Dragontopia - PVE - (v103.5)": "2026-12-22T14:02:00Z"
+  }
 }

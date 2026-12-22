@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:07:06Z",
+  "generated_at": "2026-12-22T16:12:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -48,13 +48,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
           "players": [
-            "Whiteninja090"
+            "Whiteninja090",
+            "neutrinopc"
           ]
         },
         {
@@ -110,14 +111,13 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v103.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Heavenly Demon P...",
-            "psolarskij"
+            "Heavenly Demon P..."
           ]
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:42:01Z",
+  "generated_at": "2026-12-22T20:46:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -50,7 +50,7 @@
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "neutrinopc"
           ]
@@ -110,14 +110,15 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v103.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Heavenly Demon P...",
-            "_Phantom_ERROR"
+            "_Phantom_ERROR",
+            "WooK???????"
           ]
         },
         {

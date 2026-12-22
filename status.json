@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:27:08Z",
+  "generated_at": "2026-12-22T21:32:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -29,7 +29,7 @@
           "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -49,14 +49,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v103.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v103.5)",
@@ -84,7 +82,7 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
         },
@@ -282,6 +280,14 @@
           "players": []
         },
         {
+          "name": "BlackWire - Valguero - PVE - (v103.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
           "name": "BlackWire - The Center - PVP - (v103.5)",
           "online": true,
           "players_current": 0,
@@ -291,20 +297,11 @@
         },
         {
           "name": "BlackWire - Genesis 1 - PVP - (v103.5)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-22T21:17:05Z",
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v103.5)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "players": []
+          "names_hidden": true
         }
       ]
     },

@@ -109,27 +109,25 @@
       "name": "BlackWire - Mod Test Map - (v103.5)"
     },
     {
+      "service_id": "17801131",
+      "name": "BlackWire - Valguero - PVE - (v103.5)"
+    },
+    {
       "service_id": "18111211",
       "name": "BlackWire - The Center - PVP - (v103.5)"
     },
     {
       "service_id": "19826461",
       "name": "BlackWire - Genesis 1 - PVP - (v103.5)"
-    },
-    {
-      "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v103.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 20450377,
+    "offset": 20453726,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 20450377,
+    "log_size": 20453726,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:BlackWire - Genesis 1 - PVP - (v103.5)": "2026-12-22T21:17:05Z"
-  }
+  "offline_since": {}
 }

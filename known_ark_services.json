@@ -2,7 +2,7 @@
   "ark_servers": [
     {
       "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v104.5)"
+      "name": "BlackWire - Ragnarok - PVE - (v104.11)"
     },
     {
       "service_id": "17801131",
@@ -14,7 +14,7 @@
     },
     {
       "service_id": "18111097",
-      "name": "BlackWire - Dragontopia - PVP - (v104.5)"
+      "name": "BlackWire - Dragontopia - PVP - (v104.11)"
     },
     {
       "service_id": "18111130",
@@ -42,7 +42,7 @@
     },
     {
       "service_id": "18497059",
-      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.5)"
+      "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.11)"
     },
     {
       "service_id": "18638510",
@@ -86,7 +86,7 @@
     },
     {
       "service_id": "18860204",
-      "name": "BlackWire - Scorched Earth - PVE - (v104.5)"
+      "name": "BlackWire - Scorched Earth - PVE - (v104.11)"
     },
     {
       "service_id": "18863102",
@@ -94,7 +94,7 @@
     },
     {
       "service_id": "19072757",
-      "name": "BlackWire - Lost Colony - PVE - (v104.5)"
+      "name": "BlackWire - Lost Colony - PVE - (v104.11)"
     },
     {
       "service_id": "19368770",
@@ -122,15 +122,14 @@
     }
   ],
   "dragonwilds": {
-    "offset": 20961621,
+    "offset": 20964970,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 20961621,
+    "log_size": 20964970,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Astraeos - PVE - (v104.5)": "2026-12-23T10:07:16Z",
-    "ark:BlackWire - The Island - PVE - (v104.5)": "2026-12-23T10:07:16Z"
+    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v104.5)": "2026-12-23T10:12:12Z"
   }
 }

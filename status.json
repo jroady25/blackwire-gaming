@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:37:03Z",
+  "generated_at": "2026-12-23T20:42:11Z",
   "servers": {
     "ark": {
       "servers": [
@@ -20,7 +20,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 0,
           "players": [
             "DriftNalg"
           ]
@@ -64,11 +64,11 @@
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
-            "ThatMcHaggis",
             "leosheldon22",
-            "BillDennis"
+            "BillDennis",
+            "ThatMcHaggis"
           ]
         },
         {
@@ -341,9 +341,11 @@
           "name": "Palworld Armageddon",
           "service_id": "20122510",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 12,
-          "players": [],
+          "players": [
+            "jana_mew"
+          ],
           "map": null
         }
       ]

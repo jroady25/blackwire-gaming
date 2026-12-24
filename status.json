@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T10:16:59Z",
+  "generated_at": "2026-12-24T10:21:57Z",
   "servers": {
     "ark": {
       "servers": [
         {
-          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.11)",
+          "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -22,6 +22,16 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v104.13)",
@@ -94,6 +104,16 @@
           "names_hidden": true
         },
         {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
           "name": "BlackWire - Lost Colony - PVP - (v104.5)",
           "online": true,
           "players_current": 0,
@@ -104,7 +124,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.11)",
+          "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -278,22 +298,6 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-24T09:32:01Z"
-        },
-        {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.11)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v104.11)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
         }
       ]
     },

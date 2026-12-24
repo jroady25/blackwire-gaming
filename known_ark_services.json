@@ -5,6 +5,10 @@
       "name": "BlackWire - Ragnarok - PVE - (v104.13)"
     },
     {
+      "service_id": "17801131",
+      "name": "BlackWire - Valguero - PVE - (v104.13)"
+    },
+    {
       "service_id": "18012721",
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)"
     },
@@ -115,18 +119,14 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v104.13)"
-    },
-    {
-      "service_id": "17801131",
-      "name": "BlackWire - Valguero - PVE - (v104.11)"
     }
   ],
   "dragonwilds": {
-    "offset": 22075320,
+    "offset": 22078669,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 22075320,
+    "log_size": 22078669,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

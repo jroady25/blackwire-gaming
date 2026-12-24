@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:52:16Z",
+  "generated_at": "2026-12-24T04:57:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,12 +16,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.11)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.11)",
@@ -46,15 +48,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v104.11)",
           "online": true,
-          "players_current": 3,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "vikings10932",
-            "DriftNalg",
-            "legendx12x"
+            "vikings10932"
           ]
         },
         {
@@ -182,26 +182,25 @@
         {
           "name": "BlackWire - Event Map - (v104.11)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "Arigatu1"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.5)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Bobynbaby69",
-            "Harru"
+            "Harru",
+            "legendx12x"
           ]
         },
         {

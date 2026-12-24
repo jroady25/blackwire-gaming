@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-24T13:52:02Z",
+  "generated_at": "2026-12-24T13:57:08Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "spudnick2035"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
@@ -316,11 +318,9 @@
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 16,
-          "players": [
-            "Gbrial"
-          ],
+          "players": [],
           "map": null
         },
         {

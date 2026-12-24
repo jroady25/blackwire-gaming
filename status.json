@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:37:16Z",
+  "generated_at": "2026-12-24T14:42:09Z",
   "servers": {
     "ark": {
       "servers": [
@@ -22,10 +22,12 @@
         {
           "name": "Valguero \u2014 PVE",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 0,
           "map": null,
-          "players": []
+          "players": [
+            "DriftNalg"
+          ]
         },
         {
           "name": "Astraeos \u2014 PVE",
@@ -85,83 +87,103 @@
           "names_hidden": true
         },
         {
-          "name": "Svartalfheim \u2014 PVE (JKRZ)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 0,
-          "map": null,
-          "offline_since": "2026-12-24T14:37:16Z"
-        },
-        {
-          "name": "Forglar 1 \u2014 PVE (JKRZ)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 0,
-          "map": null,
-          "offline_since": "2026-12-24T14:37:16Z"
-        },
-        {
-          "name": "Scorched Earth \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Astraeos - PVP - (v104.5)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Valguero - PVP - (v104.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - Scorched Earth - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "ScorchedEarth_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "Abberation \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Abberation - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "Aberration_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "Lost Colony \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Lost Colony - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "LostColony_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "Forglar 2 \u2014 PVE (JKRZ)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 0,
-          "map": null,
-          "offline_since": "2026-12-24T14:37:16Z"
-        },
-        {
-          "name": "The Island \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Extinction - PVP - (v104.5)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "Extinction_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Island - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "TheIsland_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "The Center \u2014 PVE (JKRZ)",
+          "name": "BlackWire - The Center - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "TheCenter_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "Genesis 1 \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Genesis 1 - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
-          "name": "Bjarnheim \u2014 PVE (JKRZ)",
+          "name": "BlackWire - Bjarnheim - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
-          "players_max": 0,
-          "map": null,
+          "players_max": 20,
+          "map": "Bjarnheim_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         }
       ]

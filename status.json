@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:11:56Z",
+  "generated_at": "2026-12-24T09:16:56Z",
   "servers": {
     "ark": {
       "servers": [
@@ -286,20 +286,20 @@
           "players": []
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2026-12-24T08:46:54Z"
-        },
-        {
           "name": "BlackWire - Valguero - PVE - (v104.11)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-24T08:57:16Z"
+        },
+        {
+          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
+          "online": false,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "offline_since": "2026-12-24T08:46:54Z"
         }
       ]
     },

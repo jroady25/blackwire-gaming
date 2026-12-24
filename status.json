@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:12:06Z",
+  "generated_at": "2026-12-24T10:16:59Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,8 +9,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v104.13)",
@@ -23,22 +24,13 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v104.11)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
-        },
-        {
-          "name": "BlackWire - Extinction - PVE - (v104.11)",
+          "name": "BlackWire - Extinction - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -102,16 +94,6 @@
           "names_hidden": true
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.11)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
-        },
-        {
           "name": "BlackWire - Lost Colony - PVP - (v104.5)",
           "online": true,
           "players_current": 0,
@@ -123,13 +105,13 @@
         },
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.11)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-24T10:12:06Z"
+          "players": []
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v104.13)",
@@ -152,13 +134,14 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Event Map - (v104.11)",
+          "name": "BlackWire - Event Map - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.5)",
@@ -201,7 +184,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Abberation - PVE - (v104.11)",
+          "name": "BlackWire - Abberation - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -231,7 +214,7 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - The Island - PVE - (v104.11)",
+          "name": "BlackWire - The Island - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -241,22 +224,24 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Center - PVE - (v104.11)",
+          "name": "BlackWire - The Center - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "TheCenter_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
-          "name": "BlackWire - Genesis 1 - PVE - (v104.11)",
+          "name": "BlackWire - Genesis 1 - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v104.13)",
@@ -293,6 +278,22 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-24T09:32:01Z"
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.11)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v104.11)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:56:54Z",
+  "generated_at": "2026-12-24T10:02:01Z",
   "servers": {
     "ark": {
       "servers": [
@@ -15,12 +15,13 @@
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v104.11)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
+          "offline_since": "2026-12-24T10:02:01Z",
           "names_hidden": true
         },
         {
@@ -137,12 +138,13 @@
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v104.11)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 26,
           "map": "Genesis_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
+          "offline_since": "2026-12-24T10:02:01Z",
           "names_hidden": true
         },
         {
@@ -217,13 +219,13 @@
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v104.11)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-24T10:02:01Z"
         },
         {
           "name": "BlackWire - Extinction - PVP - (v104.5)",
@@ -267,13 +269,13 @@
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v104.11)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Bjarnheim_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-24T10:02:01Z"
         },
         {
           "name": "BlackWire - Mod Test Map - (v104.11)",
@@ -286,7 +288,7 @@
           "players": []
         },
         {
-          "name": "BlackWire - Valguero - PVE - (v104.11)",
+          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -294,7 +296,7 @@
           "offline_since": "2026-12-24T09:32:01Z"
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
+          "name": "BlackWire - Valguero - PVE - (v104.11)",
           "online": false,
           "players_current": 0,
           "players_max": 20,

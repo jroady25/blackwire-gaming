@@ -101,10 +101,6 @@
       "name": "BlackWire - Extinction - PVP - (v104.5)"
     },
     {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v104.13)"
-    },
-    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v104.13)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "20100016",
       "name": "BlackWire - Mod Test Map - (v104.13)"
+    },
+    {
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v104.13)"
     }
   ],
   "dragonwilds": {
-    "offset": 22126381,
+    "offset": 22129924,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 22126381,
+    "log_size": 22129924,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {}

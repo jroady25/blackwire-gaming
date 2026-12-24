@@ -93,10 +93,6 @@
       "name": "BlackWire - Extinction - PVP - (v104.5)"
     },
     {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v104.13)"
-    },
-    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v104.13)"
     },
@@ -113,24 +109,28 @@
       "name": "BlackWire - Mod Test Map - (v104.13)"
     },
     {
+      "service_id": "17681860",
+      "name": "BlackWire - Ragnarok - PVE - (v104.11)"
+    },
+    {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v104.11)"
     },
     {
-      "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v104.11)"
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v104.13)"
     }
   ],
   "dragonwilds": {
-    "offset": 22038137,
+    "offset": 22041680,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 22038137,
+    "log_size": 22041680,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Valguero - PVE - (v104.11)": "2026-12-24T09:32:01Z",
-    "ark:BlackWire - Ragnarok - PVE - (v104.11)": "2026-12-24T09:32:01Z"
+    "ark:BlackWire - Ragnarok - PVE - (v104.11)": "2026-12-24T09:32:01Z",
+    "ark:BlackWire - Valguero - PVE - (v104.11)": "2026-12-24T09:32:01Z"
   }
 }

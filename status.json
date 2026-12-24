@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:26:58Z",
+  "generated_at": "2026-12-24T12:32:16Z",
   "servers": {
     "ark": {
       "servers": [
@@ -166,13 +166,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.5)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
-            "Bobynbaby69"
+            "Bobynbaby69",
+            "Maolany"
           ]
         },
         {
@@ -277,16 +278,16 @@
         },
         {
           "name": "BlackWire - Mod Test Map - (v104.11)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-24T12:26:58Z"
+          "players": []
         },
         {
-          "name": "BlackWire - Valguero - PVE - (v104.11)",
+          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
@@ -294,7 +295,7 @@
           "offline_since": "2026-12-24T09:32:01Z"
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
+          "name": "BlackWire - Valguero - PVE - (v104.11)",
           "online": false,
           "players_current": 0,
           "players_max": 20,

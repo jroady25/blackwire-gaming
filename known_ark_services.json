@@ -93,10 +93,6 @@
       "name": "BlackWire - Extinction - PVP - (v104.5)"
     },
     {
-      "service_id": "19368830",
-      "name": "BlackWire - The Island - PVE - (v104.13)"
-    },
-    {
       "service_id": "19377800",
       "name": "BlackWire - The Center - PVE - (v104.13)"
     },
@@ -119,14 +115,18 @@
     {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v104.11)"
+    },
+    {
+      "service_id": "19368830",
+      "name": "BlackWire - The Island - PVE - (v104.13)"
     }
   ],
   "dragonwilds": {
-    "offset": 21971449,
+    "offset": 21974992,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 21971449,
+    "log_size": 21974992,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {

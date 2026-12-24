@@ -1,8 +1,18 @@
 {
-  "generated_at": "2026-12-24T13:32:00Z",
+  "generated_at": "2026-12-24T13:37:00Z",
   "servers": {
     "ark": {
       "servers": [
+        {
+          "name": "BlackWire - Ragnarok - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
           "online": true,
@@ -26,12 +36,14 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Whiteninja090"
+          ]
         },
         {
           "name": "BlackWire - Extinction - PVE - (v104.13)",
@@ -284,20 +296,15 @@
           "players": []
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v104.11)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
           "name": "BlackWire - Valguero - PVE - (v104.11)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": null,
-          "players": []
+          "players": [
+            "leosheldon22",
+            "BillDennis"
+          ]
         }
       ]
     },

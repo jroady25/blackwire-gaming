@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:22:16Z",
+  "generated_at": "2026-12-24T22:27:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -273,12 +273,14 @@
         {
           "name": "BlackWire - The Center - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheCenter_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "MCanha"
+          ]
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.13)",

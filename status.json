@@ -1,29 +1,34 @@
 {
-  "generated_at": "2026-12-25T22:17:00Z",
+  "generated_at": "2026-12-25T22:22:04Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 3,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 3,
           "players": [
-            "utu_doughboy420"
+            "utu_doughboy420",
+            "spudnick2035",
+            "mystic_gengar1"
           ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 2,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "BillDennis",
+            "ThatMcHaggis"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
@@ -196,15 +201,14 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.13)",
           "online": true,
-          "players_current": 3,
+          "players_current": 2,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
             "Harru",
-            "Maolany",
-            "mystic_gengar1"
+            "Maolany"
           ]
         },
         {
@@ -270,15 +274,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "BillDennis",
-            "ThatMcHaggis"
-          ]
+          "nitrado_count": 1,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v104.13)",

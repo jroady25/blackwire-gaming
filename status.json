@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:01:58Z",
+  "generated_at": "2026-12-25T21:07:05Z",
   "servers": {
     "ark": {
       "servers": [
@@ -58,14 +58,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "neutrinopc"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v104.5)",

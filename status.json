@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:22:03Z",
+  "generated_at": "2026-12-25T23:27:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,15 +19,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "BillDennis",
-            "ThatMcHaggis"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",

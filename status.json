@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:27:11Z",
+  "generated_at": "2026-12-25T04:31:58Z",
   "servers": {
     "ark": {
       "servers": [
@@ -191,7 +191,7 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.13)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
@@ -199,8 +199,7 @@
           "players": [
             "Aphrodite",
             "Harru",
-            "Zaacattack990",
-            "LeeDDT"
+            "Zaacattack990"
           ]
         },
         {
@@ -320,11 +319,11 @@
         {
           "name": "Palworld Golden Aces",
           "service_id": "17667688",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-25T04:27:11Z"
+          "players": [],
+          "map": null
         },
         {
           "name": "Palworld Limitless PVP",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:22:01Z",
+  "generated_at": "2026-12-25T11:27:08Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,6 +9,16 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Valguero - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
@@ -293,14 +303,6 @@
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Valguero - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
           "players": []
         }
       ]

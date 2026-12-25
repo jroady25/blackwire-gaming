@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:16:58Z",
+  "generated_at": "2026-12-25T04:22:02Z",
   "servers": {
     "ark": {
       "servers": [
@@ -109,12 +109,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "miclebia"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v104.5)",
@@ -189,14 +191,15 @@
         {
           "name": "BlackWire - Dragontopia - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 3,
           "players": [
             "Aphrodite",
-            "Harru"
+            "Harru",
+            "Zaacattack990"
           ]
         },
         {

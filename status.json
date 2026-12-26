@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:06:29Z",
+  "generated_at": "2026-12-26T21:11:24Z",
   "servers": {
     "ark": {
       "servers": [
@@ -140,11 +140,13 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Ragnarok - PVE - (v104.13)",
+          "name": "BlackWire - Genesis 1 - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
-          "map": null,
+          "map": "Genesis_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
           "players": []
         },
         {
@@ -157,20 +159,20 @@
           "names_hidden": true
         },
         {
+          "name": "BlackWire - Ragnarok - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-26T21:01:43Z"
-        },
-        {
-          "name": "BlackWire - Genesis 1 - PVP - (v104.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "names_hidden": true
         }
       ]
     },

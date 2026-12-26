@@ -25,10 +25,6 @@
       "name": "BlackWire - Extinction - PVE - (v104.13)"
     },
     {
-      "service_id": "18111202",
-      "name": "BlackWire - Scorched Earth - PVP - (v104.5)"
-    },
-    {
       "service_id": "18111211",
       "name": "BlackWire - The Center - PVP - (v104.5)"
     },
@@ -67,6 +63,10 @@
     {
       "service_id": "19826461",
       "name": "BlackWire - Genesis 1 - PVP - (v104.5)"
+    },
+    {
+      "service_id": "18111202",
+      "name": "BlackWire - Scorched Earth - PVP - (v104.5)"
     }
   ],
   "dragonwilds": {
@@ -77,5 +77,7 @@
     "log_size": 24247010,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {}
+  "offline_since": {
+    "ark:BlackWire - Scorched Earth - PVP - (v104.5)": "2026-12-26T20:31:28Z"
+  }
 }

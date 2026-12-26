@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:17:13Z",
+  "generated_at": "2026-12-26T10:22:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -154,15 +154,6 @@
           "players": []
         },
         {
-          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
-          "online": true,
-          "players_current": 2,
-          "players_max": 26,
-          "map": "Dragontopia_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 2
-        },
-        {
           "name": "BlackWire - Astraeos - PVP - (v104.5)",
           "online": true,
           "players_current": 0,
@@ -273,20 +264,31 @@
           "players": []
         },
         {
-          "name": "BlackWire - Astraeos - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-26T10:17:13Z"
+        },
+        {
+          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
+          "online": true,
+          "players_current": 2,
+          "players_max": 26,
+          "map": null,
+          "players": [
+            "Maolany",
+            "Harru"
+          ]
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
         },
         {
           "name": "BlackWire - Extinction - PVE - (v104.13)",

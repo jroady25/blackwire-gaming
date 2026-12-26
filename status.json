@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:27:02Z",
+  "generated_at": "2026-12-26T19:29:00Z",
   "servers": {
     "ark": {
       "servers": [
@@ -186,72 +186,10 @@
       ]
     },
     "palworld": {
-      "servers": [
-        {
-          "name": "Palworld Golden Aces",
-          "service_id": "17667688",
-          "online": true,
-          "players_current": 0,
-          "players_max": 16,
-          "players": [],
-          "map": null
-        },
-        {
-          "name": "Palworld Limitless PVP",
-          "service_id": "19733590",
-          "online": false,
-          "players_current": 0,
-          "players_max": 16,
-          "map": null,
-          "offline_since": "2026-12-26T18:47:09Z",
-          "names_hidden": true
-        },
-        {
-          "name": "Palworld Armageddon",
-          "service_id": "20122510",
-          "online": true,
-          "players_current": 0,
-          "players_max": 12,
-          "players": [],
-          "map": null
-        }
-      ]
+      "servers": []
     },
     "once_human": {
-      "servers": [
-        {
-          "name": "Manibus",
-          "online": true,
-          "players_current": null,
-          "players_max": 20
-        },
-        {
-          "name": "Endless Dreams",
-          "online": true,
-          "players_current": null,
-          "players_max": 20
-        },
-        {
-          "name": "Isles of the Abyss",
-          "online": true,
-          "players_current": null,
-          "players_max": 20
-        }
-      ]
-    },
-    "dragonwilds": {
-      "label": "Runescape: Dragonwilds",
-      "servers": [
-        {
-          "service_id": "19957897",
-          "name": "Runescape: Dragonwilds",
-          "online": true,
-          "players_current": 0,
-          "players_max": 6,
-          "map": null,
-          "players": []
-        }
-      ]
+      "servers": []
     }
   }
 }

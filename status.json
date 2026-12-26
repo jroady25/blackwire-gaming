@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:46:23Z",
+  "generated_at": "2026-12-26T20:51:43Z",
   "servers": {
     "ark": {
       "servers": [
@@ -76,14 +76,13 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Island - PVP - (v104.5)",
-          "online": false,
+          "name": "BlackWire - Aberration - PVP - (v104.5)",
+          "online": true,
           "players_current": 0,
           "players_max": 20,
-          "map": "TheIsland_WP",
+          "map": "Aberration_WP",
           "count_source": "nitrado",
           "nitrado_count": 0,
-          "offline_since": "2026-12-26T20:41:25Z",
           "names_hidden": true
         },
         {
@@ -93,7 +92,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "_Phantom_ERROR"
           ]
@@ -119,16 +118,6 @@
           "players": [
             "avega101"
           ]
-        },
-        {
-          "name": "BlackWire - Lost Colony - PVP - (v104.5)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "LostColony_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
         },
         {
           "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)",
@@ -161,12 +150,12 @@
           "names_hidden": true
         },
         {
-          "name": "BlackWire - Aberration - PVP - (v104.5)",
+          "name": "BlackWire - Lost Colony - PVP - (v104.5)",
           "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": null,
-          "offline_since": "2026-12-26T20:46:23Z",
+          "offline_since": "2026-12-26T20:51:43Z",
           "names_hidden": true
         },
         {
@@ -176,6 +165,14 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-26T20:36:33Z",
+          "names_hidden": true
+        },
+        {
+          "name": "BlackWire - The Island - PVP - (v104.5)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
           "names_hidden": true
         }
       ]

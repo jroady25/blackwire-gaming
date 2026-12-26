@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:57:09Z",
+  "generated_at": "2026-12-26T10:02:03Z",
   "servers": {
     "ark": {
       "servers": [
@@ -35,22 +35,14 @@
         },
         {
           "name": "BlackWire - Dragontopia - PVP - (v104.13)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 26,
           "map": "Dragontopia_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "names_hidden": true
-        },
-        {
-          "name": "BlackWire - Extinction - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Extinction_WP",
           "count_source": "nitrado",
-          "nitrado_count": 0
+          "nitrado_count": 0,
+          "offline_since": "2026-12-26T10:02:03Z",
+          "names_hidden": true
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v104.5)",
@@ -146,12 +138,13 @@
         },
         {
           "name": "BlackWire - The Fractured Seas - Rp - PVP - (v104.13)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 26,
           "map": "Genesis_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
+          "offline_since": "2026-12-26T10:02:03Z",
           "names_hidden": true
         },
         {
@@ -229,13 +222,13 @@
         },
         {
           "name": "BlackWire - Lost Colony - PVE - (v104.13)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "LostColony_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-26T10:02:03Z"
         },
         {
           "name": "BlackWire - Extinction - PVP - (v104.5)",
@@ -279,13 +272,13 @@
         },
         {
           "name": "BlackWire - Bjarnheim - PVE - (v104.13)",
-          "online": true,
+          "online": false,
           "players_current": 0,
           "players_max": 20,
           "map": "Bjarnheim_WP",
-          "count_source": "rcon",
+          "count_source": "nitrado",
           "nitrado_count": 0,
-          "players": []
+          "offline_since": "2026-12-26T10:02:03Z"
         },
         {
           "name": "BlackWire - Mod Test Map - (v104.13)",
@@ -304,6 +297,14 @@
           "players_max": 20,
           "map": null,
           "offline_since": "2026-12-26T09:57:09Z"
+        },
+        {
+          "name": "BlackWire - Extinction - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
         }
       ]
     },

@@ -97,10 +97,6 @@
       "name": "BlackWire - Lost Colony - PVE - (v104.13)"
     },
     {
-      "service_id": "19368770",
-      "name": "BlackWire - Extinction - PVP - (v104.5)"
-    },
-    {
       "service_id": "19368830",
       "name": "BlackWire - The Island - PVE - (v104.13)"
     },
@@ -117,17 +113,20 @@
       "name": "BlackWire - Bjarnheim - PVE - (v104.13)"
     },
     {
-      "service_id": "20100016",
-      "name": "BlackWire - Mod Test Map - (v104.13)"
+      "service_id": "19368770",
+      "name": "BlackWire - Extinction - PVP - (v104.5)"
     }
   ],
   "dragonwilds": {
-    "offset": 24217593,
+    "offset": 24220747,
     "online": {},
     "last_accept": null,
     "pending_name": null,
-    "log_size": 24217593,
+    "log_size": 24220747,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {}
+  "offline_since": {
+    "ark:BlackWire - Extinction - PVP - (v104.5)": "2026-12-26T18:47:09Z",
+    "palworld:19733590": "2026-12-26T18:47:09Z"
+  }
 }

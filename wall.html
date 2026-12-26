@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>BlackWire — Network Wall</title>
 <meta name="theme-color" content="#0a0706">
-<meta name="description" content="Live status of every BlackWire server: who's online right now across ARK, Palworld and Dragonwilds.">
+<meta name="description" content="Live status of every BlackWire server: who's online right now across the BlackWire ARK cluster.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BlackWire Gaming">
 <meta property="og:title" content="BlackWire Network Wall">
-<meta property="og:description" content="Live status of every BlackWire server: who's online right now across ARK, Palworld and Dragonwilds.">
+<meta property="og:description" content="Live status of every BlackWire server: who's online right now across the BlackWire ARK cluster.">
 <meta property="og:image" content="https://blackwiregaming.com/assets/og-wall.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://blackwiregaming.com/wall.html">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="BlackWire Network Wall">
-<meta name="twitter:description" content="Live status of every BlackWire server: who's online right now across ARK, Palworld and Dragonwilds.">
+<meta name="twitter:description" content="Live status of every BlackWire server: who's online right now across the BlackWire ARK cluster.">
 <meta name="twitter:image" content="https://blackwiregaming.com/assets/og-wall.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -725,7 +725,7 @@ section.zone{
     </div>
 
     <div class="col side">
-      <section class="zone">
+      <section class="zone" id="pal-zone" style="display:none">
         <div class="zone-head">
           <h2>Palworld</h2>
           <div class="meta"><b id="pal-up">0</b>/<span id="pal-total">0</span></div>
@@ -767,7 +767,7 @@ section.zone{
   /* Last known payload, so a single failed fetch doesn't blank the wall.
      Seeded with a snapshot to keep the board populated on first paint
      and in any preview where the fetch can't reach the live file. */
-  var SNAPSHOT = {"generated_at":null,"servers":{"ark":{"servers":[{"name":"BlackWire - Ragnarok - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP","players":[]},{"name":"BlackWire - Valguero - PVE - (v94.35)","online":true,"players_current":1,"players_max":20,"map":"Valguero_WP","players":["TUBBS TADL"]},{"name":"BlackWire Dr. Grant's Paleo Ark - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Astraeos_WP","players":[]},{"name":"BlackWire - Astraeos - PVE - (v94.35)","online":true,"players_current":1,"players_max":20,"map":"Astraeos_WP","players":["Bretty Wat"]},{"name":"BlackWire - Extinction - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Extinction_WP"},{"name":"BlackWire - Saiyan Legacy - PVP - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Extinction_WP","names_hidden":true},{"name":"Blackwire - Astraeos - Primal Chaos - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Astraeos_WP","players":[]},{"name":"Blackwire - Ragnarok - Jurassic Awakening - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP"},{"name":"BlackWire - The Fractured Seas - Rp - (v94.35)","online":true,"players_current":0,"players_max":26,"map":"Genesis_WP","players":[]},{"name":"BlackWire - Decended - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP","players":[]},{"name":"BlackWire (JKRZ) - Event Map - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"TheIsland_WP","players":[]},{"name":"BlackWire Limited(JKRZ) - Island SOTF - PVP - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"TheIsland_WP","names_hidden":true},{"name":"BlackWire (JKRZ) - Svartalfheim - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Svartalfheim_WP"},{"name":"BlackWire (JKRZ) - Forglar 1 - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Forglar_WP","players":[]},{"name":"BlackWire (JKRZ) -Scorched Earth - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"ScorchedEarth_WP","players":[]},{"name":"BlackWire (JKRZ) - Abberation - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Aberration_WP","players":[]},{"name":"BlackWire (JKRZ) - Lost Colony - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"LostColony_WP","players":[]},{"name":"Blackwire (JKRZ) - Forglar 2 - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Forglar2_WP","players":[]},{"name":"BlackWire (JKRZ) - The Island - PVE - (v94.35)","online":true,"players_current":1,"players_max":20,"map":"TheIsland_WP","players":["nasty_magician2"]},{"name":"BlackWire (JKRZ) - The Center - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"TheCenter_WP","players":[]},{"name":"BlackWire (JKRZ) - Genesis 1 - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Genesis_WP","players":[]},{"name":"BlackWire (JKRZ) - Bjarnheim - PVE - (v94.35)","online":true,"players_current":0,"players_max":20,"map":"Bjarnheim_WP","players":[]},{"name":"BlackWire - Ragnarok - PVP - (v94.35)","online":false,"players_current":0,"players_max":20,"map":null,"names_hidden":true},{"name":"BlackWire - The Island - PVP - (v94.35)","online":false,"players_current":0,"players_max":20,"map":null,"names_hidden":true}]},"palworld":{"servers":[{"name":"Palworld Server 1","online":true,"players_current":0,"players_max":16,"players":[],"map":null},{"name":"Palworld Server 2","online":true,"players_current":0,"players_max":16,"players":[],"map":null}]},"once_human":{"servers":[{"name":"Manibus","online":true,"players_current":null,"players_max":20},{"name":"Endless Dreams","online":true,"players_current":null,"players_max":20},{"name":"Isles of the Abyss","online":true,"players_current":null,"players_max":20}]},"dragonwilds":{"label":"Runescape: Dragonwilds","servers":[{"service_id":"19957897","name":"Runescape: Dragonwilds","online":true,"players_current":0,"players_max":6,"map":null,"players":[]}]}}};
+  var SNAPSHOT = {"generated_at":null,"servers":{"ark":{"servers":[{"name":"BlackWire - Ragnarok - PVE - (v104.13)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP","count_source":"rcon","nitrado_count":1,"players":[]},{"name":"BlackWire - Valguero - PVE - (v104.13)","online":true,"players_current":1,"players_max":20,"map":"Valguero_WP","count_source":"rcon","nitrado_count":0,"players":["DriftNalg"]},{"name":"BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)","online":true,"players_current":0,"players_max":20,"map":"Astraeos_WP","count_source":"rcon","nitrado_count":0,"players":[]},{"name":"BlackWire - Dragontopia - PVP - (v104.13)","online":true,"players_current":0,"players_max":26,"map":"Dragontopia_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - Astraeos - PVE - (v104.13)","online":true,"players_current":1,"players_max":20,"map":"Astraeos_WP","count_source":"rcon","nitrado_count":2,"players":["Whiteninja090"]},{"name":"BlackWire - Extinction - PVE - (v104.13)","online":true,"players_current":0,"players_max":20,"map":"Extinction_WP","count_source":"rcon","nitrado_count":0,"players":[]},{"name":"BlackWire - Scorched Earth - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"ScorchedEarth_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - The Center - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"TheCenter_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - The Island - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"TheIsland_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - Aberration - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"Aberration_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)","online":true,"players_current":2,"players_max":20,"map":"Ragnarok_WP","count_source":"rcon","nitrado_count":2,"players":["Heavenly Demon P...","_Phantom_ERROR"]},{"name":"BlackWire - Ragnarok - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)","online":true,"players_current":0,"players_max":20,"map":"Astraeos_WP","count_source":"rcon","nitrado_count":0,"players":[]},{"name":"BlackWire - Lost Colony - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"LostColony_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)","online":true,"players_current":0,"players_max":20,"map":"Ragnarok_WP","count_source":"rcon","nitrado_count":0,"players":[]},{"name":"BlackWire - The Fractured Seas - Rp - PVP - (v104.13)","online":true,"players_current":0,"players_max":26,"map":"Genesis_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true},{"name":"BlackWire - Genesis 1 - PVP - (v104.5)","online":true,"players_current":0,"players_max":20,"map":"Genesis_WP","count_source":"rcon","nitrado_count":0,"names_hidden":true}]}}};
 
   var el = function(id){ return document.getElementById(id); };
 
@@ -1090,9 +1090,17 @@ section.zone{
     el('pvp-grid').innerHTML = pvp.map(function(s){ return plate(s, false); }).join('');
     el('pvp-zone').style.display = pvp.length ? '' : 'none';
     el('pal-grid').innerHTML = pal.map(function(s){ return plate(s, false); }).join('');
+    el('pal-zone').style.display = pal.length ? '' : 'none';
 
     var ta = tally(ark), tv = tally(pvp), tp = tally(pal);
     var extra = renderExtraZones(g);
+    /* No Palworld and no other game: give the ARK board the full width. */
+    var side = document.querySelector('.col.side');
+    if(side){
+      var sideEmpty = !pal.length && !extra.length;
+      side.style.display = sideEmpty ? 'none' : '';
+      side.parentElement.style.gridTemplateColumns = sideEmpty ? 'minmax(0,1fr)' : '';
+    }
 
     el('ark-up').textContent     = ta.up;
     el('ark-total').textContent  = ta.total;

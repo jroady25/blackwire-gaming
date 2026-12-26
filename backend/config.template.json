@@ -4,6 +4,8 @@
   "auto_discover_ark": true,
   "auto_discover_name_filter": "blackwire",
   "auto_discover_exclude_ids": [],
+  "auto_discover_palworld": false,
+  "auto_discover_other_exclude_ids": ["19957897", "17667688", "19733590", "20122510"],
   "ark_servers": [
     {"service_id": "18012721", "name": "Event Map — Club Ark"},
     {"service_id": "17681860", "name": "Ragnarok — PVE", "host": "31.214.196.38", "rcon_port": 11010},
@@ -12,30 +14,9 @@
     {"service_id": "18111154", "name": "Extinction — PVE", "host": "31.214.196.62", "rcon_port": 12360},
     {"service_id": "18667313", "name": "Astraeos — Primal Chaos", "host": "85.190.136.157", "rcon_port": 11470},
     {"service_id": "18863471", "name": "Ragnarok — Jurassic Awakening", "host": "31.214.196.81", "rcon_port": 11070},
-    {"service_id": "19826461", "name": "Decended — PVE", "host": "217.114.196.23", "rcon_port": 11420},
-    {"service_id": "18357526", "name": "Event Map (JKRZ)", "host": "85.190.136.145", "rcon_port": 11060},
-    {"service_id": "18357580", "name": "Island SOTF — PVP (Limited/JKRZ)", "host": "31.214.239.29", "rcon_port": 11430},
-    {"service_id": "18610040", "name": "Svartalfheim — PVE (JKRZ)", "host": "31.214.196.124", "rcon_port": 11510},
-    {"service_id": "18859910", "name": "Forglar 1 — PVE (JKRZ)", "host": "85.190.136.229", "rcon_port": 11370},
-    {"service_id": "18860204", "name": "Scorched Earth — PVE (JKRZ)", "host": "31.214.196.78", "rcon_port": 11730},
-    {"service_id": "18863102", "name": "Abberation — PVE (JKRZ)", "host": "31.214.196.84", "rcon_port": 11920},
-    {"service_id": "19072757", "name": "Lost Colony — PVE (JKRZ)", "host": "85.190.136.250", "rcon_port": 11660},
-    {"service_id": "19368770", "name": "Forglar 2 — PVE (JKRZ)", "host": "31.214.239.94", "rcon_port": 11520},
-    {"service_id": "19368830", "name": "The Island — PVE (JKRZ)", "host": "31.214.196.46", "rcon_port": 11110},
-    {"service_id": "19377800", "name": "The Center — PVE (JKRZ)", "host": "31.214.239.62", "rcon_port": 11100},
-    {"service_id": "19426823", "name": "Genesis 1 — PVE (JKRZ)", "host": "31.214.196.31", "rcon_port": 11160},
-    {"service_id": "19466842", "name": "Bjarnheim — PVE (JKRZ)", "host": "31.214.239.74", "rcon_port": 11350}
+    {"service_id": "19826461", "name": "Decended — PVE", "host": "217.114.196.23", "rcon_port": 11420}
   ],
 
-  "palworld_servers": [
-    {"service_id": "17667688", "name": "Palworld Golden Aces", "host": "95.156.213.85", "rest_api_port": 17093, "username": "admin", "players_max": 16},
-    {"service_id": "19733590", "name": "Palworld Limitless PVP", "host": "170.23.78.90", "rest_api_port": 17103, "username": "admin", "players_max": 16},
-    {"service_id": "20122510", "name": "Palworld Armageddon", "username": "admin", "players_max": 12}
-  ],
-
-    "once_human_servers": [
-    {"name": "Manibus", "host": "", "query_port": 27016, "players_max": 20},
-    {"name": "Endless Dreams", "host": "", "query_port": 27016, "players_max": 20},
-    {"name": "Isles of the Abyss", "host": "", "query_port": 27016, "players_max": 20}
-    ]
+  "palworld_servers": [],
+  "once_human_servers": []
 }

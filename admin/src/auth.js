@@ -79,13 +79,33 @@ export async function verifySignedToken(env, token) {
   }
 }
 
+// Only these Discord accounts may use the panel, whatever roles anyone else
+// holds. ADMIN_USER_IDS (comma-separated Discord user IDs) overrides the
+// default when set on the Worker. Default: Sapper only (2026-12-26).
+const DEFAULT_ADMIN_USER_IDS = ["575446211335815168"];
+
+export function adminUserIds(env) {
+  const fromEnv = String(env.ADMIN_USER_IDS || "").split(",").map((value) => value.trim()).filter(Boolean);
+  return fromEnv.length ? fromEnv : DEFAULT_ADMIN_USER_IDS;
+}
+
+// Checked on every request, so a session issued before a person was taken
+// off the list stops working at once. Password sessions carry no Discord ID
+// and are refused unless ALLOW_PASSWORD_LOGIN is "1" on the Worker.
+function sessionAllowed(env, payload) {
+  if (payload.v === "discord") return adminUserIds(env).includes(String(payload.id || ""));
+  if (payload.v === "password") return String(env.ALLOW_PASSWORD_LOGIN || "") === "1";
+  return false;
+}
+
 export async function readSession(env, request) {
   const cookie = request.headers.get("Cookie") || "";
   const match = cookie.match(new RegExp(`(?:^|;\\s*)${COOKIE_NAME}=([^;]+)`));
   if (!match) return null;
   const payload = await verifySignedToken(env, match[1]);
   // "state" sessions are OAuth CSRF tokens, not real logins.
-  return payload && payload.v !== "state" ? payload : null;
+  if (!payload || payload.v === "state") return null;
+  return sessionAllowed(env, payload) ? payload : null;
 }
 
 export function sessionCookie(value, { clear = false } = {}) {
@@ -157,6 +177,10 @@ export async function discordLogin(env, code, origin) {
   if (memberRes.status === 404) throw new Error("You are not a member of the BlackWire Discord.");
   if (!memberRes.ok) throw new Error("Could not read your Discord roles.");
   const member = await memberRes.json();
+
+  if (!adminUserIds(env).includes(String(member.user?.id || ""))) {
+    throw new Error("This Discord account is not allowed on the admin panel.");
+  }
 
   const allowed = (env.DISCORD_ADMIN_ROLE_IDS || "").split(",").map((value) => value.trim()).filter(Boolean);
   if (allowed.length) {

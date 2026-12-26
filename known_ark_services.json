@@ -29,6 +29,14 @@
       "name": "BlackWire - Scorched Earth - PVE - (v104.13)"
     },
     {
+      "service_id": "18271504",
+      "name": "BlackWire - The Island - PVE - (v104.13)"
+    },
+    {
+      "service_id": "18293911",
+      "name": "BlackWire - Aberration - PVE - (v104.13)"
+    },
+    {
       "service_id": "18497059",
       "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)"
     },
@@ -42,11 +50,7 @@
     },
     {
       "service_id": "18863471",
-      "name": "BlackWire - Lost Colony - PVP - (v104.5)"
-    },
-    {
-      "service_id": "18921197",
-      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)"
+      "name": "BlackWire - Lost Colony - PVE - (v104.13)"
     },
     {
       "service_id": "19380386",
@@ -57,16 +61,12 @@
       "name": "BlackWire - Genesis 1 - PVP - (v104.5)"
     },
     {
+      "service_id": "18921197",
+      "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)"
+    },
+    {
       "service_id": "18111211",
       "name": "BlackWire - The Center - PVP - (v104.5)"
-    },
-    {
-      "service_id": "18271504",
-      "name": "BlackWire - The Island - PVP - (v104.5)"
-    },
-    {
-      "service_id": "18293911",
-      "name": "BlackWire - Aberration - PVP - (v104.5)"
     }
   ],
   "dragonwilds": {
@@ -78,7 +78,8 @@
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - Genesis 1 - PVP - (v104.5)": "2026-12-26T20:56:29Z",
+    "ark:BlackWire - Extinction - PVE - (v104.13)": "2026-12-26T21:01:43Z",
+    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)": "2026-12-26T21:01:43Z",
     "ark:BlackWire - The Center - PVP - (v104.5)": "2026-12-26T20:36:33Z"
   }
 }

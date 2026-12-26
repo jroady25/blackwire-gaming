@@ -1,6 +1,10 @@
 {
   "ark_servers": [
     {
+      "service_id": "17681860",
+      "name": "BlackWire - Ragnarok - PVE - (v104.13)"
+    },
+    {
       "service_id": "17801131",
       "name": "BlackWire - Valguero - PVE - (v104.13)"
     },
@@ -57,16 +61,12 @@
       "name": "BlackWire - Genesis 1 - PVE - (v104.13)"
     },
     {
-      "service_id": "18111211",
-      "name": "BlackWire - The Center - PVP - (v104.5)"
-    },
-    {
-      "service_id": "17681860",
-      "name": "BlackWire - Ragnarok - PVE - (v104.13)"
-    },
-    {
       "service_id": "18921197",
       "name": "BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)"
+    },
+    {
+      "service_id": "18111211",
+      "name": "BlackWire - The Center - PVP - (v104.5)"
     }
   ],
   "dragonwilds": {
@@ -78,7 +78,6 @@
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
   "offline_since": {
-    "ark:BlackWire - The Center - PVP - (v104.5)": "2026-12-26T20:36:33Z",
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)": "2026-12-26T21:01:43Z"
+    "ark:BlackWire - The Center - PVP - (v104.5)": "2026-12-26T20:36:33Z"
   }
 }

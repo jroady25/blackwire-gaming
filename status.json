@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-26T13:57:08Z",
+  "generated_at": "2026-12-26T14:02:06Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "spudnick2035"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
@@ -56,14 +58,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "neutrinopc"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVP - (v104.5)",
@@ -114,9 +114,9 @@
           "count_source": "rcon",
           "nitrado_count": 3,
           "players": [
-            "Neyrox",
             "ZyRox-_-K",
-            "Rip_Zento"
+            "Rip_Zento",
+            "Neyrox"
           ]
         },
         {

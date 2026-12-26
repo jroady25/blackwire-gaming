@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:31:57Z",
+  "generated_at": "2026-12-26T16:37:07Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,14 +16,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
           "nitrado_count": 1,
-          "players": [
-            "DriftNalg"
-          ]
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
@@ -55,18 +53,6 @@
           "nitrado_count": 1,
           "players": [
             "Harru"
-          ]
-        },
-        {
-          "name": "BlackWire - Extinction - PVE - (v104.13)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Extinction_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "vTOPDOGc"
           ]
         },
         {
@@ -108,18 +94,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "names_hidden": true
-        },
-        {
-          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
-          "online": true,
-          "players_current": 1,
-          "players_max": 20,
-          "map": "Ragnarok_WP",
-          "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Heavenly Demon P..."
-          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v104.5)",
@@ -310,6 +284,26 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
+        },
+        {
+          "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "Heavenly Demon P..."
+          ]
+        },
+        {
+          "name": "BlackWire - Extinction - PVE - (v104.13)",
+          "online": true,
+          "players_current": 1,
+          "players_max": 20,
+          "map": null,
+          "players": [
+            "vTOPDOGc"
+          ]
         }
       ]
     },

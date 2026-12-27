@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:56:21Z",
+  "generated_at": "2026-12-27T01:01:21Z",
   "servers": {
     "ark": {
       "servers": [
@@ -9,8 +9,9 @@
           "players_current": 0,
           "players_max": 20,
           "map": "Ragnarok_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
@@ -168,13 +169,13 @@
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.13)",
-          "online": false,
+          "online": true,
           "players_current": 0,
           "players_max": 20,
           "map": "Genesis_WP",
-          "count_source": "nitrado",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "offline_since": "2026-12-27T00:56:21Z"
+          "players": []
         }
       ]
     },

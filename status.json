@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:16:32Z",
+  "generated_at": "2026-12-27T17:21:17Z",
   "servers": {
     "ark": {
       "servers": [
@@ -101,25 +101,24 @@
         {
           "name": "BlackWire - Aberration - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Aberration_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": [
-            "Kireans"
-          ]
+          "nitrado_count": 1,
+          "players": []
         },
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "Heavenly Demon P..."
+            "Heavenly Demon P...",
+            "_Phantom_ERROR"
           ]
         },
         {

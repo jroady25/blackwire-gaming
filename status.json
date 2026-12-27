@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-27T22:11:28Z",
+  "generated_at": "2026-12-27T22:16:25Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "utu_doughboy420"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
@@ -49,14 +51,13 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v104.13)",
           "online": true,
-          "players_current": 5,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 6,
+          "nitrado_count": 4,
           "players": [
             "vikings10932",
-            "utu_doughboy420",
             "Whiteninja090",
             "neutrinopc",
             "sidimaraki100"
@@ -115,14 +116,13 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "Heavenly Demon P...",
-            "_Phantom_ERROR"
+            "Heavenly Demon P..."
           ]
         },
         {

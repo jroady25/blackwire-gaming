@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:31:31Z",
+  "generated_at": "2026-12-27T15:36:27Z",
   "servers": {
     "ark": {
       "servers": [
@@ -25,6 +25,26 @@
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 26,
+          "map": "Dragontopia_WP",
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Astraeos - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
           "players_max": 20,
@@ -70,7 +90,7 @@
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 4,
           "players": []
         },
         {
@@ -154,22 +174,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Astraeos - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "players": []
-        },
-        {
-          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 26,
-          "map": null,
-          "offline_since": "2026-12-27T15:21:33Z"
         }
       ]
     },

@@ -70,6 +70,9 @@ export const WATCHED = [
   // 24 Dec 2026: Spark was published but never added here, so its updates were never posted. No announceFirst:
   // on first look its current version is just remembered; every update after that posts as normal.
   { project: 1834183, name: "BlackWire Spark", slug: "blackwire-spark", emoji: "⚡", group: "Events & PvP", channel: "1585411764672139424", banner: "mod-spark" },
+  // 27 Dec 2026: new CurseForge projects, published 27 Dec - post their first release.
+  { project: 1906023, name: "BlackWire Essentials", slug: "blackwire-essentials", emoji: "🧰", group: "Server & Admin", channel: "1586422194450464808", banner: "mod-essentials", announceFirst: true },
+  { project: 1906036, name: "BlackWire Drakelings", slug: "blackwire-drakelings", emoji: "🐉", group: "Creatures & NPCs", channel: "1586422246761570435", banner: "mod-drakelings", announceFirst: true },
 ];
 
 async function cf(path) {

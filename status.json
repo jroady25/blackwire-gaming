@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:11:23Z",
+  "generated_at": "2026-12-28T16:16:36Z",
   "servers": {
     "ark": {
       "servers": [
@@ -32,15 +32,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 26,
-          "map": "Dragontopia_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Astraeos - PVE - (v104.13)",
@@ -123,15 +114,6 @@
           "names_hidden": true
         },
         {
-          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)",
-          "online": true,
-          "players_current": 0,
-          "players_max": 20,
-          "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
-        },
-        {
           "name": "BlackWire - Lost Colony - PVE - (v104.13)",
           "online": true,
           "players_current": 0,
@@ -169,6 +151,22 @@
           "map": "Genesis_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
+          "players": []
+        },
+        {
+          "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": null,
+          "players": []
+        },
+        {
+          "name": "BlackWire - Dragontopia - PVE - (v104.13)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 26,
+          "map": null,
           "players": []
         }
       ]

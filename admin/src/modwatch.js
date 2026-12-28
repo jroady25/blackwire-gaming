@@ -212,6 +212,23 @@ export function buildPost(mod, release, notesHtml, { firstRelease = false } = {}
   };
 }
 
+// 28 Dec 2026: #announcements on the BlackWire Mods Discord, and the role its posts ping.
+const ANNOUNCE_ID = "1559267081588052130";
+const ANNOUNCE_ROLE = "1559267065028677749";
+const MODS_GUILD = "1557923199910547456";
+
+export function buildNewModAnnouncement(mod, updatePostId) {
+  const lines = [
+    `<@&${ANNOUNCE_ROLE}>`,
+    `\u{1F195} **New mod: ${mod.emoji} ${mod.name}** is out now on CurseForge. Free for PC, Xbox and PlayStation.`,
+    "",
+    `\u{1F4DD} What's in it: https://discord.com/channels/${MODS_GUILD}/${CHANNEL_ID}/${updatePostId}`,
+  ];
+  if (mod.channel) lines.push(`\u{1F4F8} Pictures and server settings: <#${mod.channel}>`);
+  lines.push(`\u{1F4AC} Tell us what you think in <#1564320260449108059>`);
+  return { content: lines.join("\n"), allowed_mentions: { roles: [ANNOUNCE_ROLE] } };
+}
+
 /** Approved files grouped into releases (one per version), newest first. */
 async function releasesFor(mod) {
   const json = await cf(`/api/v1/mods/${mod.project}/files?pageIndex=0&pageSize=20&sort=dateCreated&sortDescending=true`);
@@ -272,6 +289,14 @@ export async function checkModUpdates(env, { force = [] } = {}) {
         await discord(env, `/channels/${CHANNEL_ID}/messages/${msg.id}/crosspost`);
       } catch (err) {
         log.push(`${mod.name}: posted but not published (${err.message})`);
+      }
+      // 28 Dec 2026: a brand-new mod also gets a short post in #announcements.
+      if (firstRelease) {
+        try {
+          await discord(env, `/channels/${ANNOUNCE_ID}/messages`, buildNewModAnnouncement(mod, msg.id));
+        } catch (err) {
+          log.push(`${mod.name}: announcement not posted (${err.message})`);
+        }
       }
 
       const keys = new Set([...(seen ? seen.keys : []), ...releases.map((r) => r.key)]);

@@ -13,10 +13,6 @@
       "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)"
     },
     {
-      "service_id": "18111130",
-      "name": "BlackWire - Astraeos - PVE - (v104.13)"
-    },
-    {
       "service_id": "18111154",
       "name": "BlackWire - Extinction - PVE - (v104.13)"
     },
@@ -45,10 +41,6 @@
       "name": "BlackWire - Ragnarok - PVP - (v104.13)"
     },
     {
-      "service_id": "18667313",
-      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)"
-    },
-    {
       "service_id": "18863471",
       "name": "BlackWire - Lost Colony - PVE - (v104.13)"
     },
@@ -65,6 +57,14 @@
       "name": "BlackWire - Genesis 1 - PVE - (v104.13)"
     },
     {
+      "service_id": "18667313",
+      "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.13)"
+    },
+    {
+      "service_id": "18111130",
+      "name": "BlackWire - Astraeos - PVE - (v104.13)"
+    },
+    {
       "service_id": "18111097",
       "name": "BlackWire - Dragontopia - PVE - (v104.13)"
     }
@@ -77,9 +77,5 @@
     "log_size": 24247010,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {
-    "ark:BlackWire - Ragnarok - Paleo Ark - PVE - (v104.13)": "2026-12-29T10:11:35Z",
-    "ark:BlackWire - Genesis 1 - PVE - (v104.13)": "2026-12-29T10:06:36Z",
-    "ark:BlackWire - Dragontopia - PVE - (v104.13)": "2026-12-29T10:11:35Z"
-  }
+  "offline_since": {}
 }

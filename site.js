@@ -220,6 +220,31 @@
   }
 })();
 
+/* Starter Kits link - kitbuilder.blackwiregaming.com, where server owners build the
+   starter kit and level kits for BlackWire Onboarding. Its own tab, right after
+   Shop Builder (they are different mods), and in every footer. Opens in a new tab. */
+(function(){
+  var URL_ = 'https://kitbuilder.blackwiregaming.com';
+  var links = document.getElementById('navLinks');
+  if(links && !links.querySelector('a[data-kitbuilder]')){
+    var a = document.createElement('a');
+    a.href = URL_; a.target = '_blank'; a.rel = 'noopener';
+    a.setAttribute('data-kitbuilder', '1');
+    a.textContent = 'Starter Kits';
+    var shop = links.querySelector('a[data-shopbuilder]');
+    if(shop && shop.nextSibling) links.insertBefore(a, shop.nextSibling); else links.appendChild(a);
+  }
+  var foot = document.querySelector('.foot-links');
+  if(foot && !foot.querySelector('a[data-kitbuilder]')){
+    var f = document.createElement('a');
+    f.href = URL_; f.target = '_blank'; f.rel = 'noopener';
+    f.setAttribute('data-kitbuilder', '1');
+    f.textContent = 'Starter Kits';
+    var fs = foot.querySelector('a[data-shopbuilder]');
+    if(fs && fs.nextSibling) foot.insertBefore(f, fs.nextSibling); else foot.appendChild(f);
+  }
+})();
+
 /* Spark link - spark.blackwiregaming.com, where BlackWire streamers sign in,
    link TikTok and set up their stream effects. Added to the menu (after Mods)
    and to every footer, opens in a new tab like Shop Builder. */

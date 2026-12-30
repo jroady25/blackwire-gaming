@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:36:24Z",
+  "generated_at": "2026-12-30T22:41:26Z",
   "servers": {
     "ark": {
       "servers": [
@@ -16,15 +16,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
-          "players": [
-            "ThatMcHaggis",
-            "BillDennis"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.13)",
@@ -46,11 +43,11 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 2,
           "players": [
-            "nashie069",
             "Whiteninja090",
-            "lethalcomp"
+            "lethalcomp",
+            "nashie069"
           ]
         },
         {
@@ -96,14 +93,17 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 5,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 5,
           "players": [
             "xjaix",
-            "Leather Nuts"
+            "Leather Nuts",
+            "Steezus",
+            "ThatMcHaggis",
+            "BillDennis"
           ]
         },
         {
@@ -123,7 +123,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
             "Heavenly Demon P..."
           ]

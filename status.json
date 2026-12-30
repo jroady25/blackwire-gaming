@@ -1,17 +1,19 @@
 {
-  "generated_at": "2026-12-30T21:26:25Z",
+  "generated_at": "2026-12-30T21:31:21Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "utu_doughboy420"
+          ]
         },
         {
           "name": "BlackWire - Valguero - PVE - (v104.13)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:41:34Z",
+  "generated_at": "2026-12-30T23:46:34Z",
   "servers": {
     "ark": {
       "servers": [
@@ -92,14 +92,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.13)",
           "online": true,
-          "players_current": 4,
+          "players_current": 3,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 4,
+          "nitrado_count": 3,
           "players": [
             "xjaix",
-            "ThatMcHaggis",
             "BillDennis",
             "leosheldon22"
           ]

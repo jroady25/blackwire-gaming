@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:16:23Z",
+  "generated_at": "2026-12-30T16:21:26Z",
   "servers": {
     "ark": {
       "servers": [
@@ -91,14 +91,13 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.13)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "xjaix",
-            "M?W"
+            "xjaix"
           ]
         },
         {
@@ -114,12 +113,14 @@
         {
           "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
           "nitrado_count": 0,
-          "players": []
+          "players": [
+            "miclebia"
+          ]
         },
         {
           "name": "BlackWire - Ragnarok - PVP - (v104.13)",

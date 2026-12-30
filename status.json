@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:31:28Z",
+  "generated_at": "2026-12-30T02:36:26Z",
   "servers": {
     "ark": {
       "servers": [
@@ -170,12 +170,14 @@
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.13)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Genesis_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "neutrinopc"
+          ]
         }
       ]
     },

@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-31T14:46:22Z",
+  "generated_at": "2026-12-31T14:51:21Z",
   "servers": {
     "ark": {
       "servers": [
         {
           "name": "BlackWire - Ragnarok - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 2,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
-            "thesadpanda1974"
+            "thesadpanda1974",
+            "IqpFEMIqpI"
           ]
         },
         {
@@ -48,15 +49,16 @@
         {
           "name": "BlackWire - Astraeos - PVE - (v104.13)",
           "online": true,
-          "players_current": 3,
+          "players_current": 4,
           "players_max": 20,
           "map": "Astraeos_WP",
           "count_source": "rcon",
-          "nitrado_count": 3,
+          "nitrado_count": 4,
           "players": [
             "neutrinopc",
             "sidimaraki100",
-            "nashie069"
+            "nashie069",
+            "lethalcomp"
           ]
         },
         {

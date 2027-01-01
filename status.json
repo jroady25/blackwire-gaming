@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:56:23Z",
+  "generated_at": "2027-01-01T15:01:27Z",
   "servers": {
     "ark": {
       "servers": [
@@ -22,7 +22,7 @@
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
+          "nitrado_count": 1,
           "players": [
             "ThatMcHaggis"
           ]
@@ -123,6 +123,16 @@
           ]
         },
         {
+          "name": "BlackWire - Ragnarok - PVP - (v104.14)",
+          "online": true,
+          "players_current": 0,
+          "players_max": 20,
+          "map": "Ragnarok_WP",
+          "count_source": "nitrado",
+          "nitrado_count": 0,
+          "names_hidden": true
+        },
+        {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.14)",
           "online": true,
           "players_current": 0,
@@ -153,14 +163,14 @@
           "players": []
         },
         {
-          "name": "BlackWire - The Fractured Seas - Rp - PVP - (v104.14)",
+          "name": "BlackWire - Astraeos - Ark Descended - PVE - (v104.14)",
           "online": true,
           "players_current": 0,
           "players_max": 26,
-          "map": "Genesis_WP",
-          "count_source": "nitrado",
+          "map": "Astraeos_WP",
+          "count_source": "rcon",
           "nitrado_count": 0,
-          "names_hidden": true
+          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.14)",
@@ -171,15 +181,6 @@
           "count_source": "rcon",
           "nitrado_count": 0,
           "players": []
-        },
-        {
-          "name": "BlackWire - Ragnarok - PVP - (v104.14)",
-          "online": false,
-          "players_current": 0,
-          "players_max": 20,
-          "map": null,
-          "offline_since": "2027-01-01T14:56:23Z",
-          "names_hidden": true
         }
       ]
     },

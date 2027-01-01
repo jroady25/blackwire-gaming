@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:16:11Z",
+  "generated_at": "2027-01-01T06:21:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -70,14 +70,12 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v104.13)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "Woka5873"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - The Center - PVE - (v104.13)",

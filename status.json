@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:11:34Z",
+  "generated_at": "2027-01-01T20:16:26Z",
   "servers": {
     "ark": {
       "servers": [
@@ -19,12 +19,14 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.14)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "ThatMcHaggis"
+          ]
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.14)",
@@ -64,14 +66,12 @@
         {
           "name": "BlackWire - Extinction - PVE - (v104.14)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Extinction_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "ThatMcHaggis"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Scorched Earth - PVE - (v104.14)",

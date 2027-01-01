@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:26:39Z",
+  "generated_at": "2027-01-01T15:31:13Z",
   "servers": {
     "ark": {
       "servers": [
@@ -168,8 +168,9 @@
           "players_current": 0,
           "players_max": 26,
           "map": "Astraeos_WP",
-          "count_source": "nitrado",
-          "nitrado_count": 0
+          "count_source": "rcon",
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.14)",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:21:34Z",
+  "generated_at": "2027-01-01T15:26:39Z",
   "servers": {
     "ark": {
       "servers": [
@@ -18,14 +18,12 @@
         {
           "name": "BlackWire - Valguero - PVE - (v104.14)",
           "online": true,
-          "players_current": 1,
+          "players_current": 0,
           "players_max": 20,
           "map": "Valguero_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
-          "players": [
-            "ThatMcHaggis"
-          ]
+          "nitrado_count": 0,
+          "players": []
         },
         {
           "name": "BlackWire - Astraeos - Paleo Ark - PVE - (v104.14)",
@@ -125,12 +123,14 @@
         {
           "name": "BlackWire - Ragnarok - Ark Descended - PVE - (v104.14)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Bendt"
+          ]
         },
         {
           "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.14)",
@@ -168,9 +168,8 @@
           "players_current": 0,
           "players_max": 26,
           "map": "Astraeos_WP",
-          "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "count_source": "nitrado",
+          "nitrado_count": 0
         },
         {
           "name": "BlackWire - Genesis 1 - PVE - (v104.14)",

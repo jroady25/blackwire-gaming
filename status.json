@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:51:10Z",
+  "generated_at": "2027-01-01T16:56:14Z",
   "servers": {
     "ark": {
       "servers": [
@@ -42,7 +42,7 @@
           "players_max": 26,
           "map": "Dragontopia_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 2,
           "players": [
             "FB_Sapper_Actual",
             "kurtzee44"
@@ -93,13 +93,12 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.14)",
           "online": true,
-          "players_current": 2,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 2,
+          "nitrado_count": 1,
           "players": [
-            "sidimaraki100",
             "neutrinopc"
           ]
         },

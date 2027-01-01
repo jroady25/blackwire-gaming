@@ -45,10 +45,6 @@
       "name": "Blackwire - Ragnarok - Primal Chaos - PVE - (v104.14)"
     },
     {
-      "service_id": "18638510",
-      "name": "BlackWire - Ragnarok - PVP - (v104.14)"
-    },
-    {
       "service_id": "18667313",
       "name": "Blackwire - Astraeos - Primal Chaos - PVE - (v104.14)"
     },
@@ -67,6 +63,10 @@
     {
       "service_id": "19826461",
       "name": "BlackWire - Genesis 1 - PVE - (v104.14)"
+    },
+    {
+      "service_id": "18638510",
+      "name": "BlackWire - Ragnarok - PVP - (v104.14)"
     }
   ],
   "dragonwilds": {
@@ -77,5 +77,7 @@
     "log_size": 24247010,
     "log_path": "/games/ni13429966_1/ftproot/dragonwilds/RSDragonwilds/Saved/Logs/RSDragonwilds.log"
   },
-  "offline_since": {}
+  "offline_since": {
+    "ark:BlackWire - Ragnarok - PVP - (v104.14)": "2027-01-01T14:56:23Z"
+  }
 }

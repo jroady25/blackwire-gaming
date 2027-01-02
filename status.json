@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:36:11Z",
+  "generated_at": "2027-01-02T04:41:12Z",
   "servers": {
     "ark": {
       "servers": [
@@ -70,12 +70,14 @@
         {
           "name": "BlackWire - Scorched Earth - PVE - (v104.14)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "ScorchedEarth_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Woka5873"
+          ]
         },
         {
           "name": "BlackWire - The Center - PVE - (v104.14)",
@@ -90,12 +92,14 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.14)",
           "online": true,
-          "players_current": 0,
+          "players_current": 1,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
-          "nitrado_count": 0,
-          "players": []
+          "nitrado_count": 1,
+          "players": [
+            "Doogrin"
+          ]
         },
         {
           "name": "BlackWire - Aberration - PVE - (v104.14)",

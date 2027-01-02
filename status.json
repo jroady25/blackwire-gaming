@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:26:14Z",
+  "generated_at": "2027-01-02T00:31:28Z",
   "servers": {
     "ark": {
       "servers": [
@@ -89,14 +89,15 @@
         {
           "name": "BlackWire - The Island - PVE - (v104.14)",
           "online": true,
-          "players_current": 2,
+          "players_current": 3,
           "players_max": 20,
           "map": "TheIsland_WP",
           "count_source": "rcon",
           "nitrado_count": 2,
           "players": [
             "Doogrin",
-            "xjaix"
+            "xjaix",
+            "neutrinopc"
           ]
         },
         {
@@ -160,7 +161,7 @@
           "players_max": 20,
           "map": "Ragnarok_WP",
           "count_source": "rcon",
-          "nitrado_count": 1,
+          "nitrado_count": 0,
           "players": []
         },
         {
